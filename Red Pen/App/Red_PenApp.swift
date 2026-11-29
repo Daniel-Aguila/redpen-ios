@@ -30,7 +30,7 @@ struct Red_PenApp: App {
     }
 
     static func makeContainer(sync: Bool) -> ModelContainer {
-        let schema = Schema([Correction.self, Folder.self])
+        let schema = Schema([Correction.self, Folder.self, Word.self])
         let config = ModelConfiguration(
             schema: schema,
             isStoredInMemoryOnly: false,

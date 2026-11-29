@@ -11,23 +11,54 @@ enum Rating {
     case again, good, easy
 }
 
+
+protocol Reviewable: AnyObject {
+    var dueDate: Date { get set }
+    var intervalDays: Int { get set }
+    var ease: Double { get set }
+}
+
+extension Correction: Reviewable {}
+extension Word: Reviewable {}
+
 enum Scheduler {
     static func apply(_ rating: Rating, to c: Correction) {
+        schedule(rating, c)
+    }
+
+    static func apply(_ rating: Rating, to w: Word) {
+        if rating == .again, w.intervalDays > 0 { w.lapses += 1 }
+        if w.introducedAt == nil { w.introducedAt = .now }
+        w.reviewCount += 1
+        schedule(rating, w)
+    }
+
+    private static func schedule(_ rating: Rating, _ item: some Reviewable) {
         switch rating {
         case .again:
-            c.intervalDays = 0
-            c.ease = max(1.3, c.ease - 0.2)
+            item.intervalDays = 0
+            item.ease = max(1.3, item.ease - 0.2)
         case .good:
-            c.intervalDays = c.intervalDays == 0 ? 1 : Int(Double(c.intervalDays) * c.ease)
+            item.intervalDays = item.intervalDays == 0 ? 1 : Int(Double(item.intervalDays) * item.ease)
         case .easy:
-            c.intervalDays = c.intervalDays == 0 ? 3 : Int(Double(c.intervalDays) * c.ease * 1.3)
-            c.ease += 0.15
+            item.intervalDays = item.intervalDays == 0 ? 3 : Int(Double(item.intervalDays) * item.ease * 1.3)
+            item.ease += 0.15
         }
-        c.dueDate = Calendar.current.date(byAdding: .day, value: c.intervalDays, to: .now) ?? .now
+        item.dueDate = Calendar.current.date(byAdding: .day, value: item.intervalDays, to: .now) ?? .now
     }
     
     static func isMastered(_ c: Correction) -> Bool {
         c.isLearned || c.intervalDays >= 7
+    }
+
+    static func wordQueue(_ words: [Word], newPerDay: Int, maxReviews: Int) -> [Word] {
+        let startOfDay = Calendar.current.startOfDay(for: .now)
+        let due = words.filter(\.isDue).sorted { $0.dueDate < $1.dueDate }
+        let introducedToday = words.filter { ($0.introducedAt ?? .distantPast) >= startOfDay }.count
+        let newSlots = max(0, newPerDay - introducedToday)
+        let fresh = words.filter(\.isNew).sorted { $0.createdAt < $1.createdAt }.prefix(newSlots)
+        let reviews = maxReviews > 0 ? Array(due.prefix(maxReviews)) : due
+        return reviews + fresh
     }
     
     static func order(_ due: [Correction], all: [Correction], smart: Bool) -> [Correction] {

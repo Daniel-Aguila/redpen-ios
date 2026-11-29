@@ -760,7 +760,9 @@ struct LessonPlayerView: View {
             original = options[picked]
             corrected = options[answer]
         case .type:
-            guard let answer = step.acceptedAnswers?.first else { return }
+            guard let answer = step.acceptedAnswers?.first,
+                  containsHangul(typedAnswer),
+                  typedAnswer.count <= answer.count * 3 else { return }
             original = typedAnswer
             corrected = answer
         default:
