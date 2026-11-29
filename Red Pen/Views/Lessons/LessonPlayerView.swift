@@ -20,6 +20,7 @@ struct LessonPlayerView: View {
 
     @State private var index = 0
     @State private var picked: Int?
+    @State private var optionOrder: [Int] = []
     @State private var shuffled: [String] = []
     @State private var built: [Int] = []
     @State private var checked = false
@@ -32,9 +33,9 @@ struct LessonPlayerView: View {
     @State private var heardLines: Set<Int> = []
     @State private var revealedLines: Set<Int> = []
     
-    private var isQuestion: Bool { step.kind == .choice || step.kind == .build }
-    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table].contains($0.kind) } }
+    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table, .mistake].contains($0.kind) } }
     private var step: Step { steps[index] }
+    private var isQuestion: Bool { [.choice, .build, .mistake].contains(step.kind) }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -131,6 +132,8 @@ struct LessonPlayerView: View {
         switch step.kind {
         case .say, .choice:
             Text(verbatim: step.text ?? "")
+        case .mistake:
+            Text("Fix the mistake.")
         case .example:
             Text("Listen, then say it out loud.")
         case .build:
@@ -157,8 +160,25 @@ struct LessonPlayerView: View {
             readView
         case .table:
             tableView
+        case .mistake:
+            mistakeView
         default:
             EmptyView()
+        }
+    }
+    
+    private var mistakeView: some View {
+        VStack(spacing: 16) {
+            Text(verbatim: step.wrongSentence ?? "")
+                .font(.title2.weight(.bold))
+                .strikethrough(true, color: Color.gochiRed)
+                .foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 20)
+                .padding(.horizontal)
+                .softCard()
+            choiceView
         }
     }
     
@@ -293,7 +313,8 @@ struct LessonPlayerView: View {
 
     private var choiceView: some View {
         VStack(spacing: 10) {
-            ForEach(Array((step.options ?? []).enumerated()), id: \.offset) { i, option in
+            ForEach(optionOrder, id: \.self) { i in
+                let option = (step.options ?? [])[i]
                 Button {
                     if !checked { picked = i }
                 } label: {
@@ -427,7 +448,8 @@ struct LessonPlayerView: View {
 
     private var canPress: Bool {
         guard isQuestion, !checked else { return true }
-        if step.kind == .choice { return picked != nil }
+        if step.kind == .choice || step.kind == .mistake { return picked != nil }
+        
         return built.count == shuffled.count
     }
 
@@ -480,6 +502,7 @@ struct LessonPlayerView: View {
         built = []
         heardLines = []
         revealedLines = []
+        optionOrder = Array((step.options ?? []).indices).shuffled()
         checked = false
         wasRight = false
         let words = step.words ?? []
@@ -495,7 +518,7 @@ struct LessonPlayerView: View {
     private func check() {
         let right: Bool
         switch step.kind {
-        case .choice: right = picked == step.answer
+        case .choice, .mistake: right = picked == step.answer
         case .build: right = built.map { shuffled[$0] } == (step.words ?? [])
         default: right = true
         }
@@ -524,6 +547,10 @@ struct LessonPlayerView: View {
         case .build:
             original = built.map { shuffled[$0] }.joined(separator: " ")
             corrected = (step.words ?? []).joined(separator: " ")
+        case .mistake:
+            guard let options = step.options, let picked, let answer = step.answer else { return }
+            original = options[picked]
+            corrected = options[answer]
         default:
             return
         }
