@@ -46,6 +46,7 @@ extension View {
 }
 
 struct NotebookPaper: View {
+    static let marginX: CGFloat = 24
     var body: some View {
         Canvas { context, size in
             let spacing: CGFloat = 32
@@ -59,8 +60,8 @@ struct NotebookPaper: View {
             }
 
             var margin = Path()
-            margin.move(to: CGPoint(x: 24, y: 0))
-            margin.addLine(to: CGPoint(x: 24, y: size.height))
+            margin.move(to: CGPoint(x: Self.marginX, y: 0))
+            margin.addLine(to: CGPoint(x: Self.marginX, y: size.height))
             context.stroke(margin, with: .color(.red.opacity(0.3)), lineWidth: 1)
         }
         .background(Color.paper)

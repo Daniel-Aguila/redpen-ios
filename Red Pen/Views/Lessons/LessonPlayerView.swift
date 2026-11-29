@@ -47,7 +47,9 @@ struct LessonPlayerView: View {
                         gochiBubble
                         stepContent
                     }
-                    .padding()
+                    .padding(.vertical)
+                    .padding(.trailing)
+                    .padding(.leading, NotebookPaper.marginX + 10)
                     .id(index)
                     .transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity),
                                             removal: .opacity))
@@ -162,13 +164,14 @@ struct LessonPlayerView: View {
     
     private var tableView: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Grid(alignment: .leading, horizontalSpacing: 14, verticalSpacing: 10) {
+            Grid(alignment: .center, horizontalSpacing: 14, verticalSpacing: 10) {
                 if let headers = step.tableHeaders {
                     GridRow {
                         ForEach(Array(headers.enumerated()), id: \.offset) { _, header in
                             Text(verbatim: header)
                                 .font(.caption.weight(.bold))
                                 .foregroundStyle(.secondary)
+                                .frame(maxWidth: .infinity, alignment: .center)
                         }
                     }
                     Divider()
@@ -177,6 +180,7 @@ struct LessonPlayerView: View {
                     GridRow {
                         ForEach(Array(row.enumerated()), id: \.offset) { _, cell in
                             tableCell(cell)
+                                .frame(maxWidth: .infinity, alignment: .center)
                         }
                     }
                 }
@@ -195,7 +199,7 @@ struct LessonPlayerView: View {
 
     @ViewBuilder
     private func tableCell(_ cell: String) -> some View {
-        if cell.contains(where: { ("가"..."힣").contains($0) }) {
+        if cell.contains(where: { ("가"..."힣").contains($0) || ("ㄱ"..."ㆎ").contains($0) }) {
             Button {
                 Speaker.shared.speak(cell)
             } label: {
