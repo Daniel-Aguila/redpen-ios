@@ -27,15 +27,20 @@ struct LessonPlayerView: View {
     @State private var wasRight = false
     @State private var saved = 0
     @State private var earned = 0
+    @State private var spacingOnly = false
     @State private var hop = 0
     @State private var wobble = 0
     @State private var finished = false
     @State private var heardLines: Set<Int> = []
     @State private var revealedLines: Set<Int> = []
+    @State private var typedAnswer = ""
+    @State private var showHint = false
     
-    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table, .mistake].contains($0.kind) } }
+    @FocusState private var typingFocused: Bool
+    
+    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table, .mistake, .type].contains($0.kind) } }
     private var step: Step { steps[index] }
-    private var isQuestion: Bool { [.choice, .build, .mistake].contains(step.kind) }
+    private var isQuestion: Bool { [.choice, .build, .mistake, .type].contains(step.kind) }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -162,9 +167,73 @@ struct LessonPlayerView: View {
             tableView
         case .mistake:
             mistakeView
+        case .type:
+            typeView
         default:
             EmptyView()
         }
+    }
+    
+    private var typeView: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            TextField("Type in Korean", text: $typedAnswer)
+                .font(.title2.weight(.semibold))
+                .textInputAutocapitalization(.never)
+                .autocorrectionDisabled()
+                .focused($typingFocused)
+                .disabled(checked)
+                .submitLabel(.done)
+                .onSubmit { if canPress { check() } }
+                .padding()
+                .background(Color(.systemBackground), in: .rect(cornerRadius: 14))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 14)
+                        .strokeBorder(Color.primary.opacity(0.12), lineWidth: 1)
+                }
+
+            if !typedAnswer.isEmpty, !containsHangul(typedAnswer) {
+                Label("Switch to the Korean keyboard with the 🌐 key.", systemImage: "globe")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
+
+            if let hint = step.hint, !checked {
+                if showHint {
+                    Text(verbatim: hint)
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                } else {
+                    Button("Show hint") {
+                        withAnimation(.snappy) { showHint = true }
+                    }
+                    .font(.footnote.weight(.semibold))
+                    .tint(Color.gochiRed)
+                }
+            }
+
+            if checked { feedback }
+        }
+        .onAppear { typingFocused = true }
+    }
+
+    private func containsHangul(_ text: String) -> Bool {
+        text.contains { ("가"..."힣").contains($0) || ("ㄱ"..."ㆎ").contains($0) }
+    }
+
+    private enum TypedResult { case right, spacing, wrong }
+
+    private func grade(_ input: String) -> TypedResult {
+        func cleaned(_ s: String) -> String {
+            s.filter { !".?!,".contains($0) }
+                .split(whereSeparator: \.isWhitespace)
+                .joined(separator: " ")
+        }
+        let typed = cleaned(input)
+        let answers = (step.acceptedAnswers ?? []).map(cleaned)
+        if answers.contains(typed) { return .right }
+        let noSpaces = typed.filter { !$0.isWhitespace }
+        if answers.contains(where: { $0.filter { !$0.isWhitespace } == noSpaces }) { return .spacing }
+        return .wrong
     }
     
     private var mistakeView: some View {
@@ -410,13 +479,17 @@ struct LessonPlayerView: View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 6) {
                 Image(systemName: wasRight ? "checkmark.circle.fill" : "xmark.circle.fill")
-                wasRight ? Text(verbatim: "정답!") : Text("Not quite")
+                wasRight ? Text(verbatim: "정답!") : (spacingOnly ? Text("Almost! Just the spacing.") : Text("Not quite"))
             }
             .font(.headline)
             .foregroundStyle(wasRight ? Color.green : Color.gochiRed)
 
             if !wasRight, step.kind == .build {
                 Text(verbatim: (step.words ?? []).joined(separator: " "))
+                    .font(.title3.weight(.semibold))
+            }
+            if !wasRight, step.kind == .type, let answer = step.acceptedAnswers?.first {
+                Text(verbatim: answer)
                     .font(.title3.weight(.semibold))
             }
             if let why = step.why {
@@ -449,7 +522,7 @@ struct LessonPlayerView: View {
     private var canPress: Bool {
         guard isQuestion, !checked else { return true }
         if step.kind == .choice || step.kind == .mistake { return picked != nil }
-        
+        if step.kind == .type { return !typedAnswer.trimmingCharacters(in: .whitespaces).isEmpty }
         return built.count == shuffled.count
     }
 
@@ -505,6 +578,9 @@ struct LessonPlayerView: View {
         optionOrder = Array((step.options ?? []).indices).shuffled()
         checked = false
         wasRight = false
+        spacingOnly = false
+        typedAnswer = ""
+        showHint = false
         let words = step.words ?? []
         var mixed = words.shuffled()
         var tries = 0
@@ -520,6 +596,10 @@ struct LessonPlayerView: View {
         switch step.kind {
         case .choice, .mistake: right = picked == step.answer
         case .build: right = built.map { shuffled[$0] } == (step.words ?? [])
+        case .type:
+            let result = grade(typedAnswer)
+            spacingOnly = result == .spacing
+            right = result == .right
         default: right = true
         }
         withAnimation(.snappy) {
@@ -551,6 +631,10 @@ struct LessonPlayerView: View {
             guard let options = step.options, let picked, let answer = step.answer else { return }
             original = options[picked]
             corrected = options[answer]
+        case .type:
+            guard let answer = step.acceptedAnswers?.first else { return }
+            original = typedAnswer
+            corrected = answer
         default:
             return
         }
