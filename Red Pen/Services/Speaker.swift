@@ -7,22 +7,85 @@
 
 import AVFoundation
 
+enum KoreanVoice: String, CaseIterable, Identifiable {
+    case f1, f2, m1, m2
+
+    static let storageKey = "koreanVoice"
+    static let sampleLine = "안녕하세요"
+
+    var id: String { rawValue }
+
+    var displayName: String {
+        switch self {
+        case .f1: "지아"
+        case .f2: "서연"
+        case .m1: "민준"
+        case .m2: "도윤"
+        }
+    }
+
+    var isFemale: Bool { self == .f1 || self == .f2 }
+
+    static var current: KoreanVoice {
+        KoreanVoice(rawValue: UserDefaults.standard.string(forKey: storageKey) ?? "") ?? .f1
+    }
+}
+
 final class Speaker {
     static let shared = Speaker()
-    
+
     private let synthesizer = AVSpeechSynthesizer()
-    
+    private var player: AVAudioPlayer?
+    private lazy var clips: [String: [String: String]] = Self.loadClips()
+    private lazy var bestDeviceVoice: AVSpeechSynthesisVoice? = Self.findBestDeviceVoice()
+
     private init() {
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
     }
-    
-    func speak(_ text: String, language: String = "ko-KR") {
-        if synthesizer.isSpeaking {
-            synthesizer.stopSpeaking(at: .immediate)
-        }
+
+    func speak(_ text: String, voiceTag: String? = nil, language: String = "ko-KR") {
+        stop()
+        if language == "ko-KR", playClip(for: text, voiceTag: voiceTag) { return }
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: language)
+        utterance.voice = language == "ko-KR" ? bestDeviceVoice : AVSpeechSynthesisVoice(language: language)
         utterance.rate = 0.45
         synthesizer.speak(utterance)
+    }
+
+    func stop() {
+        player?.stop()
+        if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
+    }
+
+    private func playClip(for text: String, voiceTag: String?) -> Bool {
+        let key = "\(voiceTag ?? "")|\(text.trimmingCharacters(in: .whitespaces))"
+        guard let fileName = clips[KoreanVoice.current.rawValue]?[key],
+              let url = Self.audioURL(fileName),
+              let newPlayer = try? AVAudioPlayer(contentsOf: url) else { return false }
+        player = newPlayer
+        newPlayer.play()
+        return true
+    }
+
+    private static func audioURL(_ fileName: String) -> URL? {
+        let name = (fileName as NSString).deletingPathExtension
+        let ext = (fileName as NSString).pathExtension
+        return Bundle.main.url(forResource: name, withExtension: ext, subdirectory: "Audio")
+            ?? Bundle.main.url(forResource: name, withExtension: ext)
+    }
+
+    private static func loadClips() -> [String: [String: String]] {
+        guard let url = audioURL("audio.json"),
+              let data = try? Data(contentsOf: url),
+              let decoded = try? JSONDecoder().decode([String: [String: String]].self, from: data)
+        else { return [:] }
+        return decoded
+    }
+
+    private static func findBestDeviceVoice() -> AVSpeechSynthesisVoice? {
+        AVSpeechSynthesisVoice.speechVoices()
+            .filter { $0.language == "ko-KR" }
+            .max { $0.quality.rawValue < $1.quality.rawValue }
+            ?? AVSpeechSynthesisVoice(language: "ko-KR")
     }
 }

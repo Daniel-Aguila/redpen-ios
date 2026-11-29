@@ -15,6 +15,7 @@ struct SettingsView: View {
     @AppStorage("reminderMinutes") private var reminderMinutes = 20 * 60
     @AppStorage("hideGochi") private var hideGochi = false
     @AppStorage("iCloudSync") private var iCloudSync = false
+    @AppStorage(KoreanVoice.storageKey) private var koreanVoice = KoreanVoice.f1.rawValue
     @Environment(ProgressStore.self) private var progress
     @Environment(ProStore.self) private var store
     @Environment(Wallet.self) private var wallet
@@ -120,6 +121,31 @@ struct SettingsView: View {
                     Toggle("Hide Gochi", isOn: $hideGochi)
                 } footer: {
                     Text("Hides the pet and the evolution screen. Your XP and streak still count.")
+                }
+                
+                Section {
+                    ForEach(KoreanVoice.allCases) { voice in
+                        Button {
+                            koreanVoice = voice.rawValue
+                            Speaker.shared.speak(KoreanVoice.sampleLine)
+                        } label: {
+                            HStack {
+                                Text(verbatim: voice.displayName)
+                                Text(voice.isFemale ? "Female" : "Male")
+                                    .foregroundStyle(.secondary)
+                                Spacer()
+                                if koreanVoice == voice.rawValue {
+                                    Image(systemName: "checkmark")
+                                        .foregroundStyle(Color.gochiRed)
+                                }
+                            }
+                        }
+                        .foregroundStyle(.primary)
+                    }
+                } header: {
+                    Text("Korean voice")
+                } footer: {
+                    Text("Conversations use a second voice so you can tell the speakers apart.")
                 }
                 
                 Section {

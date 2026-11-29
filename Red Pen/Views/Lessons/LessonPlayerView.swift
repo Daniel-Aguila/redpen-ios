@@ -59,10 +59,11 @@ struct LessonPlayerView: View {
         .sensoryFeedback(.success, trigger: hop)
         .sensoryFeedback(.error, trigger: wobble)
         .onAppear(perform: prepare)
+        .onDisappear { Speaker.shared.stop() }
         .task(id: index) {
             if step.kind == .example, let ko = step.ko {
                 try? await Task.sleep(for: .milliseconds(250))
-                Speaker.shared.speak(ko)
+                Speaker.shared.speak(ko, voiceTag: step.voiceTag)
             }
         }
     }
@@ -161,7 +162,7 @@ struct LessonPlayerView: View {
         VStack(alignment: .leading, spacing: 0) {
             ForEach(Array((step.readingLines ?? []).enumerated()), id: \.offset) { i, line in
                 Button {
-                    Speaker.shared.speak(line.korean)
+                    Speaker.shared.speak(line.korean, voiceTag: line.voiceTag ?? step.voiceTag)
                     withAnimation(.snappy) {
                         if heardLines.contains(i) {
                             revealedLines.insert(i)
@@ -204,7 +205,7 @@ struct LessonPlayerView: View {
 
     private var exampleCard: some View {
         Button {
-            Speaker.shared.speak(step.ko ?? "")
+            Speaker.shared.speak(step.ko ?? "", voiceTag: step.voiceTag)
         } label: {
             VStack(spacing: 10) {
                 Text(verbatim: step.ko ?? "")
@@ -213,6 +214,13 @@ struct LessonPlayerView: View {
                 Text(verbatim: step.translation ?? "")
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
+                if let tip = step.tip {
+                    Text(verbatim: tip)
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                        .multilineTextAlignment(.center)
+                        .padding(.top, 2)
+                }
                 Image(systemName: "speaker.wave.2.fill")
                     .foregroundStyle(Color.gochiRed)
                     .padding(.top, 4)
