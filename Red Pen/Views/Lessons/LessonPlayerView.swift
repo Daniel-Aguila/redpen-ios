@@ -38,9 +38,9 @@ struct LessonPlayerView: View {
     
     @FocusState private var typingFocused: Bool
     
-    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table, .mistake, .type].contains($0.kind) } }
+    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table, .mistake, .type, .listen].contains($0.kind) } }
     private var step: Step { steps[index] }
-    private var isQuestion: Bool { [.choice, .build, .mistake, .type].contains(step.kind) }
+    private var isQuestion: Bool { [.choice, .build, .mistake, .type, .listen].contains(step.kind) }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -71,6 +71,10 @@ struct LessonPlayerView: View {
         .task(id: index) {
             if step.kind == .example, let ko = step.ko {
                 try? await Task.sleep(for: .milliseconds(250))
+                Speaker.shared.speak(ko, voiceTag: step.voiceTag)
+            }
+            if step.kind == .listen, let ko = step.ko {
+                try? await Task.sleep(for: .milliseconds(400))
                 Speaker.shared.speak(ko, voiceTag: step.voiceTag)
             }
         }
@@ -145,6 +149,8 @@ struct LessonPlayerView: View {
             Text("Put the words in order: \(step.translation ?? "")")
         case .read, .table:
             Text(verbatim: step.cardTitle ?? "")
+        case .listen:
+            Text("What did you hear?")
         default:
             Text(verbatim: step.text ?? "")
         }
@@ -169,8 +175,39 @@ struct LessonPlayerView: View {
             mistakeView
         case .type:
             typeView
+        case .listen:
+            listenView
         default:
             EmptyView()
+        }
+    }
+    
+    private var listenView: some View {
+        VStack(spacing: 16) {
+            Button {
+                Speaker.shared.speak(step.ko ?? "", voiceTag: step.voiceTag)
+            } label: {
+                VStack(spacing: 10) {
+                    Image(systemName: "speaker.wave.3.fill")
+                        .font(.system(size: 40))
+                        .foregroundStyle(Color.gochiRed)
+                    if checked {
+                        Text(verbatim: step.ko ?? "")
+                            .font(.title2.weight(.bold))
+                            .multilineTextAlignment(.center)
+                            .transition(.opacity)
+                    } else {
+                        Text("Tap to hear it again")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 24)
+                .softCard()
+            }
+            .buttonStyle(.plain)
+            choiceView
         }
     }
     
@@ -521,7 +558,7 @@ struct LessonPlayerView: View {
 
     private var canPress: Bool {
         guard isQuestion, !checked else { return true }
-        if step.kind == .choice || step.kind == .mistake { return picked != nil }
+        if [.choice, .mistake, .listen].contains(step.kind) { return picked != nil }
         if step.kind == .type { return !typedAnswer.trimmingCharacters(in: .whitespaces).isEmpty }
         return built.count == shuffled.count
     }
@@ -594,7 +631,7 @@ struct LessonPlayerView: View {
     private func check() {
         let right: Bool
         switch step.kind {
-        case .choice, .mistake: right = picked == step.answer
+        case .choice, .mistake, .listen: right = picked == step.answer
         case .build: right = built.map { shuffled[$0] } == (step.words ?? [])
         case .type:
             let result = grade(typedAnswer)
