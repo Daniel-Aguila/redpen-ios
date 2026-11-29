@@ -33,7 +33,7 @@ struct LessonPlayerView: View {
     @State private var revealedLines: Set<Int> = []
     
     private var isQuestion: Bool { step.kind == .choice || step.kind == .build }
-    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read].contains($0.kind) } }
+    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table].contains($0.kind) } }
     private var step: Step { steps[index] }
 
     var body: some View {
@@ -133,7 +133,7 @@ struct LessonPlayerView: View {
             Text("Listen, then say it out loud.")
         case .build:
             Text("Put the words in order: \(step.translation ?? "")")
-        case .read:
+        case .read, .table:
             Text(verbatim: step.cardTitle ?? "")
         default:
             Text(verbatim: step.text ?? "")
@@ -153,8 +153,62 @@ struct LessonPlayerView: View {
             buildView
         case .read:
             readView
+        case .table:
+            tableView
         default:
             EmptyView()
+        }
+    }
+    
+    private var tableView: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Grid(alignment: .leading, horizontalSpacing: 14, verticalSpacing: 10) {
+                if let headers = step.tableHeaders {
+                    GridRow {
+                        ForEach(Array(headers.enumerated()), id: \.offset) { _, header in
+                            Text(verbatim: header)
+                                .font(.caption.weight(.bold))
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                    Divider()
+                }
+                ForEach(Array((step.tableRows ?? []).enumerated()), id: \.offset) { _, row in
+                    GridRow {
+                        ForEach(Array(row.enumerated()), id: \.offset) { _, cell in
+                            tableCell(cell)
+                        }
+                    }
+                }
+            }
+            if let tip = step.tip {
+                Text(verbatim: tip)
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding()
+        .softCard()
+    }
+
+    @ViewBuilder
+    private func tableCell(_ cell: String) -> some View {
+        if cell.contains(where: { ("가"..."힣").contains($0) }) {
+            Button {
+                Speaker.shared.speak(cell)
+            } label: {
+                Text(verbatim: cell)
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(Color.gochiRed)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .buttonStyle(.plain)
+        } else {
+            Text(verbatim: cell)
+                .font(.subheadline)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
         
