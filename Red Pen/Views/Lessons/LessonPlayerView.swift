@@ -29,9 +29,12 @@ struct LessonPlayerView: View {
     @State private var hop = 0
     @State private var wobble = 0
     @State private var finished = false
-
-    private var step: Step { lesson.steps[index] }
+    @State private var heardLines: Set<Int> = []
+    @State private var revealedLines: Set<Int> = []
+    
     private var isQuestion: Bool { step.kind == .choice || step.kind == .build }
+    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read].contains($0.kind) } }
+    private var step: Step { steps[index] }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -89,8 +92,8 @@ struct LessonPlayerView: View {
                     .font(.headline)
                     .foregroundStyle(.secondary)
             }
-            ProgressView(value: Double(finished ? lesson.steps.count : index),
-                         total: Double(lesson.steps.count))
+            ProgressView(value: Double(finished ? steps.count : index),
+                         total: Double(steps.count))
                 .tint(Color.gochiRed)
         }
         .padding()
@@ -129,6 +132,10 @@ struct LessonPlayerView: View {
             Text("Listen, then say it out loud.")
         case .build:
             Text("Put the words in order: \(step.translation ?? "")")
+        case .read:
+            Text(verbatim: step.cardTitle ?? "")
+        default:
+            Text(verbatim: step.text ?? "")
         }
     }
 
@@ -143,7 +150,56 @@ struct LessonPlayerView: View {
             choiceView
         case .build:
             buildView
+        case .read:
+            readView
+        default:
+            EmptyView()
         }
+    }
+        
+    private var readView: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            ForEach(Array((step.readingLines ?? []).enumerated()), id: \.offset) { i, line in
+                Button {
+                    Speaker.shared.speak(line.korean)
+                    withAnimation(.snappy) {
+                        if heardLines.contains(i) {
+                            revealedLines.insert(i)
+                        } else {
+                            heardLines.insert(i)
+                        }
+                    }
+                } label: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack(alignment: .firstTextBaseline, spacing: 8) {
+                            Text(verbatim: line.korean)
+                                .font(.title3.weight(.semibold))
+                                .fixedSize(horizontal: false, vertical: true)
+                            Spacer(minLength: 0)
+                            Image(systemName: heardLines.contains(i) ? "speaker.wave.2.fill" : "speaker.wave.2")
+                                .font(.caption)
+                                .foregroundStyle(Color.gochiRed)
+                        }
+                        if revealedLines.contains(i) {
+                            Text(verbatim: line.translation)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                                .transition(.opacity)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.vertical, 12)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                if i < (step.readingLines?.count ?? 0) - 1 {
+                    Divider()
+                }
+            }
+        }
+        .padding(.horizontal)
+        .padding(.vertical, 6)
+        .softCard()
     }
 
     private var exampleCard: some View {
@@ -356,6 +412,8 @@ struct LessonPlayerView: View {
     private func prepare() {
         picked = nil
         built = []
+        heardLines = []
+        revealedLines = []
         checked = false
         wasRight = false
         let words = step.words ?? []
@@ -411,7 +469,7 @@ struct LessonPlayerView: View {
     }
 
     private func next() {
-        if index + 1 < lesson.steps.count {
+        if index + 1 < steps.count {
             withAnimation(.snappy) {
                 index += 1
                 prepare()

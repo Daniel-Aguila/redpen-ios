@@ -18,6 +18,7 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "877F0AB930B3B8F0001D7691"
                BuildableName = "ShareExtension.appex"
+               BlueprintName = "ShareExtension"
                ReferencedContainer = "container:Red Pen.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>

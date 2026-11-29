@@ -24,6 +24,10 @@ struct Red_PenApp: App {
     @State private var container = Red_PenApp.makeContainer(
         sync: UserDefaults.standard.bool(forKey: "iCloudSync")
     )
+    
+    init() {
+        CourseStore.shared.migrateToV2()
+    }
 
     static func makeContainer(sync: Bool) -> ModelContainer {
         let schema = Schema([Correction.self, Folder.self])

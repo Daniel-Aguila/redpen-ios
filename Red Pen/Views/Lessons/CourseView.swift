@@ -151,7 +151,7 @@ struct CourseView: View {
 
     private func unitSection(_ unit: CourseUnit) -> some View {
         let locked = isLocked(unit)
-        let complete = unit.lessons.allSatisfy(library.isDone)
+        let complete = library.isComplete(unit)
         let isCurrent = unit.id == currentUnit?.id
         let open = !locked && (isCurrent != expanded.contains(unit.id))
         let ink: Color = unit.biome.isDark ? .white : .secondary
@@ -207,7 +207,7 @@ struct CourseView: View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 12) {
                 ForEach(library.course.units) { unit in
-                    let done = unit.lessons.allSatisfy(library.isDone)
+                    let done = library.isComplete(unit)
                     let current = unit.id == currentUnit?.id
                     let locked = isLocked(unit)
                     Button {
@@ -256,7 +256,7 @@ struct CourseView: View {
     }
 
     private func unitBanner(_ unit: CourseUnit, color: Color, locked: Bool) -> some View {
-        let done = unit.lessons.filter(library.isDone).count
+        let done = unit.lessons.filter { library.isDone($0) || library.isOptional($0, in: unit) }.count
         return HStack(spacing: 14) {
             Text(verbatim: unit.emoji)
                 .font(.system(size: 34, weight: .bold))
@@ -337,7 +337,7 @@ struct CourseView: View {
         let lessons = unit.lessons
         let biome = unit.biome
         let count = lessons.count + 1
-        let unitDone = lessons.allSatisfy(library.isDone)
+        let unitDone = library.isComplete(unit)
         let ink: Color = biome.isDark ? .white : .primary
         let softInk: Color = biome.isDark ? .white.opacity(0.7) : .secondary
 
@@ -568,7 +568,7 @@ struct LessonsEntryCard: View {
 extension CourseStore {
     func nextLesson(unlocked: (CourseUnit) -> Bool) -> Lesson? {
         for unit in course.units where unlocked(unit) {
-            if let lesson = unit.lessons.first(where: { !isDone($0) }) {
+            if let lesson = unit.lessons.first(where: { !isDone($0) && !isOptional($0, in: unit) }) {
                 return lesson
             }
         }
