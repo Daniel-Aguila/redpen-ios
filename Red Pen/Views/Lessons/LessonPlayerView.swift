@@ -22,6 +22,13 @@ struct LessonPlayerView: View {
     @State private var picked: Int?
     @State private var optionOrder: [Int] = []
     @State private var shuffled: [String] = []
+    @State private var matchLeft: [Int] = []
+    @State private var matchRight: [Int] = []
+    @State private var selectedLeft: Int?
+    @State private var selectedRight: Int?
+    @State private var matchedPairs: Set<Int> = []
+    @State private var missLeft: Int?
+    @State private var missRight: Int?
     @State private var built: [Int] = []
     @State private var checked = false
     @State private var wasRight = false
@@ -38,7 +45,7 @@ struct LessonPlayerView: View {
     
     @FocusState private var typingFocused: Bool
     
-    private var steps: [Step] { lesson.steps.filter { [.say, .example, .choice, .build, .read, .table, .mistake, .type, .listen].contains($0.kind) } }
+    private var steps: [Step] { lesson.steps.filter { $0.kind != .unknown } }
     private var step: Step { steps[index] }
     private var isQuestion: Bool { [.choice, .build, .mistake, .type, .listen].contains(step.kind) }
 
@@ -151,6 +158,8 @@ struct LessonPlayerView: View {
             Text(verbatim: step.cardTitle ?? "")
         case .listen:
             Text("What did you hear?")
+        case .match:
+            Text("Tap the pairs.")
         default:
             Text(verbatim: step.text ?? "")
         }
@@ -177,9 +186,80 @@ struct LessonPlayerView: View {
             typeView
         case .listen:
             listenView
+        case .match:
+            matchView
         default:
             EmptyView()
         }
+    }
+    
+    private var matchView: some View {
+        let pairs = (step.matchPairs ?? []).filter { $0.count == 2 }
+        return HStack(alignment: .top, spacing: 12) {
+            VStack(spacing: 10) {
+                ForEach(matchLeft, id: \.self) { i in
+                    matchTile(pairs[i][0], done: matchedPairs.contains(i),
+                              selected: selectedLeft == i, missed: missLeft == i) {
+                        Speaker.shared.speak(pairs[i][0])
+                        selectedLeft = i
+                        tryMatch()
+                    }
+                }
+            }
+            VStack(spacing: 10) {
+                ForEach(matchRight, id: \.self) { i in
+                    matchTile(pairs[i][1], done: matchedPairs.contains(i),
+                              selected: selectedRight == i, missed: missRight == i) {
+                        selectedRight = i
+                        tryMatch()
+                    }
+                }
+            }
+        }
+    }
+
+    private func matchTile(_ text: String, done: Bool, selected: Bool, missed: Bool,
+                           action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(verbatim: text)
+                .font(.headline)
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity, minHeight: 52)
+                .padding(.horizontal, 8)
+                .background(done ? Color.green.opacity(0.12)
+                            : missed ? Color.gochiRed.opacity(0.12)
+                            : Color(.systemBackground), in: .rect(cornerRadius: 14))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 14)
+                        .strokeBorder(done ? Color.green
+                                      : (selected || missed) ? Color.gochiRed
+                                      : Color.primary.opacity(0.08), lineWidth: 2)
+                }
+                .opacity(done ? 0.5 : 1)
+        }
+        .buttonStyle(.plain)
+        .disabled(done)
+    }
+
+    private func tryMatch() {
+        guard let left = selectedLeft, let right = selectedRight else { return }
+        if left == right {
+            withAnimation(.snappy) { _ = matchedPairs.insert(left) }
+            hop += 1
+        } else {
+            wobble += 1
+            missLeft = left
+            missRight = right
+            Task {
+                try? await Task.sleep(for: .milliseconds(450))
+                withAnimation(.snappy) {
+                    missLeft = nil
+                    missRight = nil
+                }
+            }
+        }
+        selectedLeft = nil
+        selectedRight = nil
     }
     
     private var listenView: some View {
@@ -557,7 +637,10 @@ struct LessonPlayerView: View {
     }
 
     private var canPress: Bool {
+        if step.kind == .match { return matchedPairs.count == (step.matchPairs?.count ?? 0) }
+        
         guard isQuestion, !checked else { return true }
+        
         if [.choice, .mistake, .listen].contains(step.kind) { return picked != nil }
         if step.kind == .type { return !typedAnswer.trimmingCharacters(in: .whitespaces).isEmpty }
         return built.count == shuffled.count
@@ -618,6 +701,14 @@ struct LessonPlayerView: View {
         spacingOnly = false
         typedAnswer = ""
         showHint = false
+        let pairCount = step.matchPairs?.count ?? 0
+        matchLeft = Array(0..<pairCount).shuffled()
+        matchRight = Array(0..<pairCount).shuffled()
+        selectedLeft = nil
+        selectedRight = nil
+        matchedPairs = []
+        missLeft = nil
+        missRight = nil
         let words = step.words ?? []
         var mixed = words.shuffled()
         var tries = 0
