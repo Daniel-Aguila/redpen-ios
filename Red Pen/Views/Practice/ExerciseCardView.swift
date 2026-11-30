@@ -257,6 +257,7 @@ struct ExerciseCardView: View {
                 } label: {
                     Text(choice)
                         .font(.title3)
+                        .foregroundStyle(picked != nil && (choice == exercise.answer || choice == picked) ? Color.white : Color.primary)
                         .frame(maxWidth: .infinity)
                         .padding()
                         .background(color(for: choice), in: .rect(cornerRadius: 12))
@@ -323,9 +324,9 @@ struct ExerciseCardView: View {
                 .card()
 
                 HStack(spacing: 10) {
-                    ratingButton("Again", rating: .again, color: Color.accentColor)
-                    ratingButton("Good", rating: .good, color: .taegeukBlue)
-                    ratingButton("Easy", rating: .easy, color: .green)
+                    ratingButton("Again", rating: .again, color: Color.gochiRed)
+                    ratingButton("Good", rating: .good, color: .green)
+                    ratingButton("Easy", rating: .easy, color: .blue)
                 }
             } else {
                 Button {
@@ -373,15 +374,15 @@ struct ExerciseCardView: View {
             Text(title)
                 .frame(maxWidth: .infinity)
         }
-        .buttonStyle(.bordered)
+        .buttonStyle(.borderedProminent)
         .tint(color)
         .controlSize(.large)
     }
 
     private func color(for choice: String) -> Color {
         guard let picked else { return Color(.secondarySystemGroupedBackground) }
-        if choice == exercise.answer { return .green.opacity(0.3) }
-        if choice == picked { return .red.opacity(0.3) }
+        if choice == exercise.answer { return .green }
+        if choice == picked { return Color.gochiRed }
         return Color(.secondarySystemGroupedBackground)
     }
 
