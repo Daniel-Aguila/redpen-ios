@@ -16,16 +16,21 @@ struct SettingsView: View {
     @AppStorage("hideGochi") private var hideGochi = false
     @AppStorage("iCloudSync") private var iCloudSync = false
     @AppStorage(KoreanVoice.storageKey) private var koreanVoice = KoreanVoice.f1.rawValue
+    @AppStorage("newWordsPerDay") private var newWordsPerDay = 10
+    @AppStorage("maxReviewsPerDay") private var maxReviewsPerDay = 100
+    @AppStorage("autoplayWord") private var autoplayWord = true
+    @AppStorage("autoAddLessonWords") private var autoAddLessonWords = true
     @Environment(ProgressStore.self) private var progress
     @Environment(ProStore.self) private var store
     @Environment(Wallet.self) private var wallet
+    @Environment(\.dismiss) private var dismiss
 
     @State private var showPaywall = false
     @State private var showManage = false
     @State private var showShop = false
-    
+
     @Query private var corrections: [Correction]
-    
+
     private var reminderTime: Binding<Date> {
         Binding(
             get: {
@@ -64,7 +69,7 @@ struct SettingsView: View {
                          ? "Every lesson, every story, and more."
                          : "Change or cancel anytime in your Apple account.")
                 }
-                
+
                 if store.tier >= .plus {
                     Section {
                         Toggle("Sync with iCloud", isOn: $iCloudSync)
@@ -72,7 +77,7 @@ struct SettingsView: View {
                         Text("Keeps your notebook on all your Apple devices. Changes take effect the next time you open Gochimi.")
                     }
                 }
-                
+
                 if store.tier >= .plus {
                     ShareLink(item: NotebookExport.csvFile(corrections)) {
                         Label("Export notebook", systemImage: "square.and.arrow.up")
@@ -84,7 +89,7 @@ struct SettingsView: View {
                         Label("Export notebook", systemImage: "lock.fill")
                     }
                 }
-                
+
                 NavigationLink {
                     AppIconPicker()
                 } label: {
@@ -107,6 +112,22 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    Stepper("\(newWordsPerDay) new words a day", value: $newWordsPerDay, in: 0...50, step: 5)
+                    Picker("Reviews a day", selection: $maxReviewsPerDay) {
+                        Text("50").tag(50)
+                        Text("100").tag(100)
+                        Text("200").tag(200)
+                        Text("No limit").tag(0)
+                    }
+                    Toggle("Play the word out loud", isOn: $autoplayWord)
+                    Toggle("Add lesson words automatically", isOn: $autoAddLessonWords)
+                } header: {
+                    Text("Word review")
+                } footer: {
+                    Text("New words are added to your reviews a few each day, so they don't pile up.")
+                }
+
+                Section {
                     Toggle("Daily reminder", isOn: $reminderOn)
                     if reminderOn {
                         DatePicker("Time", selection: reminderTime, displayedComponents: .hourAndMinute)
@@ -122,7 +143,7 @@ struct SettingsView: View {
                 } footer: {
                     Text("Hides the pet and the evolution screen. Your XP and streak still count.")
                 }
-                
+
                 Section {
                     ForEach(KoreanVoice.allCases) { voice in
                         Button {
@@ -147,7 +168,7 @@ struct SettingsView: View {
                 } footer: {
                     Text("Conversations use a second voice so you can tell the speakers apart.")
                 }
-                
+
                 Section {
                     if let feedbackURL {
                         Link(destination: feedbackURL) {
@@ -198,6 +219,11 @@ struct SettingsView: View {
                 #endif
             }
             .navigationTitle("Settings")
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                }
+            }
             .sheet(isPresented: $showPaywall) {
                 PaywallView()
             }
@@ -219,7 +245,7 @@ struct SettingsView: View {
             }
         }
     }
-    
+
     private var feedbackURL: URL? {
         let info = Bundle.main.infoDictionary
         let version = info?["CFBundleShortVersionString"] as? String ?? "?"

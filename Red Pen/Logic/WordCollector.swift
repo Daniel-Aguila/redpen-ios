@@ -9,9 +9,6 @@ import Foundation
 import SwiftData
 
 enum WordCollector {
-    private static let unitEmoji: [Int: String] = [
-        0: "🔤", 1: "👋", 2: "👨‍👩‍👧", 3: "☀️", 4: "🏫", 5: "🌦️", 6: "🎁", 7: "🏠", 9: "⚽"
-    ]
 
     static func collect(from lesson: Lesson, in unit: CourseUnit, context: ModelContext, fileExisting: Bool = false) {
         let vocab = Dictionary((unit.vocabulary ?? []).map { ($0.korean, $0) }, uniquingKeysWith: { first, _ in first })
@@ -54,7 +51,7 @@ enum WordCollector {
         let key = "unit\(unit.id)"
         let folders = (try? context.fetch(FetchDescriptor<Folder>())) ?? []
         if let existing = folders.first(where: { $0.key == key }) { return existing }
-        let folder = Folder(name: unit.title, emoji: unitEmoji[unit.id] ?? "📚")
+        let folder = Folder(name: unit.title, emoji: unit.emoji)
         folder.key = key
         context.insert(folder)
         return folder

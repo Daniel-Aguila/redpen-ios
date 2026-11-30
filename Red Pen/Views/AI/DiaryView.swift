@@ -36,7 +36,7 @@ struct DiaryView: View {
             }
             .scrollDismissesKeyboard(.interactively)
             .background(NotebookPaper())
-            .navigationTitle("Gochi's diary")
+            .navigationTitle("Diary")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

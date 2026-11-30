@@ -128,7 +128,7 @@ struct PracticeHistoryView: View {
             }
             Text("No stories yet")
                 .font(.headline)
-            Text("Finish a Gochi's practice to get your first story.")
+            Text("Finish a Gochi's quiz to get your first story.")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
@@ -143,7 +143,8 @@ struct SavedPracticeDetail: View {
     @State private var redo = false
     @State private var translating = false
     @State private var translateError: String?
-
+    @Environment(ProStore.self) private var store
+        
     private var current: SavedPractice {
         PracticeLibrary.shared.items.first { $0.id == item.id } ?? item
     }
@@ -159,7 +160,7 @@ struct SavedPracticeDetail: View {
                             subtitle: String(localized: "\(current.date.formatted(date: .abbreviated, time: .omitted)) · \(current.practice.exercises.count) exercises"),
                             color: StoryPalette.color(for: current))
 
-                if needsTranslation {
+                if needsTranslation && store.tier >= .pro {
                     translateButton
                 }
 

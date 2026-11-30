@@ -17,13 +17,6 @@ struct PageTitle: View {
             HStack(spacing: 0) {
                 Text(marked)
                     .foregroundStyle(Color.accentColor)
-                    .background(alignment: .bottom) {
-                        Capsule()
-                            .fill(Color.accentColor.opacity(0.22))
-                            .frame(height: 12)
-                            .offset(y: -4)
-                            .rotationEffect(.degrees(-2))
-                    }
                 Text(rest)
             }
             .font(.largeTitle.weight(.heavy))

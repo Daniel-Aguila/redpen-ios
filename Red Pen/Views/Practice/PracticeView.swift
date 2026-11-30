@@ -19,6 +19,7 @@ struct PracticeView: View {
     @Environment(Wallet.self) private var wallet
     @AppStorage("reviewAskedVersion") private var reviewAskedVersion = ""
     @AppStorage("hideGochi") private var hideGochi = false
+    @AppStorage("selectedTab") private var selectedTab = "home"
 
     @State private var scope: PracticeScope = .all
     @State private var session: [Exercise] = []
@@ -36,6 +37,8 @@ struct PracticeView: View {
     @State private var showShop = false
     @State private var showGochiPractice = false
     @State private var showDiary = false
+    @State private var showHistory = false
+    @State private var playing: Lesson?
     @State private var practiceToRun: SavedPractice?
     @State private var redoCandidate: SavedPractice?
     @State private var showWordReview = false
@@ -64,7 +67,7 @@ struct PracticeView: View {
     private var due: [Correction] {
         pool.filter { $0.dueDate <= .now }
     }
-    
+
     private var wordFolders: [Folder] {
         folders.filter(\.hasWords)
     }
@@ -78,15 +81,13 @@ struct PracticeView: View {
         Scheduler.wordQueue(wordPool, all: words, newPerDay: newWordsPerDay, maxReviews: maxReviewsPerDay).count
     }
 
+    private var nextLesson: Lesson? {
+        CourseStore.shared.nextLesson { $0.isFree || store.tier >= .plus }
+    }
+
     private var scopeFolder: Folder? {
         if case .folder(let f) = scope { return f }
         return nil
-    }
-
-    private var dueByType: [(type: MistakeType, count: Int)] {
-        MistakeType.allCases
-            .map { type in (type, due.filter { $0.type == type }.count) }
-            .filter { $0.count > 0 }
     }
 
     private var cheer: (emoji: String, text: String) {
@@ -105,8 +106,19 @@ struct PracticeView: View {
                 if session.isEmpty {
                     startView
                 } else if index < session.count {
-                    ProgressView(value: Double(index), total: Double(session.count))
-                        .padding()
+                    HStack(spacing: 14) {
+                        Button {
+                            session = []
+                        } label: {
+                            Image(systemName: "xmark")
+                                .font(.headline)
+                                .foregroundStyle(.secondary)
+                        }
+                        .accessibilityLabel("Close")
+                        ProgressView(value: Double(index), total: Double(session.count))
+                            .tint(Color.gochiRed)
+                    }
+                    .padding()
                     ExerciseCardView(exercise: session[index], xp: progress.xp) { rating in
                         finish(rating)
                     } onUpsell: {
@@ -178,6 +190,15 @@ struct PracticeView: View {
             .fullScreenCover(isPresented: $showWordReview) {
                 WordReviewView(folder: wordFolder)
             }
+            .fullScreenCover(item: $playing) { lesson in
+                LessonPlayerView(lesson: lesson)
+            }
+            .fullScreenCover(isPresented: $showDiary) {
+                DiaryView()
+            }
+            .navigationDestination(isPresented: $showHistory) {
+                PracticeHistoryView()
+            }
             .proConsent($pendingPro)
             .confirmationDialog("Your mistakes are mostly the same as last time",
                                 isPresented: Binding(get: { redoCandidate != nil }, set: { if !$0 { redoCandidate = nil } }),
@@ -205,196 +226,200 @@ struct PracticeView: View {
 
     private var startView: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 20) {
-                PageTitle(marked: "연습", subtitle: "Practice your mistakes")
-                    .padding(.leading, 20)
+            VStack(alignment: .leading, spacing: 18) {
+                greeting
+                continueButton
 
-                NavigationLink {
-                    CourseView()
-                } label: {
-                    LessonsEntryCard()
-                }
-                .buttonStyle(.plain)
-                
-                HStack(spacing: 12) {
-                    Button {
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
+                    hubBox("Words", subtitle: wordsSubtitle,
+                           symbol: "rectangle.on.rectangle.angled", color: .green) {
                         showWordReview = true
-                    } label: {
-                        HStack(spacing: 12) {
-                            Image(systemName: "rectangle.on.rectangle.angled")
-                                .foregroundStyle(Color.gochiRed)
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text("Words")
-                                    .font(.subheadline.weight(.semibold))
-                                if words.isEmpty {
-                                    Text("Finish a lesson to collect words")
-                                        .font(.caption)
-                                        .foregroundStyle(.secondary)
-                                } else if wordsReady == 0 {
-                                    Text("All caught up")
-                                        .font(.caption)
-                                        .foregroundStyle(.secondary)
-                                } else {
-                                    Text("\(wordsReady) words want to say hi again")
-                                        .font(.caption)
-                                        .foregroundStyle(.secondary)
-                                }
-                            }
-                            Spacer()
-                        }
-                        .contentShape(Rectangle())
-                    }
-                    .buttonStyle(.plain)
-
-                    if wordFolders.isEmpty {
-                        Image(systemName: "chevron.right")
-                            .font(.caption.weight(.semibold))
-                            .foregroundStyle(.secondary)
-                    } else {
-                        Menu {
-                            Button("All words") { wordFolder = nil }
-                            ForEach(wordFolders) { f in
-                                Button {
-                                    wordFolder = f
-                                } label: {
-                                    Text(verbatim: "\(f.emoji) \(f.name)")
-                                }
-                            }
-                        } label: {
-                            HStack(spacing: 4) {
-                                Text(verbatim: wordFolder.map { "\($0.emoji) \($0.name)" } ?? String(localized: "All"))
-                                    .lineLimit(1)
-                                Image(systemName: "chevron.up.chevron.down")
-                            }
-                            .font(.caption.weight(.semibold))
-                            .foregroundStyle(.primary)
-                            .padding(.horizontal, 10)
-                            .padding(.vertical, 7)
-                            .background(Color.primary.opacity(0.06), in: Capsule())
+                    } badge: {
+                        if !wordFolders.isEmpty {
+                            folderMenu(title: wordFolder.map { "\($0.emoji) \($0.name)" },
+                                       folders: wordFolders) { wordFolder = $0 }
                         }
                     }
-                }
-                .padding()
-                .softCard()
 
-                VStack(spacing: 16) {
-                    if folders.contains(where: \.showsInMistakes) {
-                        FolderChipsBar(
-                            folders: folders.filter(\.showsInMistakes),
-                            selected: scopeFolder,
-                            count: { f in
-                                corrections.filter { $0.dueDate <= .now && (f == nil || $0.folder == f) }.count
-                            },
-                            onSelect: { f in
-                                scope = f.map { PracticeScope.folder($0) } ?? .all
-                            },
-                            showsAdd: false,
-                            inset: 0
-                        )
-                    }
-
-                    if due.isEmpty {
-                        if pool.isEmpty {
-                            Text("📭")
-                                .font(.system(size: 56))
-                            Text("Nothing here yet")
-                                .font(.title2.weight(.bold))
-                        } else {
-                            Text("🎉")
-                                .font(.system(size: 56))
-                            Text("다 했어요!")
-                                .font(.title2.weight(.bold))
-                            Text("You're all caught up. New mistakes will show up here when they're due.")
-                                .multilineTextAlignment(.center)
-                                .foregroundStyle(.secondary)
-                            Button {
-                                start(pool)
-                            } label: {
-                                Label("Review all \(pool.count)", systemImage: "arrow.clockwise")
-                                    .frame(maxWidth: .infinity)
-                            }
-                            .buttonStyle(.borderedProminent)
-                            .controlSize(.large)
-                        }
-                    } else {
-                        Text("\(due.count)")
-                            .font(.system(size: 64, weight: .bold))
-                            .foregroundStyle(Color.accentColor)
-                        (due.count == 1 ? Text("mistake ready") : Text("mistakes ready"))
-                            .foregroundStyle(.secondary)
-
-                        HStack(spacing: 8) {
-                            ForEach(dueByType, id: \.type) { item in
-                                Label("\(item.count)", systemImage: item.type.symbol)
-                                    .font(.caption.weight(.semibold))
-                                    .foregroundStyle(.white)
-                                    .padding(.horizontal, 10)
-                                    .padding(.vertical, 5)
-                                    .background(item.type.color, in: Capsule())
-                            }
-                        }
-
-                        Button {
+                    hubBox("Mistakes", subtitle: mistakesSubtitle,
+                           symbol: "pencil.line", color: .gochiRed) {
+                        if !due.isEmpty {
                             start(due)
-                        } label: {
-                            Label("Start", systemImage: "play.fill")
-                                .frame(maxWidth: .infinity)
+                        } else if !pool.isEmpty {
+                            start(pool)
+                        } else {
+                            selectedTab = "notebook"
                         }
-                        .buttonStyle(.borderedProminent)
-                        .controlSize(.large)
-
-                        if pool.count > due.count {
-                            Button {
-                                start(pool)
-                            } label: {
-                                Label("Review all \(pool.count)", systemImage: "arrow.clockwise")
-                                    .frame(maxWidth: .infinity)
+                    } badge: {
+                        if folders.contains(where: \.showsInMistakes) {
+                            folderMenu(title: scopeFolder.map { "\($0.emoji) \($0.name)" },
+                                       folders: folders.filter(\.showsInMistakes)) { f in
+                                scope = f.map { PracticeScope.folder($0) } ?? .all
                             }
-                            .buttonStyle(.bordered)
-                            .controlSize(.large)
                         }
                     }
-                }
-                .frame(maxWidth: .infinity)
-                .card()
 
-                if !corrections.isEmpty {
-                    ProFeatureCard(title: "Gochi's practice",
-                                   subtitle: isPro ? "Exercises and a story from your mistakes" : "Personal practice with Pro",
-                                   symbol: "wand.and.stars",
-                                   isPro: isPro) {
-                        if isPro { withConsent { openGochiPractice() } } else { showProPaywall = true }
-                    }
-                }
-
-                ProFeatureCard(title: "Gochi's diary",
-                               subtitle: isPro ? "Write in Korean, Gochi corrects it" : "Personal corrections with Pro",
-                               symbol: "book.pages",
-                               isPro: isPro) {
-                    if isPro { withConsent { showDiary = true } } else { showProPaywall = true }
-                }
-
-                if isPro {
-                    NavigationLink {
-                        PracticeHistoryView()
-                    } label: {
-                        HStack(spacing: 12) {
-                            Image(systemName: "books.vertical.fill")
-                                .foregroundStyle(Color.gochiRed)
-                            Text("My stories and past practice")
-                                .font(.subheadline.weight(.semibold))
-                            Spacer()
-                            Image(systemName: "chevron.right")
-                                .font(.caption.weight(.semibold))
-                                .foregroundStyle(.secondary)
+                    hubBox("Gochi's quiz", subtitle: Text("New questions made from your mistakes"),
+                           symbol: "wand.and.stars", color: .orange) {
+                        if !isPro {
+                            showProPaywall = true
+                        } else if corrections.isEmpty {
+                            selectedTab = "notebook"
+                        } else {
+                            withConsent { openGochiPractice() }
                         }
-                        .padding()
-                        .softCard()
+                    } badge: {
+                        if !isPro { lockBadge }
                     }
-                    .buttonStyle(.plain)
+
+                    hubBox("Diary", subtitle: Text("Write about your day, Gochi checks it"),
+                           symbol: "book.pages", color: .teal) {
+                        if isPro { withConsent { showDiary = true } } else { showProPaywall = true }
+                    } badge: {
+                        if !isPro { lockBadge }
+                    }
+                }
+
+                hubBox("Stories", subtitle: Text("Your stories and past practice"),
+                       symbol: "books.vertical.fill", color: .purple) {
+                    if isPro { showHistory = true } else { showProPaywall = true }
+                } badge: {
+                    if !isPro { lockBadge }
                 }
             }
             .padding()
+        }
+    }
+
+    private var greeting: some View {
+        HStack(alignment: .center, spacing: 12) {
+            if !hideGochi {
+                GochiView(xp: progress.xp, mood: .happy)
+                    .frame(width: 64, height: 64)
+            }
+            Text("안녕! What shall we do today?")
+                .font(.headline)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(14)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .softCard()
+        }
+    }
+
+    private var continueButton: some View {
+        Button {
+            if let nextLesson {
+                playing = nextLesson
+            } else {
+                selectedTab = "lessons"
+            }
+        } label: {
+            HStack(spacing: 12) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Continue with lessons")
+                        .font(.title3.weight(.bold))
+                    lessonsSubtitle
+                        .font(.subheadline)
+                        .opacity(0.9)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.headline)
+            }
+            .foregroundStyle(.white)
+            .padding(18)
+            .background(Color.gochiRed, in: .rect(cornerRadius: 20))
+            .shadow(color: Color.gochiRed.opacity(0.3), radius: 10, y: 5)
+        }
+        .buttonStyle(PressableStyle())
+    }
+
+    private var lessonsSubtitle: Text {
+        if let nextLesson {
+            Text(verbatim: nextLesson.title)
+        } else {
+            Text("See all lessons")
+        }
+    }
+
+    private var wordsSubtitle: Text {
+        if words.isEmpty {
+            Text("Finish a lesson to collect words")
+        } else if wordsReady == 0 {
+            Text("All caught up")
+        } else {
+            Text("\(wordsReady) words want to say hi again")
+        }
+    }
+
+    private var mistakesSubtitle: Text {
+        if !due.isEmpty {
+            Text("Fix \(due.count) from your notebook")
+        } else if !pool.isEmpty {
+            Text("All caught up. Tap to review again.")
+        } else {
+            Text("Nothing here yet")
+        }
+    }
+
+    private var lockBadge: some View {
+        Label("Pro", systemImage: "lock.fill")
+            .font(.caption2.weight(.bold))
+            .foregroundStyle(.secondary)
+    }
+
+    private func folderMenu(title: String?, folders: [Folder], onSelect: @escaping (Folder?) -> Void) -> some View {
+        Menu {
+            Button("All") { onSelect(nil) }
+            ForEach(folders) { f in
+                Button {
+                    onSelect(f)
+                } label: {
+                    Text(verbatim: "\(f.emoji) \(f.name)")
+                }
+            }
+        } label: {
+            HStack(spacing: 3) {
+                Text(verbatim: title ?? String(localized: "All"))
+                    .lineLimit(1)
+                Image(systemName: "chevron.up.chevron.down")
+            }
+            .font(.caption2.weight(.semibold))
+            .foregroundStyle(.primary)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 5)
+            .background(Color.primary.opacity(0.06), in: Capsule())
+            .frame(maxWidth: 96, alignment: .trailing)
+        }
+    }
+
+    private func hubBox<Badge: View>(_ title: LocalizedStringKey, subtitle: Text, symbol: String, color: Color,
+                                     action: @escaping () -> Void,
+                                     @ViewBuilder badge: () -> Badge) -> some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 8) {
+                Image(systemName: symbol)
+                    .font(.headline)
+                    .foregroundStyle(.white)
+                    .frame(width: 36, height: 36)
+                    .background(color, in: .rect(cornerRadius: 10))
+                Text(title)
+                    .font(.headline)
+                subtitle
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+            }
+            .frame(maxWidth: .infinity, minHeight: 116, alignment: .topLeading)
+            .padding(14)
+            .softCard()
+        }
+        .buttonStyle(PressableStyle())
+        .overlay(alignment: .topTrailing) {
+            badge()
+                .padding(12)
         }
     }
 
@@ -469,7 +494,7 @@ struct PracticeView: View {
         sessionXP = 0
         sessionTangerines = 0
     }
-    
+
     private func withConsent(_ run: @escaping () -> Void) {
         if ProConsent.agreed { run() } else { pendingPro = run }
     }

@@ -13,6 +13,7 @@ struct StatsView: View {
     @Environment(ProStore.self) private var store
     @State private var gochiTaps = 0
     @State private var showPaywall = false
+    @State private var showSettings = false
     @AppStorage("hideGochi") private var hideGochi = false
 
     private struct TypeMastery: Identifiable {
@@ -106,12 +107,23 @@ struct StatsView: View {
             }
             .background(NotebookPaper())
             .hardTopEdge()
-            .navigationTitle("Stats")
+            .navigationTitle("Me")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) {
                     Text("")
                 }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showSettings = true
+                    } label: {
+                        Label("Settings", systemImage: "gearshape")
+                            .labelStyle(.titleAndIcon)
+                    }
+                }
+            }
+            .sheet(isPresented: $showSettings) {
+                SettingsView()
             }
             .sheet(isPresented: $showPaywall) {
                 PaywallView()

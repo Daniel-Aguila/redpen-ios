@@ -28,6 +28,9 @@ struct Red_PenApp: App {
     
     init() {
         CourseStore.shared.migrateToV2()
+        if UserDefaults.standard.string(forKey: "selectedTab") == "settings" {
+            UserDefaults.standard.set("stats", forKey: "selectedTab")
+        }
     }
 
     static func makeContainer(sync: Bool) -> ModelContainer {
@@ -50,17 +53,19 @@ struct Red_PenApp: App {
                 Tab("Practice", systemImage: "target", value: "practice") {
                     PracticeView()
                 }
+                Tab("Lessons", systemImage: "graduationcap.fill", value: "lessons") {
+                    NavigationStack {
+                        CourseView()
+                    }
+                }
                 Tab("Notebook", systemImage: "book.closed", value: "notebook") {
                     NotebookView()
                 }
                 Tab("Home", systemImage: "house.fill", value: "home") {
                     HabitatView()
                 }
-                Tab("Stats", systemImage: "chart.bar", value: "stats") {
+                Tab("Me", systemImage: "person.crop.circle", value: "stats") {
                     StatsView()
-                }
-                Tab("Settings", systemImage: "gearshape", value: "settings") {
-                    SettingsView()
                 }
             }
             .fullScreenCover(isPresented: Binding(
