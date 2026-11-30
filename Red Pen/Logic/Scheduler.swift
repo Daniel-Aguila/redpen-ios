@@ -44,7 +44,8 @@ enum Scheduler {
             item.intervalDays = item.intervalDays == 0 ? 3 : max(item.intervalDays + 2, Int(Double(item.intervalDays) * item.ease * 1.3))
             item.ease += 0.15
         }
-        item.dueDate = Calendar.current.date(byAdding: .day, value: item.intervalDays, to: .now) ?? .now
+        let nextReviewDay = Calendar.current.date(byAdding: .day, value: item.intervalDays, to: .now) ?? .now
+        item.dueDate = item.intervalDays == 0 ? .now : Calendar.current.startOfDay(for: nextReviewDay)
     }
     
     static func isMastered(_ c: Correction) -> Bool {
