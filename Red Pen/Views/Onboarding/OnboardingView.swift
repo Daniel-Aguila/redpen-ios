@@ -109,10 +109,12 @@ struct OnboardingView: View {
 
     private var howPage: some View {
         VStack(alignment: .leading, spacing: 18) {
-            Text("Two ways to learn")
+            Text("Three ways to learn")
                 .font(.largeTitle.weight(.heavy))
             featureCard(emoji: "📚", title: "Lessons with Gochi",
                         text: "Short lessons from Hangul to real conversations.")
+            featureCard(emoji: "🃏", title: "Words and flashcards",
+                        text: "Every word from your lessons is saved. Tap any word to see what it means, then review with flashcards.")
             featureCard(emoji: "📝", title: "Your mistake notebook",
                         text: "When someone corrects your Korean, tap the red + and save it. Gochi turns it into practice.")
             exampleCard

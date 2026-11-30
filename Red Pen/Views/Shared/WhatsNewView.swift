@@ -8,11 +8,12 @@
 import SwiftUI
 
 struct WhatsNewView: View {
-    static let version = "1.2"
+    static let version = "1.3"
 
     @Environment(\.dismiss) private var dismiss
     @Environment(ProgressStore.self) private var progress
     @AppStorage("selectedTab") private var selectedTab = "practice"
+    @AppStorage("hideGochi") private var hideGochi = false
     @State private var flips = 0
 
     var body: some View {
@@ -26,22 +27,24 @@ struct WhatsNewView: View {
                 .padding(.vertical, 4)
                 .background(Color.accentColor.opacity(0.15), in: Capsule())
 
-            GochiView(xp: progress.xp, celebrate: flips)
-                .frame(height: 140)
+            if !hideGochi {
+                GochiView(xp: progress.xp, celebrate: flips)
+                    .frame(height: 120)
+            }
 
-            Text("Gochi's big update")
+            Text("Every word, explained")
                 .font(.largeTitle.weight(.heavy))
                 .multilineTextAlignment(.center)
 
             VStack(alignment: .leading, spacing: 14) {
-                row("graduationcap.fill", .taegeukBlue,
-                    "Lessons", "From Hangul to real conversations, with Gochi as your teacher.")
-                row("house.fill", .orange,
-                    "Gochi's home", "A hot spring to decorate with 🍊 you earn by practicing.")
-                row("square.and.arrow.up.fill", .green,
-                    "Save from any app", "Got corrected in KakaoTalk or HelloTalk? Share it straight to Gochimi.")
-                row("star.fill", .gochiRed,
-                    "Plus and Pro", "Streak freezes, smart review, and personal help for every mistake.")
+                row("hand.tap.fill", .taegeukBlue,
+                    "Tap any word", "See its meaning, dictionary form and every conjugation. Plus adds Korea's national dictionary in your language.")
+                row("rectangle.stack.fill", .green,
+                    "Words and flashcards", "Words from your lessons are saved for you. Add your own for free and review them with flashcards.")
+                row("graduationcap.fill", .orange,
+                    "Deeper lessons", "Units 1 to 10 rebuilt with listening, typing, matching and real dialogues.")
+                row("waveform", .gochiRed,
+                    "Natural Korean voices", "Every line and word has natural audio, even offline. Pick a voice in Settings.")
             }
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
