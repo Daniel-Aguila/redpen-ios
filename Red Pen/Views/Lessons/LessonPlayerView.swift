@@ -17,6 +17,7 @@ struct LessonPlayerView: View {
     @Environment(ProStore.self) private var store
     @Environment(Wallet.self) private var wallet
     @AppStorage("hideGochi") private var hideGochi = false
+    @AppStorage("autoAddLessonWords") private var autoAddWords = true
 
     @State private var index = 0
     @State private var picked: Int?
@@ -789,6 +790,9 @@ struct LessonPlayerView: View {
     private func finish() {
         let firstTime = !CourseStore.shared.isDone(lesson)
         CourseStore.shared.markDone(lesson)
+        if autoAddWords, let unit = WordCollector.unit(containing: lesson) {
+            WordCollector.collect(from: lesson, in: unit, context: modelContext)
+        }
         if firstTime {
             earned = wallet.earn(20)
             progress.earn(15)

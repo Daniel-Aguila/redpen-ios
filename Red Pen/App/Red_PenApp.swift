@@ -17,6 +17,7 @@ struct Red_PenApp: App {
     @AppStorage("hideGochi") private var hideGochi = false
     @AppStorage("iCloudSync") private var iCloudSync = false
     @AppStorage("reminderMinutes") private var reminderMinutes = 20 * 60
+    @AppStorage("wordsBackfilled") private var wordsBackfilled = false
     @Environment(\.scenePhase) private var scenePhase
     @State private var progress = ProgressStore()
     @State private var store = ProStore()
@@ -113,6 +114,11 @@ struct Red_PenApp: App {
             .environment(store)
             .environment(wallet)
             .task { await store.start { wallet.addPurchased($0) } }
+            .task {
+                guard !wordsBackfilled else { return }
+                WordCollector.backfill(context: container.mainContext)
+                wordsBackfilled = true
+            }
         }
         .modelContainer(container)
     }
