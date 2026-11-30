@@ -43,6 +43,7 @@ struct LessonPlayerView: View {
     @State private var revealedLines: Set<Int> = []
     @State private var typedAnswer = ""
     @State private var showHint = false
+    @State private var tappedWord: TappedWord?
     
     @FocusState private var typingFocused: Bool
     
@@ -76,6 +77,9 @@ struct LessonPlayerView: View {
         .sensoryFeedback(.error, trigger: wobble)
         .onAppear(perform: prepare)
         .onDisappear { Speaker.shared.stop() }
+        .sheet(item: $tappedWord) { tapped in
+            WordDetailSheet(gloss: tapped.gloss)
+        }
         .task(id: index) {
             if step.kind == .example, let ko = step.ko {
                 try? await Task.sleep(for: .milliseconds(250))
@@ -424,41 +428,41 @@ struct LessonPlayerView: View {
     }
         
     private var readView: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            ForEach(Array((step.readingLines ?? []).enumerated()), id: \.offset) { i, line in
-                Button {
+        let readingLines = step.readingLines ?? []
+        return VStack(alignment: .leading, spacing: 0) {
+            ForEach(Array(readingLines.enumerated()), id: \.offset) { lineIndex, line in
+                VStack(alignment: .leading, spacing: 4) {
+                    HStack(alignment: .firstTextBaseline, spacing: 8) {
+                        TappableKorean(text: line.korean, gloss: line.wordGloss) { wordGloss in
+                            tappedWord = TappedWord(gloss: wordGloss)
+                        }
+                        Spacer(minLength: 0)
+                        Image(systemName: heardLines.contains(lineIndex) ? "speaker.wave.2.fill" : "speaker.wave.2")
+                            .font(.caption)
+                            .foregroundStyle(Color.gochiRed)
+                    }
+                    if revealedLines.contains(lineIndex) {
+                        Text(verbatim: line.translation)
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                            .transition(.opacity)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.vertical, 12)
+                .contentShape(Rectangle())
+                .onTapGesture {
                     Speaker.shared.speak(line.korean, voiceTag: line.voiceTag ?? step.voiceTag)
                     withAnimation(.snappy) {
-                        if heardLines.contains(i) {
-                            revealedLines.insert(i)
+                        if heardLines.contains(lineIndex) {
+                            revealedLines.insert(lineIndex)
                         } else {
-                            heardLines.insert(i)
+                            heardLines.insert(lineIndex)
                         }
                     }
-                } label: {
-                    VStack(alignment: .leading, spacing: 4) {
-                        HStack(alignment: .firstTextBaseline, spacing: 8) {
-                            Text(verbatim: line.korean)
-                                .font(.title3.weight(.semibold))
-                                .fixedSize(horizontal: false, vertical: true)
-                            Spacer(minLength: 0)
-                            Image(systemName: heardLines.contains(i) ? "speaker.wave.2.fill" : "speaker.wave.2")
-                                .font(.caption)
-                                .foregroundStyle(Color.gochiRed)
-                        }
-                        if revealedLines.contains(i) {
-                            Text(verbatim: line.translation)
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                                .transition(.opacity)
-                        }
-                    }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.vertical, 12)
-                    .contentShape(Rectangle())
                 }
-                .buttonStyle(.plain)
-                if i < (step.readingLines?.count ?? 0) - 1 {
+                .accessibilityAddTraits(.isButton)
+                if lineIndex < readingLines.count - 1 {
                     Divider()
                 }
             }
@@ -469,33 +473,35 @@ struct LessonPlayerView: View {
     }
 
     private var exampleCard: some View {
-        Button {
-            Speaker.shared.speak(step.ko ?? "", voiceTag: step.voiceTag)
-        } label: {
-            VStack(spacing: 10) {
-                Text(verbatim: step.ko ?? "")
-                    .font(.system(size: 34, weight: .bold))
-                    .multilineTextAlignment(.center)
-                Text(verbatim: step.translation ?? "")
+        VStack(spacing: 10) {
+            TappableKorean(text: step.ko ?? "", gloss: step.wordGloss,
+                           font: .system(size: 34, weight: .bold), spacing: 8) { wordGloss in
+                tappedWord = TappedWord(gloss: wordGloss)
+            }
+            .multilineTextAlignment(.center)
+            Text(verbatim: step.translation ?? "")
+                .foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
+            if let tip = step.tip {
+                Text(verbatim: tip)
+                    .font(.footnote)
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
-                if let tip = step.tip {
-                    Text(verbatim: tip)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .multilineTextAlignment(.center)
-                        .padding(.top, 2)
-                }
-                Image(systemName: "speaker.wave.2.fill")
-                    .foregroundStyle(Color.gochiRed)
-                    .padding(.top, 4)
+                    .padding(.top, 2)
             }
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 28)
-            .padding(.horizontal)
-            .softCard()
+            Image(systemName: "speaker.wave.2.fill")
+                .foregroundStyle(Color.gochiRed)
+                .padding(.top, 4)
         }
-        .buttonStyle(.plain)
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 28)
+        .padding(.horizontal)
+        .softCard()
+        .contentShape(Rectangle())
+        .onTapGesture {
+            Speaker.shared.speak(step.ko ?? "", voiceTag: step.voiceTag)
+        }
+        .accessibilityAddTraits(.isButton)
     }
 
     private var choiceView: some View {
@@ -813,7 +819,7 @@ struct WordFlow: Layout {
         var widest: CGFloat = 0
         for view in subviews {
             let size = view.sizeThatFits(.unspecified)
-            if x + size.width > maxWidth, x > 0 {
+            if x + size.width > maxWidth + 0.5, x > 0 {
                 x = 0
                 y += rowHeight + spacing
                 rowHeight = 0
@@ -831,7 +837,7 @@ struct WordFlow: Layout {
         var rowHeight: CGFloat = 0
         for view in subviews {
             let size = view.sizeThatFits(.unspecified)
-            if x + size.width > bounds.maxX, x > bounds.minX {
+            if x + size.width > bounds.maxX + 0.5, x > bounds.minX {
                 x = bounds.minX
                 y += rowHeight + spacing
                 rowHeight = 0

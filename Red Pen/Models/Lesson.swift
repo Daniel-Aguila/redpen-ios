@@ -50,10 +50,11 @@ struct CourseWord: Codable, Hashable {
     let meaning: String
     let partOfSpeech: PartOfSpeech
     var irregularType: String?
+    var forms: [String: String]?
 
     enum CodingKeys: String, CodingKey {
         case korean = "ko"
-        case meaning
+        case meaning, forms
         case partOfSpeech = "pos"
         case irregularType = "irregular"
     }
