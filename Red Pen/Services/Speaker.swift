@@ -40,9 +40,10 @@ final class Speaker {
     private lazy var bestDeviceVoice: AVSpeechSynthesisVoice? = Self.findBestDeviceVoice()
 
     private init() {
-        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
+        DispatchQueue.global(qos: .userInitiated).async {
+            try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
+        }
     }
-
     func speak(_ text: String, voiceTag: String? = nil, language: String = "ko-KR") {
         stop()
         if language == "ko-KR", playClip(for: text, voiceTag: voiceTag) { return }
