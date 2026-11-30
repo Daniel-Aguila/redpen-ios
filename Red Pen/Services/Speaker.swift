@@ -31,29 +31,48 @@ enum KoreanVoice: String, CaseIterable, Identifiable {
     }
 }
 
-final class Speaker {
+final class Speaker: @unchecked Sendable {
     static let shared = Speaker()
 
     private let synthesizer = AVSpeechSynthesizer()
     private var player: AVAudioPlayer?
     private lazy var clips: [String: [String: String]] = Self.loadClips()
     private lazy var bestDeviceVoice: AVSpeechSynthesisVoice? = Self.findBestDeviceVoice()
+    private let audioQueue = DispatchQueue(label: "gochimi.speaker.audio", qos: .userInitiated)
 
     private init() {
-        DispatchQueue.global(qos: .userInitiated).async {
+        audioQueue.async {
             try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
         }
     }
+    
     func speak(_ text: String, voiceTag: String? = nil, language: String = "ko-KR") {
         stop()
-        if language == "ko-KR", playClip(for: text, voiceTag: voiceTag) { return }
-        let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = language == "ko-KR" ? bestDeviceVoice : AVSpeechSynthesisVoice(language: language)
-        utterance.rate = 0.45
-        synthesizer.speak(utterance)
+        whenSessionIsActive { [self] in
+            if language == "ko-KR", playClip(for: text, voiceTag: voiceTag) { return }
+            let utterance = AVSpeechUtterance(string: text)
+            utterance.voice = language == "ko-KR" ? bestDeviceVoice : AVSpeechSynthesisVoice(language: language)
+            utterance.rate = 0.45
+            synthesizer.speak(utterance)
+        }
+    }
+
+    private var pendingRequest = 0
+
+    private func whenSessionIsActive(_ action: @escaping () -> Void) {
+        pendingRequest += 1
+        let thisRequest = pendingRequest
+        audioQueue.async { [self] in
+            try? AVAudioSession.sharedInstance().setActive(true)
+            DispatchQueue.main.async { [self] in
+                guard thisRequest == pendingRequest else { return }
+                action()
+            }
+        }
     }
 
     func stop() {
+        pendingRequest += 1
         player?.stop()
         if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
     }
