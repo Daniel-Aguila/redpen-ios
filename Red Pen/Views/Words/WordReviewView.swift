@@ -25,6 +25,7 @@ struct WordReviewView: View {
     @State private var hop = 0
 
     private var current: Word? { index < queue.count ? queue[index] : nil }
+    var folder: Folder? = nil
 
     var body: some View {
         VStack(spacing: 0) {
@@ -183,7 +184,8 @@ struct WordReviewView: View {
     private func start() {
         guard !started else { return }
         started = true
-        queue = Scheduler.wordQueue(words, newPerDay: newWordsPerDay, maxReviews: maxReviewsPerDay)
+        let pool = folder == nil ? words : words.filter { $0.folder == folder }
+        queue = Scheduler.wordQueue(pool, all: words, newPerDay: newWordsPerDay, maxReviews: maxReviewsPerDay)
     }
 
     private func rate(_ rating: Rating) {

@@ -237,9 +237,9 @@ struct PracticeView: View {
                 .buttonStyle(.plain)
 
                 VStack(spacing: 16) {
-                    if !folders.isEmpty {
+                    if folders.contains(where: \.showsInMistakes) {
                         FolderChipsBar(
-                            folders: folders,
+                            folders: folders.filter(\.showsInMistakes),
                             selected: scopeFolder,
                             count: { f in
                                 corrections.filter { $0.dueDate <= .now && (f == nil || $0.folder == f) }.count

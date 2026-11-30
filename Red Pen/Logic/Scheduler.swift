@@ -51,10 +51,10 @@ enum Scheduler {
         c.isLearned || c.intervalDays >= 7
     }
 
-    static func wordQueue(_ words: [Word], newPerDay: Int, maxReviews: Int) -> [Word] {
+    static func wordQueue(_ words: [Word], all: [Word]? = nil, newPerDay: Int, maxReviews: Int) -> [Word] {
         let startOfDay = Calendar.current.startOfDay(for: .now)
         let due = words.filter(\.isDue).sorted { $0.dueDate < $1.dueDate }
-        let introducedToday = words.filter { ($0.introducedAt ?? .distantPast) >= startOfDay }.count
+        let introducedToday = (all ?? words).filter { ($0.introducedAt ?? .distantPast) >= startOfDay }.count
         let newSlots = max(0, newPerDay - introducedToday)
         let fresh = words.filter(\.isNew).sorted { $0.createdAt < $1.createdAt }.prefix(newSlots)
         let reviews = maxReviews > 0 ? Array(due.prefix(maxReviews)) : due

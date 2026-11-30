@@ -22,7 +22,7 @@ final class Word {
     var sourceRaw: String = WordSource.mine.rawValue
     var lessonID: String = ""
     var createdAt: Date = Date.now
-
+    var folder: Folder?
     var introducedAt: Date? = nil
     var dueDate: Date = Date.now
     var intervalDays: Int = 0

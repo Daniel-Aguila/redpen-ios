@@ -20,6 +20,7 @@ struct ContentView: View {
     @State private var selection = Set<Correction.ID>()
     @State private var showingDeleteConfirm = false
     @State private var showLearned = false
+    @Binding var section: NotebookSection
 
     @Query(sort: \Correction.createdAt, order: .reverse)
     private var corrections: [Correction]
@@ -73,7 +74,7 @@ struct ContentView: View {
 
                 if !corrections.isEmpty && !isSelecting {
                     FolderChipsBar(
-                        folders: folders,
+                        folders: folders.filter(\.showsInMistakes),
                         selected: selectedFolder,
                         count: { f in
                             f == nil ? corrections.count : corrections.filter { $0.folder == f }.count
@@ -229,7 +230,9 @@ struct ContentView: View {
                     }
                 }
                 ToolbarItem(placement: .principal) {
-                    Text("")
+                    if !isSelecting {
+                        NotebookSectionPicker(section: $section)
+                    }
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     if !corrections.isEmpty {
@@ -372,7 +375,7 @@ extension View {
 }
 
 #Preview {
-    ContentView()
+    ContentView(section: .constant(.mistakes))
         .modelContainer(for: [Correction.self, Folder.self], inMemory: true)
         .environment(ProgressStore())
 }
