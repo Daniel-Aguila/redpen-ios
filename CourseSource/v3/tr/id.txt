@@ -1,0 +1,1283 @@
+0|안녕! Aku Gochi. Huruf Korea disebut Hangul. Raja Sejong merancangnya pada tahun 1443 supaya mudah dipelajari, dan kamu akan bisa membacanya dalam enam pelajaran singkat.
+1|Huruf-huruf ditumpuk menjadi blok. Setiap blok adalah satu suku kata: 한 + 글 = 한글.
+2|Vokal tidak bisa berdiri sendiri, jadi ia ditaruh di samping ㅇ. Di awal blok, ㅇ tidak dibaca.
+3|eu, seperti 'eu' dalam bahasa Sunda, dengan bibir ditarik ke samping
+4|Vokal tegak (ㅏ ㅓ ㅣ) ditaruh di kanan ㅇ. Vokal mendatar (ㅗ ㅜ ㅡ) ditaruh di bawahnya.
+5|Vokal bergaris panjang ditaruh di kanan atau di bawah
+6|Bentuk
+7|Vokal
+8|Bunyi
+9|garis di kanan
+10|=
+11|garis di kiri
+12|=
+13|garis di atas
+14|=
+15|garis di bawah
+16|=
+17|=
+18|어: seperti 'o' pada 'tolong', dengan mulut lebih terbuka.
+19|=
+20|=
+21|=
+22|=
+23|Tips mengetik: tambahkan papan ketik Korea di Pengaturan → Umum → Papan Ketik → Papan Ketik → Tambah Papan Ketik Baru → Korea (Standar). Lalu ketuk tombol bola dunia untuk berganti.
+24|Ketik 아이 (anak).
+25|ㅇ lalu ㅏ, kemudian ㅇ lalu ㅣ.
+26|ㄱ ㄷ ㅂ ㅈ terdengar lembut, di antara g dan k, d dan t, b dan p, j dan c.
+27|Huruf
+28|Dengan ㅏ
+29|=
+30|=
+31|=
+32|=
+33|=
+34|=
+35|=
+36|=
+37|=
+38|=
+39|=
+40|=
+41|=
+42|=
+43|Bentuknya menggambarkan mulutmu: ㄱ adalah pangkal lidah yang menyentuh langit-langit, ㄴ adalah ujung lidah yang menyentuh belakang gigi, dan ㅁ adalah bibir yang tertutup.
+44|penyanyi
+45|=
+46|=
+47|=
+48|=
+49|ㅈ adalah j.
+50|Ketik 바다 (laut).
+51|Tambahkan satu garis pendek lagi pada vokal, dan ia mendapat bunyi 'y' di depannya.
+52|Vokal Y
+53|Vokal Y
+54|Contoh
+55|=
+56|=
+57|=
+58|=
+59|=
+60|=
+61|=
+62|=
+63|=
+64|=
+65|=
+66|=
+67|ㅐ dan ㅔ sekarang terdengar hampir sama, seperti 'e' pada 'meja'. Orang Korea pun sering tertukar saat menulisnya.
+68|Beberapa vokal bergabung menjadi satu bunyi.
+69|Vokal gabungan
+70|Bagian
+71|Gabungan
+72|=
+73|과 (dalam 사과)
+74|=
+75|=
+76|회 (dalam 회사)
+77|=
+78|의 (dalam 의사)
+79|perusahaan
+80|=
+81|=
+82|=
+83|=
+84|우 + 유: susu.
+85|ㅜ + ㅓ = ㅝ: wo.
+86|Ketik 우유 (susu).
+87|Beberapa konsonan keluar bersama hembusan udara yang kuat. Taruh tanganmu di depan mulut dan rasakan.
+88|Huruf berhembus menambah satu garis pada huruf biasa. Huruf tegang ditulis ganda.
+89|Biasa, berhembus, tegang
+90|Biasa
+91|Dengan hembusan
+92|Tegang (tanpa hembusan)
+93|Huruf ganda itu tegang: pendek, kuat, tanpa hembusan. Mirip 'k' pada 'kaki' atau 'p' pada 'papa', tapi lebih tegang.
+94|=
+95|=
+96|=
+97|=
+98|=
+99|k + hembusan
+100|k tegang
+101|t + hembusan
+102|t tegang
+103|ch + hembusan
+104|ㅋ punya satu garis tambahan dan hembusan udara.
+105|ㅋ: dengan hembusan.
+106|ㅃ: tegang, tanpa hembusan.
+107|Ketik 커피 (kopi).
+108|Konsonan juga bisa ditaruh di bagian bawah blok. Ini disebut 받침, artinya 'penyangga'.
+109|Di bawah, bunyi huruf dipotong pendek, jadi hanya ada 7 bunyi akhir.
+110|Karena itu 옷, 옫, dan 옺 semuanya terdengar sama: ot.
+111|7 bunyi akhir
+112|Huruf
+113|=
+114|책 (buku)
+115|산 (gunung)
+116|=
+117|옷 (baju)
+118|=
+119|물 (air)
+120|밤 (malam)
+121|=
+122|밥 (nasi)
+123|=
+124|강 (sungai)
+125|=
+126|=
+127|=
+128|=
+129|=
+130|ㅇ di bawah: ng.
+131|ㅂ di bawah: p.
+132|Ketik 밥 (nasi).
+133|Bunyi yang bergeser
+134|Tulisan
+135|Dibaca
+136|Arti
+137|bahasa Korea
+138|musik
+139|baju (subjek)
+140|terima kasih (dibaca 감사함니다)
+141|kimchi
+142|bibimbap
+143|=
+144|=
+145|=
+146|Ketik 한국 (Korea).
+147|Ketik 안녕하세요 (halo).
+148|Vietnam
+149|negara
+150|bahasa Korea (bahasa)
+151|bahasa Inggris (bahasa)
+152|bahasa Jepang (bahasa)
+153|bahasa Mandarin (bahasa)
+154|mahasiswa
+155|nama
+156|saya (sopan)
+157|milik saya (sopan)
+158|yang mana
+159|Bapak/Ibu, Mas/Mbak (setelah nama orang)
+160|oh
+161|bertemu (denganmu)
+162|(aku) senang
+163|oh ya? / benarkah?
+164|안녕! Ayo pelajari kata-kata yang kamu perlukan untuk mengatakan siapa dirimu. Ketuk setiap kata untuk mendengarnya.
+165|orang Amerika
+166|Kalau diganti dengan 어, jadinya bahasa. 한국어 adalah bahasa Korea, 일본어 adalah bahasa Jepang.
+167|bahasa Inggris
+168|Bahasa Inggris adalah pengecualian: disebut 영어, bukan 미국어.
+169|Negara, orang, bahasa
+170|Negara
+171|Orang
+172|Bahasa
+173|Sekarang beberapa pekerjaan.
+174|Dibaca 학쌩: setelah ㄱ, ㅅ menjadi tegang.
+175|회사 adalah perusahaan, 원 adalah anggota.
+176|중국 + 사람 adalah orang Tiongkok. Bahasanya 중국어.
+177|orang Tiongkok
+178|Mana yang merupakan bahasa?
+179|어 di akhir berarti bahasa.
+180|Ketik 'bahasa Korea'.
+181|Korea + 어
+182|Bahasa Korea menaruh kata kerja di akhir. Untuk mengatakan 'saya adalah ___' atau 'ini adalah ___', kamu menempelkan 이에요 atau 예요 pada kata benda.
+183|Yang mana yang dipakai tergantung huruf terakhir kata bendanya.
+184|Lihat bagian bawah blok terakhir. 생 punya ㅇ di bawah, jadi 이에요. 사 tidak punya apa-apa, jadi 예요.
+185|이에요 atau 예요?
+186|Kata bendanya berakhir dengan
+187|Tambahkan
+188|konsonan (받침)
+189|vokal
+190|adalah (setelah konsonan)
+191|Dibaca 선생니미에요: ㅁ bergeser ke 이.
+192|adalah (setelah vokal)
+193|Saya penyanyi.
+194|Perhatikan, tidak ada kata untuk 'saya'. Bahasa Korea menghilangkannya kalau sudah jelas siapa yang dimaksud.
+195|Untuk bertanya, pakai kata-kata yang sama dan naikkan nada di akhir.
+196|Kamu mahasiswa?
+197|Ya, saya mahasiswa.
+198|가수 berakhir dengan vokal, jadi 예요.
+199|의사 berakhir dengan vokal, jadi 예요. Orang Korea pun sering salah menulisnya 에요, tapi yang benar 예요.
+200|학생 berakhir dengan ㅇ, sebuah konsonan, jadi 이에요.
+201|대학생 adalah mahasiswa.
+202|Saya mahasiswa.
+203|Katakan 'Saya penyanyi.'
+204|가수 berakhir dengan vokal.
+205|Kamu orang Jepang?
+206|은/는 menandai hal yang sedang kamu bicarakan, seperti 'kalau ... sih'. Letaknya tepat setelah kata itu.
+207|은 atau 는?
+208|Katanya berakhir dengan
+209|저 adalah 'saya' yang sopan. Pakai dengan orang yang baru kamu kenal.
+210|penanda topik (setelah vokal)
+211|Harfiahnya: kalau nama, Gochi.
+212|penanda topik (setelah konsonan)
+213|Hana orang Amerika.
+214|씨 ditaruh setelah nama orang lain agar sopan, seperti Bapak atau Ibu. Jangan pernah pakai untuk namamu sendiri.
+215|은/는 juga membandingkan: 'saya ini, sedangkan dia itu'.
+216|Saya pelajar. Sedangkan Minsu pegawai kantor.
+217|선생님 berakhir dengan ㅁ, jadi 은.
+218|씨 untuk orang lain. Tentang dirimu sendiri, cukup katakan 저는 + nama.
+219|민수 씨는: kalau Minsu. 의사: dokter.
+220|Minsu penyanyi.
+221|Katakan 'Nama saya Minsu.'
+222|이름 + 은, lalu nama + 예요.
+223|Hana bertemu Minsu untuk pertama kalinya. Dengarkan setiap kalimat.
+224|Halo, aku Minsu. Senang bertemu denganmu.
+225|Minsu, kamu dari mana?
+226|Harfiahnya: kamu orang negara mana?
+227|Aku orang Korea. Kalau Hana?
+228|kalau kamu? (topik 는 + 요)
+229|Aku orang Amerika. Aku mahasiswa.
+230|Oh ya? Aku pegawai kantor.
+231|Nama + 씨는요? berarti 'kalau kamu?'. Ini cara termudah untuk membalikkan pertanyaan.
+232|Orang Korea sering mengucapkan 안녕하세요? dengan tanda tanya. Itu sapaan, jadi tidak perlu dijawab, cukup ucapkan balik.
+233|Bagaimana cara bertanya 'Kamu dari mana?'
+234|어느 (mana) + 나라 (negara) + 사람이에요?
+235|Nama + 씨는요?
+236|씨는요? membalikkan pertanyaan.
+237|Kalau kamu, Hana?
+238|Kamu Hana?
+239|Aku Hana.
+240|Katakan 'Senang bertemu denganmu.'
+241|잘했어요! Sekarang kamu bisa memperkenalkan diri dalam bahasa Korea.
+242|Dengar & baca: Sofia
+243|Baca perkenalan Sofia. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+244|Perkenalan Sofia
+245|Halo, saya Sofia.
+246|Teman saya Minji.
+247|Minji orang Korea.
+248|Minji penyanyi!
+249|Kata baru: 제 berarti 'milik saya' (sopan), dan 친구 berarti teman. Perhatikan, Sofia hanya sekali mengucapkan 저는. Setelah itu, bahasa Korea menghilangkannya.
+250|Sofia dari mana?
+251|Apa pekerjaan Minji?
+252|Dia pelajar.
+253|Dia dokter.
+254|Dia penyanyi.
+255|Siapa yang orang Korea?
+256|Sofia
+257|Minji
+258|Dua-duanya
+259|제 친구: teman saya.
+260|Nama saya Minji.
+261|Saya Minji.
+262|Sofia itu apa? Jawab dalam bahasa Korea.
+263|Sekarang giliranmu. Bagaimana kamu memperkenalkan diri? Coba ucapkan dengan lantang: 저는 ___예요/이에요. ___ 사람이에요.
+264|잘했어요! Unit 1 selesai.
+265|adik laki-laki
+266|adik perempuan
+267|polisi
+268|siswa SMA
+269|kami, milik kami (juga 'milik saya' untuk keluarga)
+270|siapa
+271|ini
+272|foto
+273|wah
+274|Seperti 'papa': lebih hangat dan santai daripada 아버지.
+275|Untuk kakak, caranya berbeda: katanya tergantung apakah yang berbicara laki-laki atau perempuan.
+276|Orang Korea juga memakai kata-kata ini untuk teman dekat yang sedikit lebih tua, bukan hanya keluarga.
+277|Kakak
+278|Diucapkan laki-laki
+279|Diucapkan perempuan
+280|kakak perempuan
+281|Untuk adik, gampang: 동생 untuk siapa saja. Tambahkan 남 (laki-laki) atau 여 (perempuan) supaya lebih jelas.
+282|Beberapa pekerjaan lagi untuk keluargamu.
+283|Seorang perempuan berbicara tentang kakak laki-lakinya. Kata apa yang dipakai?
+284|Perempuan bilang 오빠. Laki-laki bilang 형.
+285|여 berarti perempuan: 여동생 adalah adik perempuan.
+286|할아버지 adalah kakek. 할머니 adalah nenek.
+287|Ketik 'ibu'.
+288|이/가 menandai subjek: siapa atau apa yang melakukan sesuatu, atau merupakan sesuatu. Sering kali membawa informasi baru.
+289|이 atau 가?
+290|penanda subjek
+291|penanda subjek (setelah vokal)
+292|Saat kamu bertanya 'siapa?', pertanyaan dan jawabannya sama-sama memakai 이/가.
+293|누구 + 가 disingkat menjadi 누가.
+294|siapa (누구 + 가 disingkat menjadi 누가)
+295|은/는 atau 이/가? Aturan sederhana untuk memulai: pakai 은/는 untuk memperkenalkan topik, dan 이/가 untuk menjawab 'siapa?' atau 'apa?'.
+296|제가: 저 + 가 disingkat menjadi 제가.
+297|은/는 dan 이/가
+298|Kegunaan
+299|Penanda
+300|memperkenalkan topik
+301|menjawab 'siapa?'
+302|동생 berakhir dengan ㅇ, sebuah konsonan, jadi 이.
+303|누구 + 가 selalu disingkat menjadi 누가.
+304|경찰관 adalah polisi.
+305|Ayah saya polisi.
+306|Kakek saya dokter.
+307|Katakan 'Ayah saya juru masak.'
+308|아버지 berakhir dengan vokal, jadi 가.
+309|Untuk mengatakan 'bukan', pakai 이/가 아니에요. Aturannya sama: 이 setelah konsonan, 가 setelah vokal.
+310|Adalah / bukan
+311|Setelah konsonan
+312|Setelah vokal
+313|adalah
+314|bukan
+315|bukan (이/가 아니에요)
+316|Orang ini bukan ibu saya.
+317|Tips: orang Korea sering langsung mengatakan kamu itu APA tepat setelah mengatakan kamu bukan apa, seperti contoh di atas.
+318|가수 berakhir dengan vokal, jadi 가.
+319|학생이 아니에요: bukan pelajar.
+320|Bukan, saya bukan pelajar.
+321|Ya, saya pelajar.
+322|Bukan, saya bukan guru.
+323|Katakan 'Saya bukan dokter.'
+324|의사 berakhir dengan vokal.
+325|Wah, ini foto keluarga?
+326|Ya, ini keluargaku.
+327|Ini adik laki-lakimu?
+328|Ya, adik laki-lakiku siswa SMA.
+329|Orang Korea memakai 우리 (milik kami) untuk keluarga, walaupun maksudnya 'milik saya'. 우리 엄마 berarti 'ibu saya'.
+330|Hana bilang 언니 karena dia perempuan. Kalau Minsu membicarakan kakak perempuannya, dia akan bilang 누나.
+331|이 사람: orang ini. 누구: siapa.
+332|Ini ibumu?
+333|Ini di mana?
+334|Katakan 'Ini keluarga saya.'
+335|Dengar & baca: keluarga Minsu
+336|Baca tentang keluarga Minsu. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+337|Keluarga Minsu
+338|Foto ini adalah foto keluarga saya.
+339|Ibu saya juru masak.
+340|Saya punya kakak perempuan. Dia perawat.
+341|ada / saya punya
+342|Adik perempuan saya siswa SMA.
+343|Saya bukan pelajar. Saya pegawai kantor.
+344|Baru: 있어요 berarti 'ada' atau 'saya punya'. Kamu akan mempelajarinya dengan benar di Unit 7.
+345|Apa pekerjaan ibu Minsu?
+346|Dia perawat.
+347|Dia juru masak.
+348|Dia polisi.
+349|Siapa yang perawat?
+350|Kakak perempuannya
+351|Adik perempuannya
+352|Ibunya
+353|Apakah Minsu pelajar?
+354|Ya
+355|Bukan, dia pegawai kantor.
+356|Bukan, dia juru masak.
+357|Minsu bilang 누나. Apa artinya itu?
+358|Hanya laki-laki yang bilang 누나 untuk kakak perempuan.
+359|Minsu laki-laki.
+360|Minsu perempuan.
+361|Tidak ada.
+362|여동생: adik perempuan.
+363|Adik laki-laki saya pelajar.
+364|Apa pekerjaan ayah Minsu? Jawab dalam bahasa Korea.
+365|Sekarang giliranmu: siapa saja anggota keluargamu? Coba satu kalimat: 우리 ___는/은 ___예요/이에요.
+366|잘했어요! Unit 2 selesai.
+367|mendengarkan
+368|pergi
+369|melakukan
+370|teh (juga: mobil)
+371|nasi, makan
+372|dan, lalu (di antara kalimat)
+373|sehari
+374|Sekarang kata kerja. Di kamus, semua kata kerja Korea berakhir dengan 다. Itulah bentuk dasar kata kerja.
+375|Dibaca 익따: dari ㄺ hanya ㄱ yang terdengar.
+376|Banyak kata kerja berupa kata benda + 하다 (melakukan). 공부 adalah pelajaran, jadi 공부하다 adalah belajar.
+377|Dan beberapa hal untuk dimakan, diminum, dan dinikmati.
+378|teh
+379|차 juga berarti mobil. Konteksnya yang menunjukkan artinya.
+380|밥 berarti nasi, tapi juga bisa berarti makan apa pun.
+381|Dibaca 으막.
+382|공부 adalah pelajaran, dan 하다 adalah melakukan.
+383|음악 dibaca 으막. 영화 adalah film.
+384|hidangan, makan
+385|좋아 + 하다: suka.
+386|Ketik 'air'.
+387|Bahasa Korea mengubah akhir kata kerja untuk menunjukkan kesopanan. Akhiran paling formal adalah -습니다. Kamu mendengarnya di berita, di kantor, dan dalam pengumuman.
+388|Langkah 1: buang 다. Yang tersisa adalah akar kata. 먹다 → 먹. 가다 → 가.
+389|-습니다 dibaca 슴니다: ㅂ sebelum ㄴ diucapkan ㅁ.
+390|-습니다 atau -ㅂ니다?
+391|Akar katanya berakhir dengan
+392|konsonan
+393|ㅂ니다 (ㅂ ditaruh di bawah blok terakhir)
+394|pernyataan formal
+395|Saya mendengarkan.
+396|Untuk pertanyaan, ganti 다 dengan 까: -습니까? atau -ㅂ니까?
+397|penanda objek (setelah vokal)
+398|pertanyaan formal
+399|Ya, saya melakukannya.
+400|이에요/예요 juga punya bentuk formal: 입니다. Bisa dipakai setelah kata benda apa pun.
+401|Sehari-hari dan formal
+402|Sopan sehari-hari
+403|Formal
+404|Saya pelajar
+405|Kamu dokter?
+406|adalah (formal)
+407|Mana yang merupakan pertanyaan?
+408|-니까 membentuk pertanyaan formal.
+409|자 berakhir dengan vokal, jadi ㅂ ditaruh di bawahnya: 잡니다.
+410|Bentuk tanya dari 입니다 adalah 입니까?
+411|-ㅂ니까? adalah pertanyaan formal. 공부: pelajaran.
+412|Kamu belajar?
+413|Kamu bekerja?
+414|Ubah ke bentuk formal: 가다
+415|Akar kata berakhir vokal: taruh ㅂ di bawah 가.
+416|Ubah ke bentuk formal: 읽다
+417|Akar kata berakhir konsonan: tambahkan 습니다.
+418|Bahasa Korea menaruh kata kerja di akhir: 'saya kopi minum'. Objeknya, yaitu yang kamu makan, minum, atau tonton, mendapat 을/를.
+419|을 atau 를?
+420|penanda objek (setelah konsonan)
+421|Saya mendengarkan musik.
+422|도 berarti 'juga'. Ia menggantikan 은/는, 이/가, atau 을/를. Jangan pernah ditumpuk.
+423|juga
+424|Saya juga minum air.
+425|Dalam percakapan sehari-hari, orang Korea sering menghilangkan 을/를. Kamu akan sering mendengar 커피 마셔요. Di pelajaran, kami tetap memakainya supaya kamu mempelajarinya.
+426|책 berakhir dengan ㄱ, sebuah konsonan, jadi 을.
+427|밥 berakhir dengan ㅂ, sebuah konsonan, jadi 을.
+428|도 menggantikan 는: 저도.
+429|저도: saya juga. 음악: musik.
+430|Saya juga suka musik.
+431|Katakan 'Saya minum air.' (formal)
+432|물 berakhir dengan konsonan.
+433|Saya membaca buku.
+434|Hana dan Minsu mengobrol tentang hal yang mereka suka. Dengarkan.
+435|Aku suka drama. Kalau Hana?
+436|Aku juga suka drama. Dan aku juga suka film.
+437|무엇 berarti 'apa'. Dalam percakapan sering disingkat menjadi 뭐.
+438|그리고 menyambung dua kalimat, seperti 'dan' di awal kalimat.
+439|차 di sini adalah teh: untuk diminum.
+440|Saya minum teh.
+441|Saya pergi naik mobil.
+442|Tanyakan 'Kamu suka apa?' (formal)
+443|Dengar & baca: hari Gochi
+444|Gochi menulis tentang hari biasanya. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+445|Hari Gochi
+446|Halo, saya Gochi.
+447|halo (formal)
+448|Saya suka roti. Dan saya juga suka kopi.
+449|Hana minum kopi. Minsu minum teh.
+450|Saya minum air.
+451|Saya mendengarkan musik. Dan saya membaca buku.
+452|Lalu saya tidur!
+453|안녕하십니까 adalah cara formal untuk mengucapkan 안녕하세요.
+454|Gochi minum apa?
+455|커피도 좋아합니다 dan 물을 마십니다.
+456|kopi dan air
+457|hanya kopi
+458|Siapa yang minum teh?
+459|=
+460|=
+461|=
+462|Apa yang terakhir dilakukan Gochi?
+463|그리고 잡니다: lalu tidur.
+464|membaca
+465|tidur
+466|belajar
+467|듣다: mendengarkan.
+468|Saya menonton film.
+469|Hana minum apa? Jawab dalam bahasa Korea.
+470|Sekarang giliranmu: kamu suka apa? Coba: 저는 ___을/를 좋아합니다.
+471|잘했어요! Unit 3 selesai.
+472|restoran, kantin
+473|buku tulis
+474|pensil
+475|komputer
+476|mengajar
+477|ini (benda)
+478|itu (benda di dekatmu)
+479|itu (benda di sana)
+480|kalau begitu
+481|Beberapa kata kerja untuk di kelas, dan dua kata sifat.
+482|Dalam bahasa Korea, kata sifat seperti 크다 bekerja seperti kata kerja, mirip bahasa Indonesia: 'tasnya besar', tanpa 'adalah'.
+483|Untuk menunjuk benda, pakai 이것, 그것, dan 저것.
+484|Ini dan itu
+485|Kata
+486|Letaknya
+487|di dekatku
+488|itu
+489|di dekatmu
+490|itu yang di sana
+491|jauh dari kita berdua
+492|Temanmu sedang memegang pulpen. Kata apa yang dipakai?
+493|Di dekat pendengar: 그것.
+494|가르치다 adalah mengajar. 배우다 adalah belajar.
+495|책 adalah buku. 책상 adalah meja belajar.
+496|Ketik 'sekolah'.
+497|하고 tidak pernah berubah, jadi paling mudah. Kamu akan paling sering mendengarnya dalam percakapan.
+498|과, 와, atau 하고?
+499|Formal / tulisan
+500|Percakapan sehari-hari
+501|buku dan buku tulis
+502|dan, dengan (setelah konsonan)
+503|dan, dengan (setelah vokal)
+504|dan, dengan
+505|Kata-kata ini juga berarti 'dengan': 친구하고 berarti 'dengan teman'.
+506|Saya pergi ke sekolah dengan adik saya.
+507|같이 berarti bersama. 학교에 berarti 'ke sekolah'; kamu akan belajar 에 di Unit 7.
+508|di, ke, pada (tempat atau waktu)
+509|Pakai hanya untuk menyambung kata benda. Untuk menyambung dua kalimat, pakai 그리고.
+510|하고 tidak berubah.
+511|연필 berakhir dengan ㄹ, sebuah konsonan, jadi 과.
+512|하고 menyambung kata benda. Di antara kalimat, pakai 그리고.
+513|친구하고: dengan teman.
+514|Teman saya belajar.
+515|Saya belajar dan teman saya bekerja.
+516|Katakan 'pensil dan buku tulis' dengan 과/와.
+517|의 menunjukkan milik, tapi urutannya terbalik dari bahasa Indonesia: pemilik dulu, lalu 의, lalu bendanya.
+518|milik, punya (kepemilikan)
+519|Saat diucapkan, 의 di sini terdengar seperti 에. Orang Korea juga sering menghilangkannya: 민수 씨 가방 juga boleh.
+520|'Milik saya' adalah 제, singkatan dari 저의. 'Milik kami' atau 'milik saya' untuk keluarga adalah 우리, yang sudah kamu kenal.
+521|Milik siapa?
+522|Panjang
+523|Pendek (pakai ini)
+524|milik saya
+525|milik Minsu
+526|Teman saya guru.
+527|Ini buku tulis Jisu.
+528|저의 menjadi 제.
+529|저 가방 berarti 'tas itu'. Untuk 'tas saya', pakai 제 가방.
+530|Pemiliknya disebut lebih dulu: 민수 씨의 책.
+531|그것: itu (di dekatmu). 제: milik saya.
+532|Itu komputer saya.
+533|Ini komputer saya.
+534|Apakah itu komputermu?
+535|Katakan 'Ini tas saya.' (formal)
+536|Seorang teman sekelas menemukan buku dan bertanya kepada Hana. Dengarkan.
+537|apakah ... ? (pertanyaan formal)
+538|bukan (formal)
+539|Kalau begitu, ini buku siapa?
+540|Punya Minsu. Minsu sedang belajar bahasa Korea.
+541|Apa itu yang di sana?
+542|Itu komputer Jisu. Komputernya kecil.
+543|아닙니다 adalah bentuk formal dari 아니에요. 그럼 berarti 'kalau begitu'.
+544|누구의 berarti 'milik siapa'. 무엇입니까 berarti 'apa ini?'.
+545|아닙니다 berarti 'bukan'.
+546|Ini bukan buku saya.
+547|Komputernya ada di seberang ruangan. Kamu menyebutnya apa?
+548|Jauh dari kalian berdua: 저것.
+549|누구의: milik siapa.
+550|Ini buku siapa?
+551|Ini buku apa?
+552|Tanyakan 'Ini apa?' (formal)
+553|Dengar & baca: ruang kelas saya
+554|Jisu menulis tentang kelasnya. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+555|Ruang kelas saya
+556|Saya Jisu. Saya mahasiswa.
+557|Saya mengajar bahasa Korea di sekolah.
+558|di (tempat suatu kegiatan terjadi)
+559|Ruang kelas kami kecil.
+560|Di ruang kelas ada meja, kursi, dan komputer.
+561|ada / saya punya (formal)
+562|Para pelajar menulis bahasa Korea di buku tulis mereka.
+563|jamak 들 + topik 은
+564|Tas saya besar. Di dalam tas saya ada buku dan pensil.
+565|Saya makan bersama para pelajar di kantin.
+566|jamak 들 + 'dengan'
+567|Baru: 들 membuat bentuk jamak (학생들: para pelajar). 에서 berarti 'di' tempat kamu melakukan sesuatu, dan 에 berarti 'di' tempat sesuatu berada. Keduanya dibahas dengan benar di Unit 7.
+568|Apa yang dilakukan Jisu?
+569|Dia belajar bahasa Korea.
+570|Dia mengajar bahasa Korea.
+571|Bagaimana ruang kelasnya?
+572|besar
+573|kecil
+574|baru
+575|Apa isi tas Jisu?
+576|komputer
+577|buku dan pensil
+578|크다 → 큽니다: besar.
+579|Tas saya besar.
+580|Tas saya kecil.
+581|Buku saya besar.
+582|Di mana mereka makan? Jawab dalam bahasa Korea.
+583|Sekarang giliranmu: apa isi tasmu? Coba: 제 가방에 ___하고 ___이/가 있습니다.
+584|잘했어요! Unit 4 selesai.
+585|salju (juga: mata)
+586|hari ini
+587|datang
+588|berawan, mendung
+589|bagus, baik
+590|benar-benar
+591|sangat
+592|tidak (sebelum kata kerja)
+593|cantik
+594|banyak
+595|Orang Korea sering membicarakan cuaca, dan Korea punya empat musim yang sangat berbeda. Ayo pelajari kata-katanya.
+596|눈 juga berarti mata. Konteksnya membuatnya jelas.
+597|Kata-kata cuaca adalah kata sifat, jadi berakhir dengan 다 seperti kata kerja.
+598|Orang Korea juga memakai 시원하다 untuk minuman dingin, bahkan untuk sup panas yang terasa nikmat.
+599|Apa arti 가을?
+600|가을 adalah musim gugur. 봄 adalah musim semi.
+601|흐리다 adalah mendung. 맑다 adalah cerah.
+602|cerah, jernih
+603|눈 adalah salju. 비 adalah hujan.
+604|Ketik 'hari ini'.
+605|-습니다 itu formal. Dengan kebanyakan orang, hampir setiap saat, orang Korea memakai -아요/어요. Sopan tapi ramah.
+606|Lihat vokal terakhir akar kata.
+607|-아요 atau -어요?
+608|Vokal terakhir akar kata
+609|ㅏ atau ㅗ
+610|selain itu
+611|bentuk sekarang yang sopan
+612|Kalau akar kata berakhir dengan vokal, kedua vokalnya melebur.
+613|ㅡ hilang: 쓰다 → 써요, 크다 → 커요.
+614|Vokal yang melebur
+615|Kata kerja
+616|Bukan begini
+617|Tapi begini
+618|덥다 dan 춥다 berubah bentuk: ㅂ menjadi 워. 더워요, 추워요.
+619|Musim panas benar-benar panas.
+620|Kalimat yang sama bisa jadi pertanyaan. Cukup naikkan nadamu: 추워요?
+621|ㅣ + 어 melebur menjadi ㅕ: 마셔요.
+622|Vokal dalam 좋 adalah ㅗ, jadi 아요.
+623|춥다 berubah: ㅂ menjadi 워. 추워요.
+624|비가 와요: harfiahnya 'hujan datang'.
+625|Sedang hujan.
+626|Sedang turun salju.
+627|Sedang mendung.
+628|Ubah ke bentuk sopan sehari-hari: 먹다
+629|Ubah ke bentuk sopan sehari-hari: 보다
+630|ㅗ + 아 melebur.
+631|Tidak ada perubahan bentuk: 춥지 않아요, tidak pernah 추워지 않아요.
+632|Tidak
+633|tidak dingin
+634|tidak bagus
+635|saya tidak minum
+636|dipakai sebelum 않아요 / 못해요
+637|tidak (kata bantu)
+638|tidak (setelah -지)
+639|Ada juga cara singkat: taruh 안 sebelum kata kerja. 안 추워요, 안 마셔요. Ini sangat umum dalam percakapan.
+640|Untuk kata kerja kata benda + 하다, 안 ditaruh sebelum 해요: 공부 안 해요.
+641|Dua cara mengatakan 'tidak'
+642|Pendek (percakapan)
+643|nggak dingin
+644|tidak makan
+645|tidak belajar
+646|Mana bentuk pendek dari 먹지 않아요?
+647|안 ditaruh tepat sebelum kata kerja.
+648|Untuk 공부하다, 안 ditaruh sebelum 해요.
+649|안 더워요: tidak panas.
+650|Hari ini tidak panas.
+651|Hari ini panas.
+652|Katakan 'Tidak dingin.' (bentuk panjang)
+653|Katakan 'Tidak dingin.' (bentuk pendek)
+654|bagaimana?
+655|Aku juga! Dan musim gugur juga benar-benar menyenangkan.
+656|juga (도 + 요 sopan)
+657|저도요! berarti 'saya juga!'. 도 + 요 membuatnya sopan.
+658|Seseorang bilang 저는 겨울을 좋아해요. Kamu juga begitu. Kamu bilang:
+659|저도요: saya juga.
+660|도: juga. 정말: benar-benar.
+661|Musim gugur juga benar-benar menyenangkan.
+662|Saya suka musim gugur.
+663|Musim gugur sangat dingin.
+664|Tanyakan 'Bagaimana cuaca hari ini?'
+665|Dengar & baca: musim di Korea
+666|Hana menulis tentang musim. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+667|Musim di Korea
+668|Di Korea ada musim semi, musim panas, musim gugur, dan musim dingin.
+669|Musim semi hangat. Dan bunganya benar-benar cantik.
+670|Musim panas sangat panas. Hujannya juga banyak.
+671|Musim gugur sejuk. Cuacanya cerah.
+672|Musim dingin benar-benar dingin. Turun salju.
+673|Saya suka musim gugur. Saya tidak suka musim panas.
+674|Baru: 꽃 adalah bunga, 예뻐요 berarti cantik, 많이 berarti banyak.
+675|Musim apa yang sangat panas?
+676|Kapan turun salju?
+677|Musim apa yang tidak disukai Hana?
+678|시원해요: sejuk.
+679|Musim gugur sejuk.
+680|Musim gugur hangat.
+681|Musim semi sejuk.
+682|Musim apa yang disukai Hana? Jawab dalam bahasa Korea.
+683|Sekarang giliranmu: kamu suka musim apa, dan kenapa? Coba: 저는 ___을/를 좋아해요. ___.
+684|잘했어요! Unit 5 selesai.
+685|Ayo ulang Unit 1 sampai 5. Tidak ada tata bahasa baru, hanya latihan.
+686|topik
+687|subjek
+688|objek
+689|milik
+690|동생 berakhir dengan konsonan, jadi 이.
+691|도 menggantikan 를.
+692|Selalu 지 않아요.
+693|언니: kakak perempuan (diucapkan perempuan).
+694|Kakak laki-laki saya perawat.
+695|Ibu saya dokter.
+696|Teman saya minum teh.
+697|Katakan 'Saya bukan pelajar.'
+698|Ubah ke bentuk sopan sehari-hari: 배우다
+699|pesan
+700|kue
+701|menerima, mendapat
+702|menelepon
+703|mengucapkan selamat
+704|berterima kasih
+705|merasa bersalah, minta maaf
+706|ini, bentuk santai dari 이것
+707|besok
+708|sekarang
+709|berkata, memberi tahu
+710|kapan
+711|Dan tiga ungkapan yang akan selalu kamu pakai.
+712|Makasih. (akrab)
+713|감사합니다 lebih formal. 고마워요 untuk teman dan orang seusiamu.
+714|Maaf ya.
+715|Harfiahnya: saya mengucapkan selamat atas ulang tahunmu.
+716|menerima
+717|Apa arti 받다?
+718|받다 adalah menerima. 주다 adalah memberi.
+719|Terima kasih.
+720|Selamat.
+721|전화 adalah telepon. 전화하다 adalah menelepon.
+722|Ketik 'hadiah'.
+723|에게 dan 한테 berarti 'kepada' seseorang. Bentuknya tidak berubah setelah konsonan maupun vokal.
+724|께 dipakai dengan kata kerja khusus seperti 드리다 (memberi, bentuk hormat). Kamu akan mempelajarinya di Unit 20.
+725|Kepada seseorang
+726|Gaya
+727|tulisan, agak formal
+728|percakapan sehari-hari
+729|bentuk hormat, untuk orang yang lebih tua
+730|kepada (seseorang)
+731|kepada (seseorang), sehari-hari
+732|Untuk menerima sesuatu DARI seseorang, pakai 한테서 atau cukup 한테 dengan 받다.
+733|Saya menerima hadiah dari teman.
+734|Hanya untuk orang dan hewan. Untuk tempat, kamu memakai 에 (Unit 7): 학교에 보내요.
+735|Mana yang lebih santai?
+736|한테 umum dalam percakapan.
+737|주다 → sopan sehari-hari
+738|주 + 어요 melebur menjadi 줘요.
+739|학교 adalah tempat, bukan orang. Pakai 에.
+740|Kamu menelepon KEPADA seseorang: 한테.
+741|동생한테: kepada adik saya.
+742|Saya mengirim pesan kepada adik saya.
+743|Adik saya mengirim pesan kepada saya.
+744|Saya menelepon adik saya.
+745|Katakan 'Saya menelepon teman saya.'
+746|만 berarti 'hanya'. Letaknya tepat setelah kata benda.
+747|hanya
+748|Seperti 도, 만 menggantikan 을/를 dan 이/가. Dengan 은/는 dan 에게/한테, ia ditambahkan: 친구한테만 (hanya kepada teman).
+749|도 dan 만
+750|도 (juga)
+751|만 (hanya)
+752|saya
+753|Saya hanya memberi tahu teman saya.
+754|말하다 berarti berkata, memberi tahu.
+755|hanya kepada (한테 + 만)
+756|Teman juga datang.
+757|Hanya teman yang datang.
+758|Teman tidak datang.
+759|만: hanya.
+760|Saya juga minum teh.
+761|Saya tidak minum teh.
+762|Katakan 'Saya hanya minum air.'
+763|Wah, terima kasih! Ini apa?
+764|Bunga dan kue. Dan ada surat juga.
+765|Terima kasih banyak. Ulang tahunmu kapan, Minsu?
+766|Ulang tahunku besok!
+767|이거 adalah bentuk sehari-hari dari 이것. 언제 berarti 'kapan'.
+768|Di Korea, saat menerima hadiah, sopannya adalah menerimanya dengan kedua tangan sambil berterima kasih.
+769|내일: besok.
+770|Ulang tahun saya besok.
+771|Ulang tahun saya hari ini.
+772|Kapan ulang tahunmu?
+773|Katakan 'Selamat ulang tahun!'
+774|Dengar & baca: pesan dari Junho
+775|Junho mengirim pesan kepada Hana. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+776|Pesan dari Junho
+777|Hai Hana! Ini Junho.
+778|Selamat ulang tahun! Aku mengirim hadiah untukmu.
+779|Hadiahnya kuberikan kepada Minsu. Besok Minsu akan memberikannya kepadamu.
+780|Hadiahnya buku. Kamu kan suka buku.
+781|Maaf ya. Sekarang aku tidak sedang di Korea.
+782|tidak ada / saya tidak ada (di suatu tempat)
+783|Besok aku telepon ya!
+784|Perhatikan bahwa bahasa Korea sering memakai bentuk sekarang untuk masa depan yang dekat: 내일 전화해요 berarti 'besok saya telepon'.
+785|Apa hadiahnya?
+786|bunga
+787|buku
+788|kue
+789|Siapa yang memberikan hadiah kepada Hana?
+790|=
+791|Kakak perempuan Hana
+792|Kenapa Junho bilang 미안해요?
+793|Dia tidak sedang di Korea.
+794|Dia lupa ulang tahun Hana.
+795|Dia terlambat.
+796|내일: besok. 전화해요: saya menelepon.
+797|Telepon aku sekarang!
+798|Kemarin saya menelepon.
+799|Kapan Junho akan menelepon? Jawab dalam bahasa Korea.
+800|Sekarang giliranmu: kamu mau mengirim hadiah kepada siapa? Coba: ___한테 선물을 보내요.
+801|잘했어요! Unit 6 selesai.
+802|anak anjing, anjing
+803|kamar mandi, toilet
+804|perusahaan, kantor
+805|kafe
+806|bawah, di bawah
+807|luar
+808|ada (di suatu tempat), punya
+809|tidak ada (di suatu tempat), tidak punya
+810|di mana
+811|di sini
+812|di situ (dekat kamu)
+813|di sana
+814|fiuh
+815|tetapi (di awal kalimat)
+816|TV
+817|Orang Korea menyebut hampir semua anjing 강아지, bukan hanya anak anjing.
+818|Sekarang kata-kata posisi. Dalam bahasa Korea, kata ini ditaruh SETELAH bendanya: 'meja atas', bukan 'di atas meja'.
+819|Kata posisi
+820|atas, di atas
+821|di depan
+822|Dan pasangan yang paling berguna: 있다 (ada, punya) dan 없다 (tidak ada, tidak punya).
+823|Polanya sama dengan 이것, 그것, 저것.
+824|Di sini dan di sana
+825|di sini (dekat saya)
+826|Apa arti 화장실?
+827|화장실 adalah kamar mandi atau toilet.
+828|kamar tidur
+829|kamar mandi
+830|kantor
+831|강아지 adalah anjing. 고양이 adalah kucing.
+832|저기: di sana.
+833|di situ, dekat kamu
+834|Ketik 'di mana'.
+835|Untuk mengatakan letak sesuatu: benda + 이/가, tempat + 에, lalu 있어요.
+836|Benda
+837|Tempat + 에
+838|Kafenya ada di depan kantor.
+839|Untuk menanyakan letak, pakai 어디에 있어요? Dalam percakapan, sering kali cukup 어디 있어요?
+840|Ada di sana.
+841|있어요 juga berarti 'saya punya'. 없어요 berarti 'saya tidak punya'.
+842|Saya punya kucing.
+843|Saya tidak punya anjing.
+844|Mana yang berarti 'Saya tidak punya kucing'?
+845|없어요 berarti 'tidak ada' atau 'saya tidak punya'.
+846|Kata posisi ditaruh setelah bendanya: 책상 위에.
+847|Berada di suatu tempat memakai 에, bukan 에서.
+848|아래: bawah.
+849|Kucingnya ada di atas tempat tidur.
+850|Anjingnya ada di bawah tempat tidur.
+851|Tanyakan 'Kamar mandinya di mana?'
+852|에서 menandai tempat suatu kegiatan terjadi: makan, belajar, bekerja.
+853|Tes cepat: apakah ada kata kerja kegiatan (makan, belajar, bekerja, menonton)? Kalau ada, pakai 에서.
+854|에 atau 에서?
+855|berada di suatu tempat
+856|pergi ke suatu tempat
+857|melakukan sesuatu di suatu tempat
+858|Saya bertemu teman di kafe.
+859|Saya pergi ke kantor.
+860|Pergi KE suatu tempat memakai 에.
+861|있다 memakai 에.
+862|에서: tempat pertemuannya terjadi.
+863|Teman saya ada di kafe.
+864|Saya pergi ke kafe.
+865|Katakan 'Saya belajar di perpustakaan.'
+866|Fiuh, terima kasih! Besok aku ke sana.
+867|하나 씨 집 berarti 'rumah Hana'. 의 dihilangkan, seperti yang kamu pelajari di Unit 4.
+868|에서: kegiatannya terjadi di dalam kamar.
+869|Saya sedang menonton drama di kamar saya.
+870|Dramanya ada di kamar saya.
+871|Saya pergi ke kamar saya.
+872|Katakan 'Sekarang saya di rumah.'
+873|Dengar & baca: kamar saya
+874|Minsu menggambarkan kamarnya. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+875|Kamar saya
+876|Kamar saya kecil. Tapi nyaman.
+877|Di kamar saya ada tempat tidur dan meja.
+878|Di atas meja ada komputer. Saya bekerja di sini.
+879|Di samping tempat tidur ada banyak buku.
+880|Kucing kami ada di atas tempat tidur. Kucingnya tidur di situ.
+881|Kamar mandinya ada di luar kamar saya.
+882|Saya tidak punya TV. Saya menonton drama di komputer.
+883|dengan, memakai (alat atau cara)
+884|Baru: 그렇지만 berarti 'tetapi' di awal kalimat, dan 로 berarti 'dengan' atau 'memakai' suatu alat: 컴퓨터로.
+885|Di mana Minsu bekerja?
+886|di mejanya
+887|di tempat tidur
+888|di kafe
+889|Di mana kucingnya tidur?
+890|di bawah meja
+891|di atas tempat tidur
+892|Apakah ada TV?
+893|=
+894|Tidak
+895|밖: luar.
+896|Kamar mandinya ada di dalam kamar saya.
+897|Kamar mandinya ada di samping tempat tidur.
+898|Apa yang ada di samping tempat tidur? Jawab dalam bahasa Korea.
+899|Sekarang giliranmu: apa yang ada di kamarmu? Coba: 제 방에 ___이/가 있어요. ___ 위에 ___이/가 있어요.
+900|잘했어요! Unit 7 selesai.
+901|satu (1); tanggal; pekerjaan
+902|dua (2)
+903|tiga (3)
+904|empat (4)
+905|lima (5)
+906|enam (6)
+907|tujuh (7)
+908|delapan (8)
+909|sembilan (9)
+910|sepuluh (10)
+911|bulan (setelah angka)
+912|Selasa
+913|Rabu
+914|Kamis
+915|kemarin
+916|tanggal berapa, berapa hari
+917|apa (jenis apa)
+918|hari (dalam seminggu)
+919|beristirahat
+920|seru, menarik
+921|apa (singkatan dari 무엇)
+922|pagi; sarapan
+923|malam; makan malam
+924|lagi
+925|itu (di dekatmu)
+926|Bahasa Korea punya dua sistem angka. Yang ini, berasal dari bahasa Tionghoa, dipakai untuk tanggal, uang, menit, dan nomor telepon.
+927|Angka 1 sampai 10
+928|Angka yang lebih besar disusun seperti kalkulator: 십오 adalah 10 + 5 = 15. 이십 adalah 2 × 10 = 20.
+929|ini / dua (2)
+930|Bulan adalah angka + 월. Tanggal adalah angka + 일.
+931|Maret (3 + bulan)
+932|tanggal 15 (10 + 5 + hari)
+933|Juni
+934|Bukan 육월. 육 kehilangan ㄱ sebelum 월.
+935|Juni: 육 menjadi 유 sebelum 월
+936|Oktober
+937|Bukan 십월. 십 kehilangan ㅂ sebelum 월.
+938|Oktober: 십 menjadi 시 sebelum 월
+939|Nama hari semuanya berakhir dengan 요일.
+940|Nama hari
+941|Bahasa Korea
+942|시월: Oktober. 이십일: tanggal 20.
+943|20 Oktober
+944|2 Oktober
+945|20 Desember
+946|tanggal 20 (20 + hari)
+947|Ketik 'Maret'.
+948|Bentuk lampau bekerja seperti -아요/어요: aturan vokalnya sama, tapi pakai 았어요 atau 었어요.
+949|Trik: ambil bentuk sekarang, buang 요, tambahkan ㅆ di bawah blok terakhir, lalu 어요. 가요 → 갔어요.
+950|Bentuk lampau
+951|Vokal terakhir
+952|Sekarang
+953|Lampau
+954|bentuk lampau yang sopan
+955|Saya sudah minum.
+956|Tadi dingin.
+957|이에요/예요 juga punya bentuk lampau: 이었어요 setelah konsonan, 였어요 setelah vokal.
+958|Kemarin hari Minggu.
+959|adalah (lampau, setelah konsonan)
+960|Orang itu dulu dokter.
+961|그 berarti 'itu' (di dekatmu), seperti 그것.
+962|adalah (lampau, setelah vokal)
+963|보 + 았어요 melebur menjadi 봤어요.
+964|춥다 berubah: 추워요 → 추웠어요.
+965|만났어요: sudah bertemu (lampau).
+966|Saya sudah bertemu teman.
+967|Saya akan bertemu teman.
+968|Teman saya sudah datang.
+969|Ubah ke bentuk lampau: 마시다
+970|Ubah ke bentuk lampau: 가다
+971|Untuk mengatakan KAPAN sesuatu terjadi, taruh 에 setelah waktunya.
+972|Maret (3 + bulan); di, ke, pada (tempat atau waktu)
+973|apa / apa (singkatan dari 무엇)
+974|Beberapa kata waktu tidak pernah memakai 에.
+975|Patokannya: kata yang sudah menunjuk waktu tertentu dihitung dari sekarang (kemarin, hari ini, sekarang) tidak memakai 에.
+976|Waktu + 에?
+977|Pakai 에
+978|Tanpa 에
+979|Hari ini saya beristirahat.
+980|Untuk menanyakan tanggal: 며칠이에요? Untuk menanyakan hari: 무슨 요일이에요?
+981|Hari ini tanggal berapa?
+982|Hari ini hari apa?
+983|내일 tidak pernah memakai 에.
+984|Waktu memakai 에, bukan 에서.
+985|일요일에: pada hari Minggu. 쉬었어요: sudah beristirahat.
+986|Hari Minggu saya beristirahat di rumah.
+987|Setiap hari Minggu saya beristirahat di rumah.
+988|Hari Minggu saya pulang ke rumah.
+989|Tanyakan 'Hari ini hari apa?'
+990|bagaimana tadi?
+991|Seru banget! Hari Minggu aku beristirahat di rumah.
+992|pada, di (waktu atau tempat) + topik 는
+993|Hari Sabtu aku bekerja. Dan hari Minggu aku belajar.
+994|어땠어요? adalah bentuk lampau dari 어때요?. 일요일에는 menambahkan 는 untuk perbandingan: 'kalau hari Minggu...'.
+995|재미있었어요: tadi seru.
+996|Tadi seru banget!
+997|Seru banget!
+998|Tadi tidak seru.
+999|Tanyakan 'Akhir pekan kamu ngapain?'
+1000|Filmnya seru.
+1001|Dengar & baca: buku harian Hana
+1002|Hana menulis catatan harian. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+1003|Buku harian Hana
+1004|Minggu, 25 Oktober
+1005|tanggal 25 (20 + 5 + hari)
+1006|Hari ini cuacanya benar-benar bagus.
+1007|Pagi hari saya minum kopi di kafe.
+1008|Lalu saya belajar bahasa Korea di perpustakaan.
+1009|Malam harinya saya makan malam dengan Minsu.
+1010|Kemarin hari Sabtu. Kemarin saya bekerja.
+1011|Besok hari Senin. Besok saya ke sekolah lagi!
+1012|Baru: 아침 adalah pagi, 저녁 adalah malam, 다시 berarti lagi.
+1013|Tanggal berapa catatan harian itu?
+1014|25 Oktober
+1015|25 Desember
+1016|Di mana Hana belajar?
+1017|di perpustakaan
+1018|di rumah
+1019|Dengan siapa dia makan malam?
+1020|kakak perempuannya
+1021|sendirian
+1022|이었어요: adalah (lampau).
+1023|Kemarin hari Sabtu.
+1024|Hari ini hari Sabtu.
+1025|Besok hari Sabtu.
+1026|Besok hari apa? Jawab dalam bahasa Korea.
+1027|Sekarang giliranmu: kemarin kamu ngapain? Coba: 어제 ___에서 ___을/를 ___었어요/았어요.
+1028|잘했어요! Unit 8 selesai.
+1029|berolahraga
+1030|berenang
+1031|bola basket
+1032|kolam renang
+1033|pandai, jago
+1034|tidak bisa (sebelum kata kerja)
+1035|sama sekali tidak (dengan bentuk negatif)
+1036|waktu, jam
+1037|masih, belum
+1038|jam, pukul
+1039|tiga (asli Korea, sebelum kata bantu bilangan)
+1040|lima (asli Korea)
+1041|jadi, karena itu
+1042|tahun ini
+1043|Ayo pelajari olahraga dan kata-kata untuk seberapa sering kamu melakukan sesuatu.
+1044|운동하다 adalah berolahraga. 운동해요: saya berolahraga.
+1045|Bisbol sangat populer di Korea. Para penggemar bersorak dengan lagu khusus untuk setiap pemain.
+1046|Kebanyakan olahraga memakai 하다: 축구를 해요 (saya main sepak bola). Berenang cukup 수영해요.
+1047|Sekarang kata-kata untuk seberapa sering.
+1048|전혀 selalu dipakai dengan bentuk negatif: 전혀 안 해요 (saya tidak pernah melakukannya).
+1049|Seberapa sering?
+1050|전혀 + negatif
+1051|tidak pernah, sama sekali tidak
+1052|잘해요 berarti 'saya jago'.
+1053|bentuk akan datang / penjelas (seperti dalam ㄹ 수 있어요)
+1054|장 berarti tempat: 수영장 adalah kolam renang.
+1055|lapangan sepak bola
+1056|매일: setiap hari.
+1057|Saya berolahraga setiap hari.
+1058|Saya kadang-kadang berolahraga.
+1059|Saya tidak berolahraga.
+1060|Ketik 'bola basket'.
+1061|부터 berarti 'dari' dan 까지 berarti 'sampai'. Pakai dengan jam dan hari.
+1062|Untuk tempat, 'dari' adalah 에서: 집에서 학교까지 (dari rumah sampai sekolah). Itu ada di Unit 16.
+1063|Dari dan sampai
+1064|dari, mulai
+1065|sampai
+1066|Saya berenang dari jam 3 sampai jam 5.
+1067|세 시 dan 다섯 시 adalah jam 3 dan jam 5. Kamu akan belajar menyebut jam di Unit 10.
+1068|부터 berarti dari, mulai.
+1069|부터 menggantikan 에: 주말부터.
+1070|내일부터: mulai besok.
+1071|Saya mulai yoga besok.
+1072|Saya yoga sampai kemarin.
+1073|Saya yoga setiap hari.
+1074|Katakan 'dari Senin sampai Jumat'.
+1075|Untuk kata kerja kata benda + 하다, 못 ditaruh sebelum 해요: 수영 못해요. Di sini 못하다 juga satu kata yang berarti 'tidak pandai'.
+1076|tidak bisa, tidak pandai
+1077|tidak bisa / tidak pandai
+1078|Saya tidak bisa minum kopi.
+1079|Bentuk panjangnya adalah akar kata + 지 못해요. Artinya sama, sedikit lebih formal atau untuk tulisan.
+1080|Hati-hati: 안 berarti kamu tidak melakukannya (pilihan). 못 berarti kamu tidak bisa (kemampuan atau keadaan).
+1081|안 dan 못
+1082|안 (tidak mau)
+1083|못 (tidak bisa)
+1084|minum kopi
+1085|pergi
+1086|berenang
+1087|잘해요 berarti kamu jago. 못해요 saja juga berarti kamu tidak pandai.
+1088|Saya jago main bola basket.
+1089|Saya tidak begitu jago main bisbol.
+1090|잘 못해요 adalah cara yang lebih halus dan rendah hati untuk bilang kamu tidak pandai dalam sesuatu.
+1091|가다 → tidak bisa (bentuk panjang)
+1092|Untuk 수영하다, 못 ditaruh sebelum 해요.
+1093|Untuk 'tidak begitu pandai', pakai 잘 못해요.
+1094|못 가요: tidak bisa pergi.
+1095|Hari ini saya tidak pergi.
+1096|Hari ini saya sudah pergi.
+1097|Katakan 'Saya jago main sepak bola.'
+1098|Wah, setiap hari? Aku cuma kadang-kadang berolahraga.
+1099|요 sopan yang ditambahkan pada satu kata
+1100|무슨 berarti 'apa, jenis apa'. 매일요? menambahkan 요 pada satu kata supaya jadi pertanyaan yang sopan.
+1101|잘 + 해요: melakukannya dengan baik.
+1102|Saya tidak pandai.
+1103|Saya jago.
+1104|Saya tidak melakukannya.
+1105|저는 야구를 ___ 해요. (kadang-kadang)
+1106|가끔: kadang-kadang.
+1107|Saya sering berolahraga.
+1108|Saya tidak pernah berolahraga.
+1109|Tanyakan 'Kamu suka olahraga apa?'
+1110|Dengar & baca: seminggu Minsu
+1111|Minsu menulis tentang minggunya. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+1112|Seminggu Minsu
+1113|Saya sangat suka berolahraga.
+1114|Dari Senin sampai Rabu saya main sepak bola di depan kantor.
+1115|Hari Kamis saya main bola basket dengan teman. Teman saya jago.
+1116|Saya tidak begitu jago main bola basket. Tapi seru.
+1117|Di akhir pekan saya kadang-kadang yoga.
+1118|Saya sama sekali tidak bisa berenang.
+1119|Jadi tahun ini saya belajar berenang!
+1120|Baru: 그래서 berarti 'jadi', dan 올해 berarti 'tahun ini'.
+1121|Kapan Minsu main sepak bola?
+1122|dari Senin sampai Rabu
+1123|di akhir pekan
+1124|Apakah Minsu jago main bola basket?
+1125|Ya, jago sekali.
+1126|Tidak begitu.
+1127|Dia tidak main.
+1128|Apa yang dipelajari Minsu tahun ini?
+1129|Saya yoga setiap akhir pekan.
+1130|Saya tidak pernah yoga.
+1131|Apa yang dilakukan Minsu dengan temannya hari Kamis? Jawab dalam bahasa Korea.
+1132|Sekarang giliranmu: kamu jago olahraga apa, dan apa yang tidak bisa kamu lakukan? Coba: 저는 ___을/를 잘해요. ___은/는 못해요.
+1133|잘했어요! Unit 9 selesai.
+1134|satu (asli Korea)
+1135|dua (asli Korea)
+1136|tiga (asli Korea)
+1137|empat (asli Korea)
+1138|enam (asli Korea)
+1139|tujuh (asli Korea)
+1140|delapan (asli Korea)
+1141|sembilan (asli Korea)
+1142|sepuluh (asli Korea)
+1143|satu (sebelum kata bantu bilangan)
+1144|dua (sebelum kata bantu bilangan)
+1145|empat (sebelum kata bantu bilangan)
+1146|dua belas (sebelum kata bantu bilangan)
+1147|menit
+1148|setengah (lewat setengah jam)
+1149|berapa
+1150|makan siang; siang
+1151|bioskop
+1152|boleh, oke
+1153|PR
+1154|semuanya, kalian semua
+1155|bermain, jalan-jalan
+1156|selesai, berakhir
+1157|taman
+1158|jalan-jalan santai
+1159|kata bantu bilangan untuk orang
+1160|sebelas (sebelum kata bantu bilangan)
+1161|Ini sistem angka kedua: angka asli Korea. Pakai untuk menghitung benda, orang, dan jam.
+1162|Angka asli Korea 1 sampai 10
+1163|Sebelum kata bantu bilangan, angka 1 sampai 4 jadi lebih pendek.
+1164|Bentuk pendek sebelum kata bantu bilangan
+1165|Angka
+1166|Pendek
+1167|한 시 (jam 1)
+1168|두 시 (jam 2)
+1169|세 시 (jam 3)
+1170|네 시 (jam 4)
+1171|열두 시 (jam 12)
+1172|Jam memakai kedua sistem: jam memakai angka asli Korea, menit memakai angka dari Unit 8.
+1173|Menyebut jam
+1174|Jam
+1175|Caranya
+1176|angka asli + 시
+1177|angka asli + 시, lalu 삼십 + 분
+1178|반 berarti setengah
+1179|angka asli + 시, lalu 십오 + 분
+1180|bentuk penjelas (seperti dalam ㄴ 후에)
+1181|jam dua lewat tiga puluh (2.30)
+1182|makan siang, siang
+1183|여덟 itu angka berapa?
+1184|여덟 adalah 8.
+1185|Jam: angka asli Korea. Menit: 일, 이, 삼.
+1186|열두 시: jam 12. 반: lewat setengah jam (12.30).
+1187|여섯 adalah 6.
+1188|jam 6
+1189|jam 7
+1190|jam 5
+1191|Ketik 'jam 3'.
+1192|-을까요? berarti 'bagaimana kalau kita...?'. Ini cara paling ramah untuk mengajak.
+1193|Bagaimana kalau kita...?
+1194|ㄹ까요? (ㄹ di bawah blok terakhir)
+1195|bagaimana kalau kita...? / menurutmu...?
+1196|Bagaimana kalau kita minum kopi?
+1197|ayo
+1198|Hati-hati: -읍시다 bisa terdengar memerintah bagi orang yang lebih tua darimu. Dengan mereka, pakai -을까요? saja.
+1199|Untuk menjawab, katakan 좋아요! (boleh) atau 미안해요, 못 가요 (maaf, aku tidak bisa datang).
+1200|하 berakhir dengan vokal, jadi ㄹ까요: 할까요.
+1201|-읍시다 bisa terdengar memerintah bagi orang yang lebih tua. 갈까요? lebih aman.
+1202|만날까요?: bagaimana kalau kita bertemu?
+1203|Bagaimana kalau kita bertemu besok?
+1204|Ayo bertemu hari ini.
+1205|Apakah kita bertemu kemarin?
+1206|Tanyakan 'Bagaimana kalau kita nonton film?'
+1207|-고 menyambung dua kegiatan atau keterangan, seperti 'dan' atau 'lalu'. Tambahkan pada akar kata. Tidak ada aturan vokal.
+1208|Saya makan lalu menonton film.
+1209|dan (lalu)
+1210|sampai jumpa (dalam 내일 봐요)
+1211|숙제 berarti PR.
+1212|-고 dan kala
+1213|sekarang
+1214|saya makan dan minum
+1215|lampau
+1216|saya sudah makan dan minum
+1217|bagaimana kalau kita...?
+1218|bagaimana kalau kita makan dan minum?
+1219|-고 menyambung klausa. Untuk menyambung kata benda, tetap pakai 하고 atau 과/와 (Unit 4).
+1220|Bentuk lampau hanya dipasang pada kata kerja terakhir.
+1221|Besar tapi jelek.
+1222|Besar dan bagus.
+1223|Tidak besar.
+1224|-고 untuk kata kerja. Untuk menyambung kata benda, pakai 하고.
+1225|먹고: makan lalu.
+1226|Saya makan siang lalu minum kopi.
+1227|Saya minum kopi sebagai ganti makan siang.
+1228|Saya makan siang dan makan kopi.
+1229|Sambung dengan -고: 공부하다 + 쉬다 (saya belajar lalu beristirahat)
+1230|Ayo bertemu jam 12.30.
+1231|Bagaimana kalau kita makan lalu nonton film juga?
+1232|Ya, boleh. Ayo bertemu di depan bioskop. Sampai jumpa besok!
+1233|ya / empat (sebelum kata bantu bilangan)
+1234|만나요 juga bisa berarti 'ayo bertemu', lebih halus daripada 만납시다.
+1235|몇 시에: jam berapa.
+1236|Kita bertemu jam berapa?
+1237|Kita bertemu di mana?
+1238|Bagaimana kalau kita bertemu sekarang?
+1239|Katakan 'Sampai jumpa besok!'
+1240|Dengar & baca: rencana akhir pekan
+1241|Hana mengirim pesan grup. Ketuk kata mana pun untuk melihat artinya. Ketuk barisnya untuk mendengar, dan ketuk lagi untuk melihat terjemahannya.
+1242|Rencana akhir pekan
+1243|Teman-teman, hari Sabtu ada waktu?
+1244|Bagaimana kalau kita main bareng?
+1245|Kita bertemu jam 11 di kafe lalu makan siang.
+1246|Lalu jam 2 kita nonton film.
+1247|Setelah filmnya selesai, bagaimana kalau kita jalan-jalan di taman?
+1248|Aku ada waktu sampai jam 7.
+1249|Berapa orang yang datang? Kabari aku ya!
+1250|berkata, memberi tahu (sebelum 주세요)
+1251|tolong (lakukan untukku)
+1252|Baru: 여러분 (semuanya), 놀다 (main, jalan-jalan), 끝나다 (selesai), 공원 (taman), 산책하다 (jalan-jalan santai), 명 (kata bantu bilangan untuk orang), 주세요 (tolong, untukku).
+1253|Jam berapa mereka bertemu?
+1254|Apa yang mereka lakukan jam 2?
+1255|makan siang
+1256|nonton film
+1257|jalan-jalan di taman
+1258|Sampai jam berapa Hana ada waktu?
+1259|산책할까요?: bagaimana kalau kita jalan-jalan?
+1260|Bagaimana kalau kita jalan-jalan di taman?
+1261|Ayo ke taman.
+1262|Saya jalan-jalan di taman.
+1263|Di mana mereka bertemu lebih dulu? Jawab dalam bahasa Korea.
+1264|Sekarang giliranmu: ajak seorang teman. Coba: ___에 같이 ___을/를 ___ㄹ까요/을까요?
+1265|잘했어요! Unit 10 selesai.
+1266|di (melakukan sesuatu)
+1267|dari
+1268|sampai
+1269|만 menggantikan 를.
+1270|Untuk 운동하다, 못 ditaruh sebelum 해요.
+1271|만나고: bertemu lalu. 봤어요: sudah menonton.
+1272|Hari Sabtu saya bertemu teman dan menonton film.
+1273|Hari Sabtu saya akan bertemu teman.
+1274|Teman saya menonton film hari Sabtu.
+1275|Bagaimana kalau kita bertemu jam 7.30?
+1276|Ayo bertemu jam 7.
+1277|Kita bertemu jam 7.30.
+1278|Katakan 'Saya tidak bisa berenang.'
+1279|Ubah ke bentuk lampau: 공부하다
+1280|formal
+1281|저는 테니스를 잘 안해요. (Saya tidak pandai main tenis)
+1282|(kepada atasanmu) 갑시다!

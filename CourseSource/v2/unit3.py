@@ -121,11 +121,11 @@ L("u3l3", "Object (을/를) and also (도)", [
 
 L("u3l4", "Put it together: what do you like?", [
     say("Hana and Minsu talk about what they like. Listen."),
-    ex("민수 씨는 무엇을 좋아합니까?", "Minsu, what do you like?"),
-    ex("저는 드라마를 좋아합니다. 하나 씨는요?", "I like dramas. How about you, Hana?"),
-    ex("저도 드라마를 좋아합니다. 그리고 영화도 좋아합니다.", "I like dramas too. And I like movies too."),
-    ex("커피를 마십니까?", "Do you drink coffee?"),
-    ex("아니요, 저는 차를 마십니다.", "No, I drink tea."),
+    ex("민수 씨는 무엇을 좋아합니까?", "Minsu, what do you like?", voice="f"),
+    ex("저는 드라마를 좋아합니다. 하나 씨는요?", "I like dramas. How about you, Hana?", voice="m"),
+    ex("저도 드라마를 좋아합니다. 그리고 영화도 좋아합니다.", "I like dramas too. And I like movies too.", voice="f"),
+    ex("커피를 마십니까?", "Do you drink coffee?", voice="m"),
+    ex("아니요, 저는 차를 마십니다.", "No, I drink tea.", voice="f"),
     say("무엇 means 'what'. In speech it's often shortened to 뭐."),
     say("그리고 joins two sentences, like 'and' at the start of a sentence."),
     ch("What does 무엇을 좋아합니까? ask?", ["Where do you go?", "What do you like?", "Who do you like?"], 1, "무엇 is what, 좋아합니까 is 'do you like'."),
@@ -138,7 +138,7 @@ L("u3l4", "Put it together: what do you like?", [
 ]),
 
 L("u3l5", "Listen & read: Gochi's day", [
-    say("Gochi wrote about a normal day. Tap a line to hear it, and tap again to see the meaning."),
+    say("Gochi wrote about a normal day. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Gochi's day", [
         ("안녕하십니까? 저는 고치입니다.", "Hello, I'm Gochi."),
         ("저는 한국어를 공부합니다.", "I study Korean."),

@@ -130,6 +130,42 @@ HELPERS = {
     "못해요": ("못하다", "-해요", "can't (after -지)"),
 }
 
+# Every form the app shows when you tap a verb or adjective. Keys are fixed IDs; the app supplies the labels.
+PICK = {"-아요/어요": "polite", "-았/었어요": "past", "-ㅂ니다": "formal", "-습니다": "formal",
+        "-았/었습니다": "formal_past", "-고": "and", "-지만": "but", "-아서/어서": "so", "-(으)니까": "because"}
+VERB_ONLY = {"-(으)ㄹ까요": "shall_we", "-(으)ㅂ시다": "lets", "-(으)세요": "please", "-고 싶어요": "want"}
+NO_VOLITION = {"없다", "끝나다"}  # "let's not exist" makes no sense
+ORDER = ["polite", "past", "formal", "formal_past", "future", "not", "and", "but", "so", "because",
+         "noun_form", "shall_we", "lets", "please", "want"]
+
+def noun_modifier(ko, pos, irr, table):
+    """The form used before a noun: 먹는 사람, 큰 가방."""
+    from conj import split, join
+    stem = ko[:-1]
+    takes_neun = pos == "verb" or ko.endswith(("있다", "없다"))
+    if takes_neun:
+        c, v, f = split(stem[-1])
+        if f == "ㄹ" and irr is None:  # 살다 → 사는
+            return stem[:-1] + join(c, v) + "는"
+        return stem + "는"
+    return table["-(으)ㄴ"]
+
+def word_entry(w):
+    entry = {"ko": w[0], "meaning": w[1], "pos": w[2]}
+    irr = w[3] if len(w) > 3 else None
+    if irr:
+        entry["irregular"] = irr
+    if w[2] in ("verb", "adjective"):
+        table = {label: surf for surf, (label, _) in conjugate(w[0], irr).items()}
+        forms = {key: table[label] for label, key in PICK.items() if label in table}
+        forms["future"] = table["-(으)ㄹ"] + " 거예요"
+        forms["not"] = table["-지"] + " 않아요"
+        forms["noun_form"] = noun_modifier(w[0], w[2], irr, table)
+        if w[2] == "verb" and w[0] not in NO_VOLITION:
+            forms.update({key: table[label] for label, key in VERB_ONLY.items()})
+        entry["forms"] = {k: forms[k] for k in ORDER if k in forms}
+    return entry
+
 # Words, names and forms carry forward: Unit 3 can use Unit 1 words.
 vocab, names, forms = {"않다": "not (helper)", "싶다": "want to (helper)", "못하다": "can't, to be bad at"}, set(), dict(HELPERS)
 new = {}
@@ -151,7 +187,7 @@ for n in UNIT_IDS:
     forms.update(getattr(m, "FORMS", {}))
     lessons = getattr(m, f"unit{n}")
     check_and_gloss(lessons, vocab, names, forms, gloss=not getattr(m, "NO_GLOSS", False))
-    new[n] = (lessons, [dict({"ko": w[0], "meaning": w[1], "pos": w[2]}, **({"irregular": w[3]} if len(w) > 3 else {})) for w in m.WORDS])
+    new[n] = (lessons, [word_entry(w) for w in m.WORDS])
 
 units = []
 for u in OLD["units"]:

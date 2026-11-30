@@ -119,11 +119,11 @@ L("u7l3", "Where you do something (에서)", [
 
 L("u7l4", "Put it together: where are you?", [
     say("Minsu calls Hana. Listen."),
-    ex("하나 씨, 지금 어디에 있어요?", "Hana, where are you now?"),
-    ex("집에 있어요. 방에서 드라마를 봐요.", "I'm home. I'm watching a drama in my room."),
-    ex("제 가방이 하나 씨 집에 있어요?", "Is my bag at your place?"),
-    ex("네, 의자 옆에 있어요.", "Yes, it's next to the chair."),
-    ex("휴, 고마워요! 내일 거기에 가요.", "Phew, thanks! I'll go there tomorrow."),
+    ex("하나 씨, 지금 어디에 있어요?", "Hana, where are you now?", voice="m"),
+    ex("집에 있어요. 방에서 드라마를 봐요.", "I'm home. I'm watching a drama in my room.", voice="f"),
+    ex("제 가방이 하나 씨 집에 있어요?", "Is my bag at your place?", voice="m"),
+    ex("네, 의자 옆에 있어요.", "Yes, it's next to the chair.", voice="f"),
+    ex("휴, 고마워요! 내일 거기에 가요.", "Phew, thanks! I'll go there tomorrow.", voice="m"),
     say("하나 씨 집 means 'Hana's house'. 의 is dropped, like you learned in Unit 4."),
     ch("가방이 의자 옆___ 있어요.", ["에", "에서"], 0, "Being somewhere: 에."),
     ch("What does 어디에 있어요? mean?", ["What is it?", "Where is it?", "Who is it?"], 1, "어디 means where."),
@@ -135,7 +135,7 @@ L("u7l4", "Put it together: where are you?", [
 ]),
 
 L("u7l5", "Listen & read: my room", [
-    say("Minsu describes his room. Tap a line to hear it, and tap again to see the meaning."),
+    say("Minsu describes his room. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("My room", [
         ("제 방은 작아요. 그렇지만 좋아요.", "My room is small. But it's nice."),
         ("방에 침대하고 책상이 있어요.", "There's a bed and a desk in my room."),
@@ -144,7 +144,7 @@ L("u7l5", "Listen & read: my room", [
         ("우리 고양이는 침대 위에 있어요. 고양이는 거기에서 자요.", "Our cat is on the bed. The cat sleeps there."),
         ("화장실은 방 밖에 있어요.", "The bathroom is outside my room."),
         ("TV는 없어요. 컴퓨터로 드라마를 봐요.", "I don't have a TV. I watch dramas on my computer."),
-    ]),
+    ], voice="m"),
     say("New: 그렇지만 means 'but' at the start of a sentence, and 로 means 'with' or 'on' a tool: 컴퓨터로."),
     ch("Where does Minsu work?", ["at his desk", "in bed", "at a café"], 0, "책상 위에 컴퓨터가 있어요. 저는 여기에서 일해요."),
     ch("Where does the cat sleep?", ["under the desk", "on the bed", "outside"], 1, "고양이는 침대 위에 있어요. 거기에서 자요."),

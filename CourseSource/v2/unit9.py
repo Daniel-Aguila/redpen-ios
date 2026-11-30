@@ -106,12 +106,12 @@ L("u9l3", "Can't (못, -지 못해요)", [
 
 L("u9l4", "Put it together: favorite sports", [
     say("Hana and Minsu talk about sports. Listen."),
-    ex("무슨 운동을 좋아해요?", "What sports do you like?"),
-    ex("축구를 좋아해요. 매일 해요.", "I like soccer. I play every day."),
-    ex("수영도 해요?", "Do you swim too?"),
-    ex("아니요, 저는 수영을 못해요.", "No, I can't swim."),
-    ex("저는 수영을 잘해요. 월요일부터 금요일까지 수영장에 가요.", "I'm good at swimming. I go to the pool Monday to Friday."),
-    ex("와, 매일요? 저는 운동을 가끔 해요.", "Wow, every day? I only exercise sometimes."),
+    ex("무슨 운동을 좋아해요?", "What sports do you like?", voice="f"),
+    ex("축구를 좋아해요. 매일 해요.", "I like soccer. I play every day.", voice="m"),
+    ex("수영도 해요?", "Do you swim too?", voice="f"),
+    ex("아니요, 저는 수영을 못해요.", "No, I can't swim.", voice="m"),
+    ex("저는 수영을 잘해요. 월요일부터 금요일까지 수영장에 가요.", "I'm good at swimming. I go to the pool Monday to Friday.", voice="f"),
+    ex("와, 매일요? 저는 운동을 가끔 해요.", "Wow, every day? I only exercise sometimes.", voice="m"),
     say("무슨 means 'what kind of'. 매일요? adds 요 to a single word to make a polite question."),
     ch("What does 잘해요 mean?", ["I'm bad at it.", "I'm good at it.", "I don't do it."], 1, "잘 + 해요: you do it well."),
     ch("저는 야구를 ___ 해요. (sometimes)", ["가끔", "전혀", "못"], 0, "가끔: sometimes."),
@@ -123,7 +123,7 @@ L("u9l4", "Put it together: favorite sports", [
 ]),
 
 L("u9l5", "Listen & read: Minsu's week", [
-    say("Minsu writes about his week. Tap a line to hear it, and tap again to see the meaning."),
+    say("Minsu writes about his week. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Minsu's week", [
         ("저는 운동을 정말 좋아해요.", "I really love exercise."),
         ("월요일부터 수요일까지 회사 앞에서 축구를 해요.", "Monday to Wednesday I play soccer in front of the office."),
@@ -132,7 +132,7 @@ L("u9l5", "Listen & read: Minsu's week", [
         ("주말에는 가끔 요가를 해요.", "On weekends I sometimes do yoga."),
         ("저는 수영은 전혀 못해요.", "I can't swim at all."),
         ("그래서 올해 수영을 배워요!", "So this year I'm learning to swim!"),
-    ]),
+    ], voice="m"),
     say("New: 그래서 means 'so', and 올해 means 'this year'."),
     ch("When does Minsu play soccer?", ["Monday to Wednesday", "on weekends", "every day"], 0, "월요일부터 수요일까지."),
     ch("Is Minsu good at basketball?", ["Yes, very.", "Not very.", "He doesn't play."], 1, "농구를 잘 못해요."),

@@ -2420,7 +2420,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Read Sofia's introduction. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Read Sofia's introduction. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -4036,7 +4036,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Read about Minsu's family. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Read about Minsu's family. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -5704,7 +5704,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Gochi wrote about a normal day. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Gochi wrote about a normal day. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -6047,58 +6047,245 @@
     {
      "ko": "먹다",
      "meaning": "to eat",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "먹어요",
+      "past": "먹었어요",
+      "formal": "먹습니다",
+      "formal_past": "먹었습니다",
+      "future": "먹을 거예요",
+      "not": "먹지 않아요",
+      "and": "먹고",
+      "but": "먹지만",
+      "so": "먹어서",
+      "because": "먹으니까",
+      "noun_form": "먹는",
+      "shall_we": "먹을까요",
+      "lets": "먹읍시다",
+      "please": "먹으세요",
+      "want": "먹고 싶어요"
+     }
     },
     {
      "ko": "마시다",
      "meaning": "to drink",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "마셔요",
+      "past": "마셨어요",
+      "formal": "마십니다",
+      "formal_past": "마셨습니다",
+      "future": "마실 거예요",
+      "not": "마시지 않아요",
+      "and": "마시고",
+      "but": "마시지만",
+      "so": "마셔서",
+      "because": "마시니까",
+      "noun_form": "마시는",
+      "shall_we": "마실까요",
+      "lets": "마십시다",
+      "please": "마시세요",
+      "want": "마시고 싶어요"
+     }
     },
     {
      "ko": "보다",
      "meaning": "to see, to watch",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "봐요",
+      "past": "봤어요",
+      "formal": "봅니다",
+      "formal_past": "봤습니다",
+      "future": "볼 거예요",
+      "not": "보지 않아요",
+      "and": "보고",
+      "but": "보지만",
+      "so": "봐서",
+      "because": "보니까",
+      "noun_form": "보는",
+      "shall_we": "볼까요",
+      "lets": "봅시다",
+      "please": "보세요",
+      "want": "보고 싶어요"
+     }
     },
     {
      "ko": "자다",
      "meaning": "to sleep",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "자요",
+      "past": "잤어요",
+      "formal": "잡니다",
+      "formal_past": "잤습니다",
+      "future": "잘 거예요",
+      "not": "자지 않아요",
+      "and": "자고",
+      "but": "자지만",
+      "so": "자서",
+      "because": "자니까",
+      "noun_form": "자는",
+      "shall_we": "잘까요",
+      "lets": "잡시다",
+      "please": "자세요",
+      "want": "자고 싶어요"
+     }
     },
     {
      "ko": "읽다",
      "meaning": "to read",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "읽어요",
+      "past": "읽었어요",
+      "formal": "읽습니다",
+      "formal_past": "읽었습니다",
+      "future": "읽을 거예요",
+      "not": "읽지 않아요",
+      "and": "읽고",
+      "but": "읽지만",
+      "so": "읽어서",
+      "because": "읽으니까",
+      "noun_form": "읽는",
+      "shall_we": "읽을까요",
+      "lets": "읽읍시다",
+      "please": "읽으세요",
+      "want": "읽고 싶어요"
+     }
     },
     {
      "ko": "듣다",
      "meaning": "to listen",
      "pos": "verb",
-     "irregular": "ㄷ"
+     "irregular": "ㄷ",
+     "forms": {
+      "polite": "들어요",
+      "past": "들었어요",
+      "formal": "듣습니다",
+      "formal_past": "들었습니다",
+      "future": "들을 거예요",
+      "not": "듣지 않아요",
+      "and": "듣고",
+      "but": "듣지만",
+      "so": "들어서",
+      "because": "들으니까",
+      "noun_form": "듣는",
+      "shall_we": "들을까요",
+      "lets": "들읍시다",
+      "please": "들으세요",
+      "want": "듣고 싶어요"
+     }
     },
     {
      "ko": "가다",
      "meaning": "to go",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "가요",
+      "past": "갔어요",
+      "formal": "갑니다",
+      "formal_past": "갔습니다",
+      "future": "갈 거예요",
+      "not": "가지 않아요",
+      "and": "가고",
+      "but": "가지만",
+      "so": "가서",
+      "because": "가니까",
+      "noun_form": "가는",
+      "shall_we": "갈까요",
+      "lets": "갑시다",
+      "please": "가세요",
+      "want": "가고 싶어요"
+     }
     },
     {
      "ko": "하다",
      "meaning": "to do",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "해요",
+      "past": "했어요",
+      "formal": "합니다",
+      "formal_past": "했습니다",
+      "future": "할 거예요",
+      "not": "하지 않아요",
+      "and": "하고",
+      "but": "하지만",
+      "so": "해서",
+      "because": "하니까",
+      "noun_form": "하는",
+      "shall_we": "할까요",
+      "lets": "합시다",
+      "please": "하세요",
+      "want": "하고 싶어요"
+     }
     },
     {
      "ko": "공부하다",
      "meaning": "to study",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "공부해요",
+      "past": "공부했어요",
+      "formal": "공부합니다",
+      "formal_past": "공부했습니다",
+      "future": "공부할 거예요",
+      "not": "공부하지 않아요",
+      "and": "공부하고",
+      "but": "공부하지만",
+      "so": "공부해서",
+      "because": "공부하니까",
+      "noun_form": "공부하는",
+      "shall_we": "공부할까요",
+      "lets": "공부합시다",
+      "please": "공부하세요",
+      "want": "공부하고 싶어요"
+     }
     },
     {
      "ko": "일하다",
      "meaning": "to work",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "일해요",
+      "past": "일했어요",
+      "formal": "일합니다",
+      "formal_past": "일했습니다",
+      "future": "일할 거예요",
+      "not": "일하지 않아요",
+      "and": "일하고",
+      "but": "일하지만",
+      "so": "일해서",
+      "because": "일하니까",
+      "noun_form": "일하는",
+      "shall_we": "일할까요",
+      "lets": "일합시다",
+      "please": "일하세요",
+      "want": "일하고 싶어요"
+     }
     },
     {
      "ko": "좋아하다",
      "meaning": "to like",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "좋아해요",
+      "past": "좋아했어요",
+      "formal": "좋아합니다",
+      "formal_past": "좋아했습니다",
+      "future": "좋아할 거예요",
+      "not": "좋아하지 않아요",
+      "and": "좋아하고",
+      "but": "좋아하지만",
+      "so": "좋아해서",
+      "because": "좋아하니까",
+      "noun_form": "좋아하는",
+      "shall_we": "좋아할까요",
+      "lets": "좋아합시다",
+      "please": "좋아하세요",
+      "want": "좋아하고 싶어요"
+     }
     },
     {
      "ko": "커피",
@@ -7318,7 +7505,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Jisu writes about her class. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Jisu writes about her class. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -7725,27 +7912,104 @@
     {
      "ko": "쓰다",
      "meaning": "to write",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "써요",
+      "past": "썼어요",
+      "formal": "씁니다",
+      "formal_past": "썼습니다",
+      "future": "쓸 거예요",
+      "not": "쓰지 않아요",
+      "and": "쓰고",
+      "but": "쓰지만",
+      "so": "써서",
+      "because": "쓰니까",
+      "noun_form": "쓰는",
+      "shall_we": "쓸까요",
+      "lets": "씁시다",
+      "please": "쓰세요",
+      "want": "쓰고 싶어요"
+     }
     },
     {
      "ko": "배우다",
      "meaning": "to learn",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "배워요",
+      "past": "배웠어요",
+      "formal": "배웁니다",
+      "formal_past": "배웠습니다",
+      "future": "배울 거예요",
+      "not": "배우지 않아요",
+      "and": "배우고",
+      "but": "배우지만",
+      "so": "배워서",
+      "because": "배우니까",
+      "noun_form": "배우는",
+      "shall_we": "배울까요",
+      "lets": "배웁시다",
+      "please": "배우세요",
+      "want": "배우고 싶어요"
+     }
     },
     {
      "ko": "가르치다",
      "meaning": "to teach",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "가르쳐요",
+      "past": "가르쳤어요",
+      "formal": "가르칩니다",
+      "formal_past": "가르쳤습니다",
+      "future": "가르칠 거예요",
+      "not": "가르치지 않아요",
+      "and": "가르치고",
+      "but": "가르치지만",
+      "so": "가르쳐서",
+      "because": "가르치니까",
+      "noun_form": "가르치는",
+      "shall_we": "가르칠까요",
+      "lets": "가르칩시다",
+      "please": "가르치세요",
+      "want": "가르치고 싶어요"
+     }
     },
     {
      "ko": "크다",
      "meaning": "to be big",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "커요",
+      "past": "컸어요",
+      "formal": "큽니다",
+      "formal_past": "컸습니다",
+      "future": "클 거예요",
+      "not": "크지 않아요",
+      "and": "크고",
+      "but": "크지만",
+      "so": "커서",
+      "because": "크니까",
+      "noun_form": "큰"
+     }
     },
     {
      "ko": "작다",
      "meaning": "to be small",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "작아요",
+      "past": "작았어요",
+      "formal": "작습니다",
+      "formal_past": "작았습니다",
+      "future": "작을 거예요",
+      "not": "작지 않아요",
+      "and": "작고",
+      "but": "작지만",
+      "so": "작아서",
+      "because": "작으니까",
+      "noun_form": "작은"
+     }
     },
     {
      "ko": "이것",
@@ -9010,7 +9274,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Hana writes about the seasons. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Hana writes about the seasons. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -9629,44 +9893,152 @@
     {
      "ko": "오다",
      "meaning": "to come",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "와요",
+      "past": "왔어요",
+      "formal": "옵니다",
+      "formal_past": "왔습니다",
+      "future": "올 거예요",
+      "not": "오지 않아요",
+      "and": "오고",
+      "but": "오지만",
+      "so": "와서",
+      "because": "오니까",
+      "noun_form": "오는",
+      "shall_we": "올까요",
+      "lets": "옵시다",
+      "please": "오세요",
+      "want": "오고 싶어요"
+     }
     },
     {
      "ko": "덥다",
      "meaning": "to be hot",
      "pos": "adjective",
-     "irregular": "ㅂ"
+     "irregular": "ㅂ",
+     "forms": {
+      "polite": "더워요",
+      "past": "더웠어요",
+      "formal": "덥습니다",
+      "formal_past": "더웠습니다",
+      "future": "더울 거예요",
+      "not": "덥지 않아요",
+      "and": "덥고",
+      "but": "덥지만",
+      "so": "더워서",
+      "because": "더우니까",
+      "noun_form": "더운"
+     }
     },
     {
      "ko": "춥다",
      "meaning": "to be cold",
      "pos": "adjective",
-     "irregular": "ㅂ"
+     "irregular": "ㅂ",
+     "forms": {
+      "polite": "추워요",
+      "past": "추웠어요",
+      "formal": "춥습니다",
+      "formal_past": "추웠습니다",
+      "future": "추울 거예요",
+      "not": "춥지 않아요",
+      "and": "춥고",
+      "but": "춥지만",
+      "so": "추워서",
+      "because": "추우니까",
+      "noun_form": "추운"
+     }
     },
     {
      "ko": "따뜻하다",
      "meaning": "to be warm",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "따뜻해요",
+      "past": "따뜻했어요",
+      "formal": "따뜻합니다",
+      "formal_past": "따뜻했습니다",
+      "future": "따뜻할 거예요",
+      "not": "따뜻하지 않아요",
+      "and": "따뜻하고",
+      "but": "따뜻하지만",
+      "so": "따뜻해서",
+      "because": "따뜻하니까",
+      "noun_form": "따뜻한"
+     }
     },
     {
      "ko": "시원하다",
      "meaning": "to be cool, refreshing",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "시원해요",
+      "past": "시원했어요",
+      "formal": "시원합니다",
+      "formal_past": "시원했습니다",
+      "future": "시원할 거예요",
+      "not": "시원하지 않아요",
+      "and": "시원하고",
+      "but": "시원하지만",
+      "so": "시원해서",
+      "because": "시원하니까",
+      "noun_form": "시원한"
+     }
     },
     {
      "ko": "맑다",
      "meaning": "to be clear, sunny",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "맑아요",
+      "past": "맑았어요",
+      "formal": "맑습니다",
+      "formal_past": "맑았습니다",
+      "future": "맑을 거예요",
+      "not": "맑지 않아요",
+      "and": "맑고",
+      "but": "맑지만",
+      "so": "맑아서",
+      "because": "맑으니까",
+      "noun_form": "맑은"
+     }
     },
     {
      "ko": "흐리다",
      "meaning": "to be cloudy",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "흐려요",
+      "past": "흐렸어요",
+      "formal": "흐립니다",
+      "formal_past": "흐렸습니다",
+      "future": "흐릴 거예요",
+      "not": "흐리지 않아요",
+      "and": "흐리고",
+      "but": "흐리지만",
+      "so": "흐려서",
+      "because": "흐리니까",
+      "noun_form": "흐린"
+     }
     },
     {
      "ko": "좋다",
      "meaning": "to be good",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "좋아요",
+      "past": "좋았어요",
+      "formal": "좋습니다",
+      "formal_past": "좋았습니다",
+      "future": "좋을 거예요",
+      "not": "좋지 않아요",
+      "and": "좋고",
+      "but": "좋지만",
+      "so": "좋아서",
+      "because": "좋으니까",
+      "noun_form": "좋은"
+     }
     },
     {
      "ko": "정말",
@@ -9691,7 +10063,20 @@
     {
      "ko": "예쁘다",
      "meaning": "to be pretty",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "예뻐요",
+      "past": "예뻤어요",
+      "formal": "예쁩니다",
+      "formal_past": "예뻤습니다",
+      "future": "예쁠 거예요",
+      "not": "예쁘지 않아요",
+      "and": "예쁘고",
+      "but": "예쁘지만",
+      "so": "예뻐서",
+      "because": "예쁘니까",
+      "noun_form": "예쁜"
+     }
     },
     {
      "ko": "많이",
@@ -10777,7 +11162,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Junho sends Hana a message. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Junho sends Hana a message. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -11109,43 +11494,171 @@
     {
      "ko": "주다",
      "meaning": "to give",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "줘요",
+      "past": "줬어요",
+      "formal": "줍니다",
+      "formal_past": "줬습니다",
+      "future": "줄 거예요",
+      "not": "주지 않아요",
+      "and": "주고",
+      "but": "주지만",
+      "so": "줘서",
+      "because": "주니까",
+      "noun_form": "주는",
+      "shall_we": "줄까요",
+      "lets": "줍시다",
+      "please": "주세요",
+      "want": "주고 싶어요"
+     }
     },
     {
      "ko": "받다",
      "meaning": "to receive, to get",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "받아요",
+      "past": "받았어요",
+      "formal": "받습니다",
+      "formal_past": "받았습니다",
+      "future": "받을 거예요",
+      "not": "받지 않아요",
+      "and": "받고",
+      "but": "받지만",
+      "so": "받아서",
+      "because": "받으니까",
+      "noun_form": "받는",
+      "shall_we": "받을까요",
+      "lets": "받읍시다",
+      "please": "받으세요",
+      "want": "받고 싶어요"
+     }
     },
     {
      "ko": "보내다",
      "meaning": "to send",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "보내요",
+      "past": "보냈어요",
+      "formal": "보냅니다",
+      "formal_past": "보냈습니다",
+      "future": "보낼 거예요",
+      "not": "보내지 않아요",
+      "and": "보내고",
+      "but": "보내지만",
+      "so": "보내서",
+      "because": "보내니까",
+      "noun_form": "보내는",
+      "shall_we": "보낼까요",
+      "lets": "보냅시다",
+      "please": "보내세요",
+      "want": "보내고 싶어요"
+     }
     },
     {
      "ko": "전화하다",
      "meaning": "to call (on the phone)",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "전화해요",
+      "past": "전화했어요",
+      "formal": "전화합니다",
+      "formal_past": "전화했습니다",
+      "future": "전화할 거예요",
+      "not": "전화하지 않아요",
+      "and": "전화하고",
+      "but": "전화하지만",
+      "so": "전화해서",
+      "because": "전화하니까",
+      "noun_form": "전화하는",
+      "shall_we": "전화할까요",
+      "lets": "전화합시다",
+      "please": "전화하세요",
+      "want": "전화하고 싶어요"
+     }
     },
     {
      "ko": "만나다",
      "meaning": "to meet",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "만나요",
+      "past": "만났어요",
+      "formal": "만납니다",
+      "formal_past": "만났습니다",
+      "future": "만날 거예요",
+      "not": "만나지 않아요",
+      "and": "만나고",
+      "but": "만나지만",
+      "so": "만나서",
+      "because": "만나니까",
+      "noun_form": "만나는",
+      "shall_we": "만날까요",
+      "lets": "만납시다",
+      "please": "만나세요",
+      "want": "만나고 싶어요"
+     }
     },
     {
      "ko": "축하하다",
      "meaning": "to congratulate",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "축하해요",
+      "past": "축하했어요",
+      "formal": "축하합니다",
+      "formal_past": "축하했습니다",
+      "future": "축하할 거예요",
+      "not": "축하하지 않아요",
+      "and": "축하하고",
+      "but": "축하하지만",
+      "so": "축하해서",
+      "because": "축하하니까",
+      "noun_form": "축하하는",
+      "shall_we": "축하할까요",
+      "lets": "축하합시다",
+      "please": "축하하세요",
+      "want": "축하하고 싶어요"
+     }
     },
     {
      "ko": "고맙다",
      "meaning": "to be thankful",
      "pos": "adjective",
-     "irregular": "ㅂ"
+     "irregular": "ㅂ",
+     "forms": {
+      "polite": "고마워요",
+      "past": "고마웠어요",
+      "formal": "고맙습니다",
+      "formal_past": "고마웠습니다",
+      "future": "고마울 거예요",
+      "not": "고맙지 않아요",
+      "and": "고맙고",
+      "but": "고맙지만",
+      "so": "고마워서",
+      "because": "고마우니까",
+      "noun_form": "고마운"
+     }
     },
     {
      "ko": "미안하다",
      "meaning": "to be sorry",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "미안해요",
+      "past": "미안했어요",
+      "formal": "미안합니다",
+      "formal_past": "미안했습니다",
+      "future": "미안할 거예요",
+      "not": "미안하지 않아요",
+      "and": "미안하고",
+      "but": "미안하지만",
+      "so": "미안해서",
+      "because": "미안하니까",
+      "noun_form": "미안한"
+     }
     },
     {
      "ko": "이거",
@@ -11165,7 +11678,24 @@
     {
      "ko": "말하다",
      "meaning": "to say, to tell",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "말해요",
+      "past": "말했어요",
+      "formal": "말합니다",
+      "formal_past": "말했습니다",
+      "future": "말할 거예요",
+      "not": "말하지 않아요",
+      "and": "말하고",
+      "but": "말하지만",
+      "so": "말해서",
+      "because": "말하니까",
+      "noun_form": "말하는",
+      "shall_we": "말할까요",
+      "lets": "말합시다",
+      "please": "말하세요",
+      "want": "말하고 싶어요"
+     }
     },
     {
      "ko": "언제",
@@ -12449,7 +12979,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Minsu describes his room. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Minsu describes his room. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -12924,12 +13454,42 @@
     {
      "ko": "있다",
      "meaning": "to be (somewhere), to have",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "있어요",
+      "past": "있었어요",
+      "formal": "있습니다",
+      "formal_past": "있었습니다",
+      "future": "있을 거예요",
+      "not": "있지 않아요",
+      "and": "있고",
+      "but": "있지만",
+      "so": "있어서",
+      "because": "있으니까",
+      "noun_form": "있는",
+      "shall_we": "있을까요",
+      "lets": "있읍시다",
+      "please": "있으세요",
+      "want": "있고 싶어요"
+     }
     },
     {
      "ko": "없다",
      "meaning": "to not be (somewhere), to not have",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "없어요",
+      "past": "없었어요",
+      "formal": "없습니다",
+      "formal_past": "없었습니다",
+      "future": "없을 거예요",
+      "not": "없지 않아요",
+      "and": "없고",
+      "but": "없지만",
+      "so": "없어서",
+      "because": "없으니까",
+      "noun_form": "없는"
+     }
     },
     {
      "ko": "어디",
@@ -14193,7 +14753,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Hana wrote a diary entry. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Hana wrote a diary entry. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -14649,12 +15209,42 @@
     {
      "ko": "쉬다",
      "meaning": "to rest",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "쉬어요",
+      "past": "쉬었어요",
+      "formal": "쉽니다",
+      "formal_past": "쉬었습니다",
+      "future": "쉴 거예요",
+      "not": "쉬지 않아요",
+      "and": "쉬고",
+      "but": "쉬지만",
+      "so": "쉬어서",
+      "because": "쉬니까",
+      "noun_form": "쉬는",
+      "shall_we": "쉴까요",
+      "lets": "쉽시다",
+      "please": "쉬세요",
+      "want": "쉬고 싶어요"
+     }
     },
     {
      "ko": "재미있다",
      "meaning": "to be fun, interesting",
-     "pos": "adjective"
+     "pos": "adjective",
+     "forms": {
+      "polite": "재미있어요",
+      "past": "재미있었어요",
+      "formal": "재미있습니다",
+      "formal_past": "재미있었습니다",
+      "future": "재미있을 거예요",
+      "not": "재미있지 않아요",
+      "and": "재미있고",
+      "but": "재미있지만",
+      "so": "재미있어서",
+      "because": "재미있으니까",
+      "noun_form": "재미있는"
+     }
     },
     {
      "ko": "뭐",
@@ -15832,7 +16422,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Minsu writes about his week. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Minsu writes about his week. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -16219,7 +16809,24 @@
     {
      "ko": "운동하다",
      "meaning": "to exercise",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "운동해요",
+      "past": "운동했어요",
+      "formal": "운동합니다",
+      "formal_past": "운동했습니다",
+      "future": "운동할 거예요",
+      "not": "운동하지 않아요",
+      "and": "운동하고",
+      "but": "운동하지만",
+      "so": "운동해서",
+      "because": "운동하니까",
+      "noun_form": "운동하는",
+      "shall_we": "운동할까요",
+      "lets": "운동합시다",
+      "please": "운동하세요",
+      "want": "운동하고 싶어요"
+     }
     },
     {
      "ko": "수영",
@@ -16229,7 +16836,24 @@
     {
      "ko": "수영하다",
      "meaning": "to swim",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "수영해요",
+      "past": "수영했어요",
+      "formal": "수영합니다",
+      "formal_past": "수영했습니다",
+      "future": "수영할 거예요",
+      "not": "수영하지 않아요",
+      "and": "수영하고",
+      "but": "수영하지만",
+      "so": "수영해서",
+      "because": "수영하니까",
+      "noun_form": "수영하는",
+      "shall_we": "수영할까요",
+      "lets": "수영합시다",
+      "please": "수영하세요",
+      "want": "수영하고 싶어요"
+     }
     },
     {
      "ko": "축구",
@@ -16269,7 +16893,24 @@
     {
      "ko": "잘하다",
      "meaning": "to be good at",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "잘해요",
+      "past": "잘했어요",
+      "formal": "잘합니다",
+      "formal_past": "잘했습니다",
+      "future": "잘할 거예요",
+      "not": "잘하지 않아요",
+      "and": "잘하고",
+      "but": "잘하지만",
+      "so": "잘해서",
+      "because": "잘하니까",
+      "noun_form": "잘하는",
+      "shall_we": "잘할까요",
+      "lets": "잘합시다",
+      "please": "잘하세요",
+      "want": "잘하고 싶어요"
+     }
     },
     {
      "ko": "못",
@@ -17475,7 +18116,7 @@
      "steps": [
       {
        "kind": "say",
-       "text": "Hana sends a group message. Tap a line to hear it, and tap again to see the meaning."
+       "text": "Hana sends a group message. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."
       },
       {
        "kind": "read",
@@ -18158,12 +18799,42 @@
     {
      "ko": "놀다",
      "meaning": "to play, to hang out",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "놀아요",
+      "past": "놀았어요",
+      "formal": "놉니다",
+      "formal_past": "놀았습니다",
+      "future": "놀 거예요",
+      "not": "놀지 않아요",
+      "and": "놀고",
+      "but": "놀지만",
+      "so": "놀아서",
+      "because": "노니까",
+      "noun_form": "노는",
+      "shall_we": "놀까요",
+      "lets": "놉시다",
+      "please": "노세요",
+      "want": "놀고 싶어요"
+     }
     },
     {
      "ko": "끝나다",
      "meaning": "to end, to finish",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "끝나요",
+      "past": "끝났어요",
+      "formal": "끝납니다",
+      "formal_past": "끝났습니다",
+      "future": "끝날 거예요",
+      "not": "끝나지 않아요",
+      "and": "끝나고",
+      "but": "끝나지만",
+      "so": "끝나서",
+      "because": "끝나니까",
+      "noun_form": "끝나는"
+     }
     },
     {
      "ko": "공원",
@@ -18173,7 +18844,24 @@
     {
      "ko": "산책하다",
      "meaning": "to take a walk",
-     "pos": "verb"
+     "pos": "verb",
+     "forms": {
+      "polite": "산책해요",
+      "past": "산책했어요",
+      "formal": "산책합니다",
+      "formal_past": "산책했습니다",
+      "future": "산책할 거예요",
+      "not": "산책하지 않아요",
+      "and": "산책하고",
+      "but": "산책하지만",
+      "so": "산책해서",
+      "because": "산책하니까",
+      "noun_form": "산책하는",
+      "shall_we": "산책할까요",
+      "lets": "산책합시다",
+      "please": "산책하세요",
+      "want": "산책하고 싶어요"
+     }
     },
     {
      "ko": "명",

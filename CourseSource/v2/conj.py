@@ -107,7 +107,7 @@ def conjugate(verb, irr=None):
     add(stem + "고 싶어요", "-고 싶어요", "want to")  # multiword handled by gloss of 싶어요
     add(stem + "고요", "-고요", "and also (casual addition)")
     add((u if rieul else stem if not f else u) + "니까", "-(으)니까", "because")
-    add(stem + "러", "-(으)러", "to (go) do") if not f or rieul else add(stem + "으러", "-(으)러", "to (go) do")
+    add((stem if (not f or rieul) else u) + "러", "-(으)러", "to (go) do")
     return forms
 
 if __name__ == "__main__":

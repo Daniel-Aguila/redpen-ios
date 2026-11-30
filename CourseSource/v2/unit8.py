@@ -130,12 +130,12 @@ L("u8l3", "At a time (에)", [
 
 L("u8l4", "Put it together: your weekend", [
     say("Monday morning at school. Listen."),
-    ex("주말에 뭐 했어요?", "What did you do on the weekend?"),
-    ex("토요일에 친구를 만났어요. 같이 영화를 봤어요.", "I met a friend on Saturday. We watched a movie together."),
-    ex("영화가 어땠어요?", "How was the movie?"),
-    ex("정말 재미있었어요! 일요일에는 집에서 쉬었어요.", "It was really fun! On Sunday I rested at home."),
-    ex("하나 씨는요?", "How about you, Hana?"),
-    ex("저는 토요일에 일했어요. 그리고 일요일에 공부했어요.", "I worked on Saturday. And I studied on Sunday."),
+    ex("주말에 뭐 했어요?", "What did you do on the weekend?", voice="f"),
+    ex("토요일에 친구를 만났어요. 같이 영화를 봤어요.", "I met a friend on Saturday. We watched a movie together.", voice="m"),
+    ex("영화가 어땠어요?", "How was the movie?", voice="f"),
+    ex("정말 재미있었어요! 일요일에는 집에서 쉬었어요.", "It was really fun! On Sunday I rested at home.", voice="m"),
+    ex("하나 씨는요?", "How about you, Hana?", voice="m"),
+    ex("저는 토요일에 일했어요. 그리고 일요일에 공부했어요.", "I worked on Saturday. And I studied on Sunday.", voice="f"),
     say("어땠어요? is the past of 어때요?. 일요일에는 adds 는 for contrast: 'as for Sunday...'."),
     ch("What does 어땠어요? ask?", ["How is it?", "How was it?", "Where was it?"], 1, "어땠어요 is past."),
     ch("일요일___ 집에서 쉬었어요.", ["에", "에서", "을"], 0, "Time + 에."),
@@ -147,7 +147,7 @@ L("u8l4", "Put it together: your weekend", [
 ]),
 
 L("u8l5", "Listen & read: Hana's diary", [
-    say("Hana wrote a diary entry. Tap a line to hear it, and tap again to see the meaning."),
+    say("Hana wrote a diary entry. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Hana's diary", [
         ("시월 이십오일 일요일", "Sunday, October 25th"),
         ("오늘은 날씨가 정말 좋았어요.", "The weather was really nice today."),
@@ -156,7 +156,7 @@ L("u8l5", "Listen & read: Hana's diary", [
         ("저녁에 민수 씨하고 같이 밥을 먹었어요.", "In the evening I had dinner with Minsu."),
         ("어제는 토요일이었어요. 어제는 일했어요.", "Yesterday was Saturday. I worked yesterday."),
         ("내일은 월요일이에요. 내일 다시 학교에 가요!", "Tomorrow is Monday. Tomorrow I go back to school!"),
-    ]),
+    ], voice="f"),
     say("New: 아침 is morning, 저녁 is evening, 다시 means again."),
     ch("What's the date of the diary?", ["October 25th", "October 20th", "December 25th"], 0, "시월 이십오일."),
     ch("Where did Hana study?", ["at a café", "at the library", "at home"], 1, "도서관에서 한국어를 공부했어요."),

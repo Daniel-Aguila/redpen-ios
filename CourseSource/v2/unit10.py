@@ -121,11 +121,11 @@ L("u10l3", "And then (-고)", [
 
 L("u10l4", "Put it together: making plans", [
     say("Minsu asks Hana to lunch. Listen."),
-    ex("하나 씨, 내일 같이 점심을 먹을까요?", "Hana, shall we have lunch tomorrow?"),
-    ex("좋아요! 몇 시에 만날까요?", "Sure! What time shall we meet?"),
-    ex("열두 시 반에 만납시다.", "Let's meet at 12:30."),
-    ex("점심을 먹고 영화도 볼까요?", "Shall we eat and then see a movie too?"),
-    ex("네, 좋아요. 영화관 앞에서 만나요. 내일 봐요!", "Yes, sounds good. Let's meet in front of the theater. See you tomorrow!"),
+    ex("하나 씨, 내일 같이 점심을 먹을까요?", "Hana, shall we have lunch tomorrow?", voice="m"),
+    ex("좋아요! 몇 시에 만날까요?", "Sure! What time shall we meet?", voice="f"),
+    ex("열두 시 반에 만납시다.", "Let's meet at 12:30.", voice="m"),
+    ex("점심을 먹고 영화도 볼까요?", "Shall we eat and then see a movie too?", voice="m"),
+    ex("네, 좋아요. 영화관 앞에서 만나요. 내일 봐요!", "Yes, sounds good. Let's meet in front of the theater. See you tomorrow!", voice="f"),
     say("몇 시 means 'what time'. 내일 봐요 means 'see you tomorrow'."),
     say("만나요 can also mean 'let's meet', softer than 만납시다."),
     ch("How do you ask 'What time?'", ["몇 시예요?", "무슨 시예요?", "어디 시예요?"], 0, "몇 means how many: 몇 시 is what time."),
@@ -138,7 +138,7 @@ L("u10l4", "Put it together: making plans", [
 ]),
 
 L("u10l5", "Listen & read: weekend plans", [
-    say("Hana sends a group message. Tap a line to hear it, and tap again to see the meaning."),
+    say("Hana sends a group message. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Weekend plans", [
         ("여러분, 토요일에 시간이 있어요?", "Everyone, are you free on Saturday?"),
         ("같이 놀까요?", "Shall we hang out?"),
@@ -147,7 +147,7 @@ L("u10l5", "Listen & read: weekend plans", [
         ("영화가 끝나고 공원에서 산책할까요?", "After the movie ends, shall we take a walk in the park?"),
         ("일곱 시까지 시간이 있어요.", "I'm free until 7."),
         ("몇 명 와요? 말해 주세요!", "How many people are coming? Let me know!"),
-    ]),
+    ], voice="f"),
     say("New: 여러분 (everyone), 놀다 (to hang out), 끝나다 (to end), 공원 (park), 산책하다 (to take a walk), 명 (counter for people), 주세요 (please, for me)."),
     ch("What time do they meet?", ["11:00", "2:00", "7:00"], 0, "열한 시에 카페에서 만나요."),
     ch("What do they do at 2?", ["eat lunch", "see a movie", "walk in the park"], 1, "두 시에 영화를 봐요."),

@@ -125,14 +125,14 @@ L("u2l3", "Is not (이/가 아니에요)", [
 
 L("u2l4", "Put it together: a family photo", [
     say("Hana is showing Minsu a family photo. Listen."),
-    ex("와, 가족 사진이에요?", "Wow, is this a family photo?"),
-    ex("네, 우리 가족이에요.", "Yes, it's my family."),
-    ex("이 사람은 누구예요?", "Who is this?"),
-    ex("우리 언니예요.", "That's my older sister."),
-    ex("언니는 학생이에요?", "Is she a student?"),
-    ex("아니요, 학생이 아니에요. 간호사예요.", "No, she's not a student. She's a nurse."),
-    ex("이 사람은 남동생이에요?", "Is this your younger brother?"),
-    ex("네, 남동생은 고등학생이에요.", "Yes, my younger brother is in high school."),
+    ex("와, 가족 사진이에요?", "Wow, is this a family photo?", voice="m"),
+    ex("네, 우리 가족이에요.", "Yes, it's my family.", voice="f"),
+    ex("이 사람은 누구예요?", "Who is this?", voice="m"),
+    ex("우리 언니예요.", "That's my older sister.", voice="f"),
+    ex("언니는 학생이에요?", "Is she a student?", voice="m"),
+    ex("아니요, 학생이 아니에요. 간호사예요.", "No, she's not a student. She's a nurse.", voice="f"),
+    ex("이 사람은 남동생이에요?", "Is this your younger brother?", voice="m"),
+    ex("네, 남동생은 고등학생이에요.", "Yes, my younger brother is in high school.", voice="f"),
     say("Koreans say 우리 (our) for family, even when English says 'my'. 우리 엄마 is 'my mom'."),
     say("Hana says 언니 because she's a woman. If Minsu talked about his older sister, he'd say 누나."),
     ch("How do you say 'my mom' naturally?", ["저 엄마", "우리 엄마", "나 엄마"], 1, "Use 우리 for your own family."),
@@ -145,7 +145,7 @@ L("u2l4", "Put it together: a family photo", [
 ]),
 
 L("u2l5", "Listen & read: Minsu's family", [
-    say("Read about Minsu's family. Tap a line to hear it, and tap again to see the meaning."),
+    say("Read about Minsu's family. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Minsu's family", [
         ("안녕하세요? 저는 민수예요.", "Hi, I'm Minsu."),
         ("이 사진은 우리 가족 사진이에요.", "This photo is my family photo."),
@@ -154,7 +154,7 @@ L("u2l5", "Listen & read: Minsu's family", [
         ("누나가 있어요. 누나는 간호사예요.", "I have an older sister. She's a nurse."),
         ("여동생은 고등학생이에요.", "My younger sister is a high school student."),
         ("저는 학생이 아니에요. 회사원이에요.", "I'm not a student. I'm an office worker."),
-    ]),
+    ], voice="m"),
     say("New: 있어요 means 'there is' or 'I have'. You'll learn it properly in Unit 7."),
     ch("What does Minsu's mother do?", ["She's a nurse.", "She's a cook.", "She's a police officer."], 1, "어머니는 요리사예요."),
     ch("Who is a nurse?", ["His older sister", "His younger sister", "His mother"], 0, "누나는 간호사예요."),

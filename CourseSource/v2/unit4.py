@@ -111,13 +111,13 @@ L("u4l3", "Possessive (의)", [
 ]),
 
 L("u4l4", "Put it together: in the classroom", [
-    say("Hana finds a book in the classroom. Listen."),
-    ex("이것은 하나 씨의 책입니까?", "Is this your book, Hana?"),
-    ex("아니요, 제 책이 아닙니다.", "No, it's not my book."),
-    ex("그럼 누구의 책입니까?", "Then whose book is it?"),
-    ex("민수 씨의 책입니다. 민수 씨는 한국어를 배웁니다.", "It's Minsu's. Minsu is learning Korean."),
-    ex("저것은 무엇입니까?", "What's that over there?"),
-    ex("저것은 지수 씨의 컴퓨터입니다. 컴퓨터가 작습니다.", "That's Jisu's computer. The computer is small."),
+    say("A classmate finds a book and asks Hana about it. Listen."),
+    ex("이것은 하나 씨의 책입니까?", "Is this your book, Hana?", voice="m"),
+    ex("아니요, 제 책이 아닙니다.", "No, it's not my book.", voice="f"),
+    ex("그럼 누구의 책입니까?", "Then whose book is it?", voice="m"),
+    ex("민수 씨의 책입니다. 민수 씨는 한국어를 배웁니다.", "It's Minsu's. Minsu is learning Korean.", voice="f"),
+    ex("저것은 무엇입니까?", "What's that over there?", voice="m"),
+    ex("저것은 지수 씨의 컴퓨터입니다. 컴퓨터가 작습니다.", "That's Jisu's computer. The computer is small.", voice="f"),
     say("아닙니다 is the formal form of 아니에요. 그럼 means 'then' or 'in that case'."),
     say("누구의 means 'whose'. 무엇입니까 means 'what is it?'."),
     ch("What does 제 책이 아닙니다 mean?", ["It's my book.", "It's not my book.", "Is it my book?"], 1, "아닙니다 means 'is not'."),
@@ -131,7 +131,7 @@ L("u4l4", "Put it together: in the classroom", [
 ]),
 
 L("u4l5", "Listen & read: my classroom", [
-    say("Jisu writes about her class. Tap a line to hear it, and tap again to see the meaning."),
+    say("Jisu writes about her class. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("My classroom", [
         ("저는 지수입니다. 대학생입니다.", "I'm Jisu. I'm a college student."),
         ("저는 학교에서 한국어를 가르칩니다.", "I teach Korean at school."),
@@ -140,7 +140,7 @@ L("u4l5", "Listen & read: my classroom", [
         ("학생들은 공책에 한국어를 씁니다.", "The students write Korean in their notebooks."),
         ("제 가방은 큽니다. 가방에 책하고 연필이 있습니다.", "My bag is big. There are books and pencils in my bag."),
         ("학생들하고 같이 식당에서 밥을 먹습니다.", "I eat with the students at the cafeteria."),
-    ]),
+    ], voice="f"),
     say("New: 들 makes a plural (학생들: students). 에서 means 'at' a place where you do something, and 에 means 'in' where something is. Both come properly in Unit 7."),
     ch("What does Jisu do?", ["She studies Korean.", "She teaches Korean.", "She's a cook."], 1, "한국어를 가르칩니다."),
     ch("How is the classroom?", ["big", "small", "new"], 1, "우리 교실은 작습니다."),

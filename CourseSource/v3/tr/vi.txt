@@ -1,0 +1,1283 @@
+0|안녕! Mình là Gochi. Chữ Hàn gọi là Hangul. Vua Sejong tạo ra nó năm 1443 để ai cũng dễ học, và bạn sẽ đọc được sau sáu bài học ngắn.
+1|Các chữ cái xếp chồng thành khối. Mỗi khối là một âm tiết: 한 + 글 = 한글.
+2|Nguyên âm không đứng một mình được nên nó đứng cạnh ㅇ. Ở đầu khối, ㅇ không phát âm.
+3|eu, giống 'ư' trong tiếng Việt
+4|Nguyên âm dọc (ㅏ ㅓ ㅣ) nằm bên phải ㅇ. Nguyên âm ngang (ㅗ ㅜ ㅡ) nằm bên dưới.
+5|Nguyên âm nét dài nằm bên phải hoặc bên dưới
+6|Hình dạng
+7|Nguyên âm
+8|Âm
+9|nét bên phải
+10|=
+11|nét bên trái
+12|=
+13|nét ở trên
+14|=
+15|nét ở dưới
+16|=
+17|=
+18|어: giống 'ơ' trong 'cơm', miệng mở rộng hơn.
+19|=
+20|=
+21|=
+22|=
+23|Mẹo gõ chữ: thêm bàn phím tiếng Hàn trong Cài đặt → Cài đặt chung → Bàn phím → Bàn phím → Thêm bàn phím mới → Tiếng Hàn (Chuẩn). Sau đó chạm vào phím quả địa cầu để chuyển.
+24|Gõ 아이 (đứa trẻ).
+25|ㅇ rồi ㅏ, sau đó ㅇ rồi ㅣ.
+26|ㄱ ㄷ ㅂ ㅈ phát âm nhẹ, nằm giữa g và k, d và t, b và p, j và ch.
+27|Chữ cái
+28|Với ㅏ
+29|=
+30|=
+31|=
+32|=
+33|=
+34|=
+35|=
+36|=
+37|=
+38|=
+39|=
+40|=
+41|=
+42|=
+43|Hình dạng các chữ vẽ lại khẩu hình của bạn: ㄱ là gốc lưỡi chạm vòm miệng, ㄴ là đầu lưỡi chạm sau răng, ㅁ là đôi môi khép lại.
+44|ca sĩ
+45|=
+46|=
+47|=
+48|=
+49|ㅈ là j.
+50|Gõ 바다 (biển).
+51|Thêm một nét ngắn vào nguyên âm thì nó có thêm âm 'y' ở trước.
+52|Nguyên âm có y
+53|Nguyên âm có y
+54|Ví dụ
+55|=
+56|=
+57|=
+58|=
+59|=
+60|=
+61|=
+62|=
+63|=
+64|=
+65|=
+66|=
+67|ㅐ và ㅔ ngày nay phát âm gần như giống nhau, như 'e' trong 'xe'. Người Hàn cũng hay viết nhầm hai chữ này.
+68|Một số nguyên âm ghép lại thành một âm.
+69|Nguyên âm ghép
+70|Thành phần
+71|Ghép lại
+72|=
+73|과 (trong 사과)
+74|=
+75|=
+76|회 (trong 회사)
+77|=
+78|의 (trong 의사)
+79|công ty
+80|=
+81|=
+82|=
+83|=
+84|우 + 유: sữa.
+85|ㅜ + ㅓ = ㅝ: wo.
+86|Gõ 우유 (sữa).
+87|Một số phụ âm đi kèm một luồng hơi mạnh. Đưa tay ra trước miệng để cảm nhận.
+88|Chữ bật hơi thêm một nét vào chữ thường. Chữ căng thì viết đôi.
+89|Thường, bật hơi, căng
+90|Thường
+91|Bật hơi
+92|Căng (không bật hơi)
+93|Chữ đôi là âm căng: ngắn, chắc, không bật hơi. Giống 'c' trong 'ca' hay 't' trong 'ta' của tiếng Việt, nhưng căng hơn.
+94|=
+95|=
+96|=
+97|=
+98|=
+99|k + hơi
+100|k căng
+101|t + hơi
+102|t căng
+103|ch + hơi
+104|ㅋ có thêm một nét và một luồng hơi.
+105|ㅋ: bật hơi.
+106|ㅃ: căng, không bật hơi.
+107|Gõ 커피 (cà phê).
+108|Phụ âm cũng có thể nằm ở dưới cùng của khối. Nó gọi là 받침, nghĩa là 'chân đỡ'.
+109|Ở dưới cùng, các chữ bị ngắt âm, nên chỉ có 7 âm cuối.
+110|Vì vậy 옷, 옫 và 옺 đều đọc giống nhau: ot.
+111|7 âm cuối
+112|Chữ cái
+113|=
+114|책 (sách)
+115|산 (núi)
+116|=
+117|옷 (quần áo)
+118|=
+119|물 (nước)
+120|밤 (đêm)
+121|=
+122|밥 (cơm)
+123|=
+124|강 (sông)
+125|=
+126|=
+127|=
+128|=
+129|=
+130|ㅇ ở dưới: ng.
+131|ㅂ ở dưới: p.
+132|Gõ 밥 (cơm).
+133|Nối âm
+134|Cách viết
+135|Đọc như
+136|Nghĩa
+137|tiếng Hàn
+138|âm nhạc
+139|quần áo (chủ ngữ)
+140|cảm ơn (đọc như 감사함니다)
+141|kim chi
+142|cơm trộn bibimbap
+143|=
+144|=
+145|=
+146|Gõ 한국 (Hàn Quốc).
+147|Gõ 안녕하세요 (xin chào).
+148|Việt Nam
+149|đất nước
+150|tiếng Hàn (ngôn ngữ)
+151|tiếng Anh (ngôn ngữ)
+152|tiếng Nhật (ngôn ngữ)
+153|tiếng Trung (ngôn ngữ)
+154|sinh viên đại học
+155|tên
+156|tôi (lịch sự)
+157|của tôi (lịch sự)
+158|nào
+159|anh/chị (đặt sau tên người khác)
+160|ồ
+161|được gặp (bạn)
+162|(tôi) vui
+163|thật à? / vậy à?
+164|안녕! Cùng học những từ bạn cần để nói mình là ai. Chạm vào từng từ để nghe.
+165|người Mỹ
+166|Thay bằng 어 thì thành ngôn ngữ. 한국어 là tiếng Hàn, 일본어 là tiếng Nhật.
+167|tiếng Anh
+168|Tiếng Anh là ngoại lệ: là 영어, không phải 미국어.
+169|Đất nước, người, ngôn ngữ
+170|Đất nước
+171|Người
+172|Ngôn ngữ
+173|Giờ đến vài nghề nghiệp.
+174|Đọc như 학쌩: sau ㄱ, ㅅ thành âm căng.
+175|회사 là công ty, 원 là thành viên (viên).
+176|중국 + 사람 là người Trung Quốc. Ngôn ngữ là 중국어.
+177|người Trung Quốc
+178|Cái nào là ngôn ngữ?
+179|어 ở cuối nghĩa là ngôn ngữ.
+180|Gõ 'tiếng Hàn'.
+181|Hàn Quốc + 어
+182|Tiếng Hàn đặt động từ ở cuối câu. Để nói 'tôi là ___' hoặc 'đó là ___', bạn gắn 이에요 hoặc 예요 vào danh từ.
+183|Dùng cái nào tùy vào chữ cái cuối của danh từ.
+184|Nhìn phần dưới của khối cuối cùng. 생 có ㅇ ở dưới nên dùng 이에요. 사 không có gì nên dùng 예요.
+185|이에요 hay 예요?
+186|Danh từ kết thúc bằng
+187|Thêm
+188|phụ âm (받침)
+189|nguyên âm
+190|là (sau phụ âm)
+191|Đọc như 선생니미에요: ㅁ nối sang 이.
+192|là (sau nguyên âm)
+193|Tôi là ca sĩ.
+194|Bạn thấy đó, không có từ 'tôi'. Tiếng Hàn lược bỏ nó khi đã rõ đang nói về ai.
+195|Để hỏi, giữ nguyên các từ và lên giọng ở cuối câu.
+196|Bạn là sinh viên đại học à?
+197|Vâng, tôi là sinh viên đại học.
+198|가수 kết thúc bằng nguyên âm, nên dùng 예요.
+199|의사 kết thúc bằng nguyên âm, nên dùng 예요. Ngay cả người Hàn cũng hay viết sai thành 에요, nhưng 예요 mới đúng.
+200|학생 kết thúc bằng phụ âm ㅇ, nên dùng 이에요.
+201|대학생 là sinh viên đại học.
+202|Tôi là sinh viên đại học.
+203|Nói 'Tôi là ca sĩ.'
+204|가수 kết thúc bằng nguyên âm.
+205|Bạn là người Nhật à?
+206|은/는 đánh dấu điều bạn đang nói đến, giống 'còn ... thì'. Nó đứng ngay sau từ.
+207|은 hay 는?
+208|Từ kết thúc bằng
+209|저 là 'tôi' dạng lịch sự. Dùng với người bạn mới gặp.
+210|trợ từ chủ đề (sau nguyên âm)
+211|Nghĩa đen: còn tên thì là Gochi.
+212|trợ từ chủ đề (sau phụ âm)
+213|Hana là người Mỹ.
+214|씨 đặt sau tên người khác để lịch sự, giống 'anh' hoặc 'chị'. Đừng bao giờ dùng với tên của chính mình.
+215|은/는 còn dùng để so sánh: 'tôi thì thế này, còn anh ấy thì thế kia'.
+216|Tôi là học sinh. Còn Minsu là nhân viên văn phòng.
+217|선생님 kết thúc bằng ㅁ, nên dùng 은.
+218|씨 dùng cho người khác. Nói về mình thì chỉ cần 저는 + tên.
+219|민수 씨는: còn Minsu thì. 의사: bác sĩ.
+220|Minsu là ca sĩ.
+221|Nói 'Tôi tên là Minsu.'
+222|이름 + 은, rồi tên + 예요.
+223|Hana gặp Minsu lần đầu. Nghe từng câu nhé.
+224|Chào bạn, mình là Minsu. Rất vui được gặp bạn.
+225|Minsu, bạn là người nước nào?
+226|Nghĩa đen: bạn là người của nước nào?
+227|Mình là người Hàn. Còn Hana?
+228|còn bạn? (chủ đề 는 + 요)
+229|Mình là người Mỹ. Mình là sinh viên đại học.
+230|Ồ, vậy à? Mình là nhân viên văn phòng.
+231|Tên + 씨는요? nghĩa là 'còn bạn?'. Đây là cách dễ nhất để hỏi lại.
+232|Người Hàn thường nói 안녕하세요? kèm dấu hỏi. Đó là lời chào nên bạn không cần trả lời, chỉ cần chào lại.
+233|Hỏi 'Bạn là người nước nào?' thế nào?
+234|어느 (nào) + 나라 (nước) + 사람이에요?
+235|Tên + 씨는요?
+236|씨는요? dùng để hỏi lại.
+237|Còn Hana thì sao?
+238|Bạn là Hana à?
+239|Mình là Hana.
+240|Nói 'Rất vui được gặp bạn.'
+241|잘했어요! Giờ bạn đã tự giới thiệu được bằng tiếng Hàn.
+242|Nghe và đọc: Sofia
+243|Đọc phần tự giới thiệu của Sofia. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+244|Sofia tự giới thiệu
+245|Xin chào, mình là Sofia.
+246|Bạn của mình là Minji.
+247|Minji là người Hàn.
+248|Minji là ca sĩ!
+249|Từ mới: 제 nghĩa là 'của tôi' (lịch sự), 친구 nghĩa là bạn. Để ý Sofia chỉ nói 저는 một lần. Sau đó tiếng Hàn lược bỏ.
+250|Sofia là người nước nào?
+251|Minji làm nghề gì?
+252|Cô ấy là học sinh.
+253|Cô ấy là bác sĩ.
+254|Cô ấy là ca sĩ.
+255|Ai là người Hàn?
+256|Sofia
+257|Minji
+258|Cả hai
+259|제 친구: bạn của tôi.
+260|Tôi tên là Minji.
+261|Mình là Minji.
+262|Sofia làm gì? Trả lời bằng tiếng Hàn.
+263|Đến lượt bạn. Bạn sẽ tự giới thiệu thế nào? Thử nói to: 저는 ___예요/이에요. ___ 사람이에요.
+264|잘했어요! Hoàn thành bài 1.
+265|em trai
+266|em gái
+267|cảnh sát
+268|học sinh cấp ba
+269|chúng tôi, của chúng tôi (cũng là 'của tôi' khi nói về gia đình)
+270|ai
+271|này
+272|ảnh
+273|ồ, wow
+274|Giống 'bố': thân mật và gần gũi hơn 아버지.
+275|Anh chị thì khác: dùng từ nào tùy vào người nói là nam hay nữ.
+276|Người Hàn cũng dùng những từ này với bạn thân lớn tuổi hơn một chút, không chỉ với người nhà.
+277|Anh chị
+278|Nam nói
+279|Nữ nói
+280|chị gái
+281|Em thì dễ: 동생 dùng cho tất cả. Thêm 남 (nam) hoặc 여 (nữ) để nói rõ hơn.
+282|Thêm vài nghề nghiệp cho gia đình bạn.
+283|Một người nữ nói về anh trai mình. Dùng từ nào?
+284|Nữ nói 오빠. Nam nói 형.
+285|여 nghĩa là nữ: 여동생 là em gái.
+286|할아버지 là ông. 할머니 là bà.
+287|Gõ 'mẹ'.
+288|이/가 đánh dấu chủ ngữ: ai hoặc cái gì làm việc gì đó, hoặc là cái gì đó. Nó thường đưa ra thông tin mới.
+289|이 hay 가?
+290|trợ từ chủ ngữ
+291|trợ từ chủ ngữ (sau nguyên âm)
+292|Khi hỏi 'ai?', cả câu hỏi lẫn câu trả lời đều dùng 이/가.
+293|누구 + 가 rút gọn thành 누가.
+294|ai (누구 + 가 rút gọn thành 누가)
+295|은/는 hay 이/가? Một quy tắc đơn giản để bắt đầu: dùng 은/는 để giới thiệu chủ đề, và 이/가 để trả lời 'ai?' hoặc 'cái gì?'.
+296|제가: 저 + 가 rút gọn thành 제가.
+297|은/는 và 이/가
+298|Cách dùng
+299|Trợ từ
+300|giới thiệu chủ đề
+301|trả lời 'ai?'
+302|동생 kết thúc bằng phụ âm ㅇ, nên dùng 이.
+303|누구 + 가 luôn rút gọn thành 누가.
+304|경찰관 là cảnh sát.
+305|Bố tôi là cảnh sát.
+306|Ông tôi là bác sĩ.
+307|Nói 'Bố tôi là đầu bếp.'
+308|아버지 kết thúc bằng nguyên âm, nên dùng 가.
+309|Để nói 'không phải là', dùng 이/가 아니에요. Quy tắc như cũ: 이 sau phụ âm, 가 sau nguyên âm.
+310|Là / không phải là
+311|Sau phụ âm
+312|Sau nguyên âm
+313|là
+314|không phải là
+315|không phải là (이/가 아니에요)
+316|Người này không phải là mẹ tôi.
+317|Mẹo: người Hàn thường nói bạn LÀ gì ngay sau khi nói bạn không phải là gì, như ví dụ ở trên.
+318|가수 kết thúc bằng nguyên âm, nên dùng 가.
+319|학생이 아니에요: không phải là học sinh.
+320|Không, tôi không phải là học sinh.
+321|Vâng, tôi là học sinh.
+322|Không, tôi không phải là giáo viên.
+323|Nói 'Tôi không phải là bác sĩ.'
+324|의사 kết thúc bằng nguyên âm.
+325|Wow, đây là ảnh gia đình à?
+326|Vâng, đây là gia đình mình.
+327|Đây là em trai bạn à?
+328|Vâng, em trai mình là học sinh cấp ba.
+329|Người Hàn dùng 우리 (của chúng tôi) khi nói về gia đình, dù ý là 'của tôi'. 우리 엄마 là 'mẹ tôi'.
+330|Hana nói 언니 vì cô ấy là nữ. Nếu Minsu nói về chị gái mình, anh ấy sẽ nói 누나.
+331|이 사람: người này. 누구: ai.
+332|Đây là mẹ bạn à?
+333|Đây là ở đâu?
+334|Nói 'Đây là gia đình tôi.'
+335|Nghe và đọc: gia đình Minsu
+336|Đọc về gia đình Minsu. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+337|Gia đình Minsu
+338|Bức ảnh này là ảnh gia đình tôi.
+339|Mẹ tôi là đầu bếp.
+340|Tôi có một chị gái. Chị ấy là y tá.
+341|có
+342|Em gái tôi là học sinh cấp ba.
+343|Tôi không phải là học sinh. Tôi là nhân viên văn phòng.
+344|Từ mới: 있어요 nghĩa là 'có'. Bạn sẽ học kỹ ở bài 7.
+345|Mẹ của Minsu làm nghề gì?
+346|Bà ấy là y tá.
+347|Bà ấy là đầu bếp.
+348|Bà ấy là cảnh sát.
+349|Ai là y tá?
+350|Chị gái của anh ấy
+351|Em gái của anh ấy
+352|Mẹ của anh ấy
+353|Minsu có phải là học sinh không?
+354|Có
+355|Không, anh ấy là nhân viên văn phòng.
+356|Không, anh ấy là đầu bếp.
+357|Minsu nói 누나. Điều đó cho bạn biết gì?
+358|Chỉ nam giới mới gọi chị gái là 누나.
+359|Minsu là nam.
+360|Minsu là nữ.
+361|Không biết được gì.
+362|여동생: em gái.
+363|Em trai tôi là học sinh.
+364|Bố của Minsu làm nghề gì? Trả lời bằng tiếng Hàn.
+365|Đến lượt bạn: gia đình bạn có những ai? Thử nói một câu: 우리 ___는/은 ___예요/이에요.
+366|잘했어요! Hoàn thành bài 2.
+367|nghe
+368|đi
+369|làm
+370|trà (cũng là: xe hơi)
+371|cơm, bữa ăn
+372|và, rồi (giữa các câu)
+373|một ngày
+374|Giờ đến động từ. Trong từ điển, mọi động từ tiếng Hàn đều kết thúc bằng 다. Đó là dạng nguyên thể của động từ.
+375|Đọc như 익따: trong ㄺ chỉ đọc ㄱ.
+376|Nhiều động từ là danh từ + 하다 (làm). 공부 là việc học, nên 공부하다 là học.
+377|Và vài thứ để ăn, uống và thưởng thức.
+378|trà
+379|차 còn có nghĩa là xe hơi. Ngữ cảnh sẽ cho bạn biết là nghĩa nào.
+380|밥 là cơm, nhưng cũng chỉ bất kỳ bữa ăn nào. Giống từ 'cơm' trong tiếng Việt.
+381|Đọc như 으막.
+382|공부 là việc học, còn 하다 là làm.
+383|음악 đọc như 으막. 영화 là phim.
+384|bữa ăn
+385|좋아 + 하다: thích.
+386|Gõ 'nước'.
+387|Tiếng Hàn đổi đuôi động từ để thể hiện mức độ lịch sự. Đuôi trang trọng nhất là -습니다. Bạn nghe thấy nó trong thời sự, nơi làm việc và các thông báo.
+388|Bước 1: bỏ 다. Phần còn lại là gốc từ. 먹다 → 먹. 가다 → 가.
+389|-습니다 đọc như 슴니다: ㅂ đứng trước ㄴ đọc thành ㅁ.
+390|-습니다 hay -ㅂ니다?
+391|Gốc từ kết thúc bằng
+392|phụ âm
+393|ㅂ니다 (ㅂ nằm dưới khối cuối cùng)
+394|câu khẳng định trang trọng
+395|Tôi nghe.
+396|Để hỏi, đổi 다 thành 까: -습니까? hoặc -ㅂ니까?
+397|trợ từ tân ngữ (sau nguyên âm)
+398|câu hỏi trang trọng
+399|Vâng, tôi có làm.
+400|이에요/예요 cũng có dạng trang trọng: 입니다. Dùng được sau mọi danh từ.
+401|Thường ngày và trang trọng
+402|Lịch sự thường ngày
+403|Trang trọng
+404|Tôi là học sinh
+405|Bạn là bác sĩ à?
+406|là (trang trọng)
+407|Câu nào là câu hỏi?
+408|-니까 tạo câu hỏi trang trọng.
+409|자 kết thúc bằng nguyên âm, nên ㅂ nằm bên dưới: 잡니다.
+410|Dạng câu hỏi của 입니다 là 입니까?
+411|-ㅂ니까? là câu hỏi trang trọng. 공부: việc học.
+412|Bạn có học không?
+413|Bạn có làm việc không?
+414|Chuyển sang dạng trang trọng: 가다
+415|Gốc từ kết thúc bằng nguyên âm: đặt ㅂ dưới 가.
+416|Chuyển sang dạng trang trọng: 읽다
+417|Gốc từ kết thúc bằng phụ âm: thêm 습니다.
+418|Tiếng Hàn đặt động từ ở cuối: 'tôi cà phê uống'. Tân ngữ, tức thứ bạn ăn, uống hay xem, đi với 을/를.
+419|을 hay 를?
+420|trợ từ tân ngữ (sau phụ âm)
+421|Tôi nghe nhạc.
+422|도 nghĩa là 'cũng'. Nó thay cho 은/는, 이/가 hoặc 을/를. Đừng bao giờ dùng chồng lên nhau.
+423|cũng
+424|Tôi cũng uống nước.
+425|Khi nói chuyện hằng ngày, người Hàn thường bỏ 을/를. Bạn sẽ nghe 커피 마셔요 rất nhiều. Trong bài học, chúng mình giữ lại để bạn học.
+426|책 kết thúc bằng phụ âm ㄱ, nên dùng 을.
+427|밥 kết thúc bằng phụ âm ㅂ, nên dùng 을.
+428|도 thay cho 는: 저도.
+429|저도: tôi cũng vậy. 음악: âm nhạc.
+430|Tôi cũng thích âm nhạc.
+431|Nói 'Tôi uống nước.' (trang trọng)
+432|물 kết thúc bằng phụ âm.
+433|Tôi đọc sách.
+434|Hana và Minsu nói về những thứ họ thích. Nghe nhé.
+435|Mình thích phim truyền hình. Còn Hana?
+436|Mình cũng thích phim truyền hình. Và mình cũng thích phim điện ảnh.
+437|무엇 nghĩa là 'cái gì'. Khi nói thường rút gọn thành 뭐.
+438|그리고 nối hai câu, giống 'và' ở đầu câu.
+439|차 ở đây là trà: thứ để uống.
+440|Tôi uống trà.
+441|Tôi đi bằng xe hơi.
+442|Hỏi 'Bạn thích gì?' (trang trọng)
+443|Nghe và đọc: một ngày của Gochi
+444|Gochi viết về một ngày bình thường. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+445|Một ngày của Gochi
+446|Xin chào, mình là Gochi.
+447|xin chào (trang trọng)
+448|Mình thích bánh mì. Và mình cũng thích cà phê.
+449|Hana uống cà phê. Minsu uống trà.
+450|Mình uống nước.
+451|Mình nghe nhạc. Và mình đọc sách.
+452|Rồi mình đi ngủ!
+453|안녕하십니까 là cách nói trang trọng của 안녕하세요.
+454|Gochi uống gì?
+455|커피도 좋아합니다 và 물을 마십니다.
+456|cà phê và nước
+457|chỉ cà phê
+458|Ai uống trà?
+459|=
+460|=
+461|=
+462|Gochi làm gì cuối cùng?
+463|그리고 잡니다: rồi đi ngủ.
+464|đọc sách
+465|ngủ
+466|học bài
+467|듣다: nghe.
+468|Tôi xem phim.
+469|Hana uống gì? Trả lời bằng tiếng Hàn.
+470|Đến lượt bạn: bạn thích gì? Thử nói: 저는 ___을/를 좋아합니다.
+471|잘했어요! Hoàn thành bài 3.
+472|nhà hàng, căn tin
+473|vở
+474|bút chì
+475|máy tính
+476|dạy
+477|cái này
+478|cái đó (gần bạn)
+479|cái kia (ở đằng xa)
+480|vậy thì, thế thì
+481|Vài động từ dùng trong lớp học và hai từ miêu tả.
+482|Trong tiếng Hàn, từ miêu tả như 크다 hoạt động như động từ, giống tiếng Việt: 'cái túi to', không cần thêm 'là'.
+483|Để chỉ đồ vật, dùng 이것, 그것 và 저것.
+484|Cái này, cái đó, cái kia
+485|Từ
+486|Ở đâu
+487|gần tôi
+488|cái đó
+489|gần bạn
+490|cái kia
+491|xa cả hai chúng ta
+492|Bạn của bạn đang cầm một cây bút. Dùng từ nào?
+493|Gần người nghe: 그것.
+494|가르치다 là dạy. 배우다 là học.
+495|책 là sách. 책상 là bàn học.
+496|Gõ 'trường học'.
+497|하고 không bao giờ thay đổi nên dễ nhất. Bạn sẽ nghe nó nhiều nhất khi trò chuyện.
+498|과, 와 hay 하고?
+499|Trang trọng / văn viết
+500|Lời nói thường ngày
+501|sách và vở
+502|và, với (sau phụ âm)
+503|và, với (sau nguyên âm)
+504|và, với
+505|Những từ này cũng có nghĩa là 'với': 친구하고 nghĩa là 'với bạn'.
+506|Tôi đi học với em tôi.
+507|같이 nghĩa là cùng nhau. 학교에 nghĩa là 'đến trường'; bạn sẽ học 에 ở bài 7.
+508|ở, vào, đến (nơi chốn hoặc thời gian)
+509|Chỉ dùng chúng để nối danh từ. Để nối hai câu, dùng 그리고.
+510|하고 không thay đổi.
+511|연필 kết thúc bằng phụ âm ㄹ, nên dùng 과.
+512|하고 nối danh từ. Giữa các câu thì dùng 그리고.
+513|친구하고: với bạn.
+514|Bạn tôi học.
+515|Tôi học còn bạn tôi làm việc.
+516|Nói 'bút chì và vở' bằng 과/와.
+517|의 nghĩa là 'của', nhưng thứ tự ngược với tiếng Việt: chủ sở hữu trước, rồi 의, rồi đến đồ vật.
+518|của (sở hữu)
+519|Khi nói, 의 ở đây đọc như 에. Người Hàn cũng thường bỏ nó: nói 민수 씨 가방 cũng được.
+520|'Của tôi' là 제, dạng ngắn của 저의. 'Của chúng tôi' hay 'của tôi' khi nói về gia đình là 우리, từ bạn đã biết.
+521|Của ai?
+522|Dạng dài
+523|Dạng ngắn (dùng dạng này)
+524|của tôi
+525|của Minsu
+526|Bạn tôi là giáo viên.
+527|Đây là vở của Jisu.
+528|저의 thành 제.
+529|저 가방 nghĩa là 'cái cặp kia'. Muốn nói 'cặp của tôi' thì dùng 제 가방.
+530|Chủ sở hữu đứng trước: 민수 씨의 책.
+531|그것: cái đó (gần bạn). 제: của tôi.
+532|Đó là máy tính của tôi.
+533|Đây là máy tính của tôi.
+534|Đó là máy tính của bạn à?
+535|Nói 'Đây là cặp của tôi.' (trang trọng)
+536|Một bạn cùng lớp nhặt được cuốn sách và hỏi Hana. Nghe nhé.
+537|là ... phải không? (câu hỏi trang trọng)
+538|không phải là (trang trọng)
+539|Vậy thì đây là sách của ai?
+540|Của Minsu. Minsu đang học tiếng Hàn.
+541|Cái kia là gì?
+542|Kia là máy tính của Jisu. Máy tính nhỏ.
+543|아닙니다 là dạng trang trọng của 아니에요. 그럼 nghĩa là 'vậy thì', 'thế thì'.
+544|누구의 nghĩa là 'của ai'. 무엇입니까 nghĩa là 'là cái gì?'.
+545|아닙니다 nghĩa là 'không phải là'.
+546|Đây không phải sách của tôi.
+547|Máy tính ở phía bên kia phòng. Bạn gọi nó là gì?
+548|Xa cả hai người: 저것.
+549|누구의: của ai.
+550|Đây là sách của ai?
+551|Đây là sách gì?
+552|Hỏi 'Đây là cái gì?' (trang trọng)
+553|Nghe và đọc: lớp học của tôi
+554|Jisu viết về lớp của mình. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+555|Lớp học của tôi
+556|Tôi là Jisu. Tôi là sinh viên đại học.
+557|Tôi dạy tiếng Hàn ở trường.
+558|ở, tại (nơi diễn ra hành động)
+559|Lớp học của chúng tôi nhỏ.
+560|Trong lớp học có bàn, ghế và máy tính.
+561|có (trang trọng)
+562|Các học sinh viết tiếng Hàn vào vở.
+563|số nhiều 들 + chủ đề 은
+564|Cặp của tôi to. Trong cặp có sách và bút chì.
+565|Tôi ăn cùng các học sinh ở căn tin.
+566|số nhiều 들 + 'với'
+567|Từ mới: 들 tạo số nhiều (학생들: các học sinh). 에서 là 'ở' nơi bạn làm việc gì đó, còn 에 là 'ở' nơi có thứ gì đó. Cả hai sẽ học kỹ ở bài 7.
+568|Jisu làm gì?
+569|Cô ấy học tiếng Hàn.
+570|Cô ấy dạy tiếng Hàn.
+571|Lớp học thế nào?
+572|to
+573|nhỏ
+574|mới
+575|Trong cặp của Jisu có gì?
+576|máy tính
+577|sách và bút chì
+578|크다 → 큽니다: to.
+579|Cặp của tôi to.
+580|Cặp của tôi nhỏ.
+581|Sách của tôi to.
+582|Họ ăn ở đâu? Trả lời bằng tiếng Hàn.
+583|Đến lượt bạn: trong cặp của bạn có gì? Thử nói: 제 가방에 ___하고 ___이/가 있습니다.
+584|잘했어요! Hoàn thành bài 4.
+585|tuyết (cũng là: mắt)
+586|hôm nay
+587|đến
+588|nhiều mây, âm u
+589|tốt
+590|thật sự
+591|rất
+592|không (đứng trước động từ)
+593|đẹp, xinh
+594|nhiều
+595|Người Hàn nói về thời tiết rất nhiều, và Hàn Quốc có bốn mùa rất khác nhau. Cùng học các từ nhé.
+596|눈 còn có nghĩa là mắt. Ngữ cảnh sẽ làm rõ.
+597|Từ chỉ thời tiết là từ miêu tả, nên cũng kết thúc bằng 다 như động từ.
+598|Người Hàn còn nói 시원하다 về đồ uống lạnh, thậm chí về bát canh nóng ăn vào thấy dễ chịu.
+599|가을 nghĩa là gì?
+600|가을 là mùa thu. 봄 là mùa xuân.
+601|흐리다 là nhiều mây. 맑다 là trời quang.
+602|trời quang
+603|눈 là tuyết. 비 là mưa.
+604|Gõ 'hôm nay'.
+605|-습니다 là dạng trang trọng. Với hầu hết mọi người, hầu hết thời gian, người Hàn dùng -아요/어요. Nó lịch sự nhưng thân thiện.
+606|Nhìn nguyên âm cuối của gốc từ.
+607|-아요 hay -어요?
+608|Nguyên âm cuối của gốc từ
+609|ㅏ hoặc ㅗ
+610|các nguyên âm khác
+611|hiện tại lịch sự
+612|Khi gốc từ kết thúc bằng nguyên âm, hai nguyên âm gộp lại.
+613|ㅡ biến mất: 쓰다 → 써요, 크다 → 커요.
+614|Các nguyên âm gộp lại
+615|Động từ
+616|Không phải thế này
+617|Mà là thế này
+618|덥다 và 춥다 đổi dạng: ㅂ thành 워. 더워요, 추워요.
+619|Mùa hè thật sự rất nóng.
+620|Câu đó dùng làm câu hỏi cũng được. Chỉ cần lên giọng: 추워요?
+621|ㅣ + 어 gộp thành ㅕ: 마셔요.
+622|Nguyên âm trong 좋 là ㅗ, nên dùng 아요.
+623|춥다 đổi dạng: ㅂ thành 워. 추워요.
+624|비가 와요: nghĩa đen là 'mưa đến'.
+625|Trời đang mưa.
+626|Trời đang có tuyết.
+627|Trời nhiều mây.
+628|Chuyển sang dạng lịch sự thường ngày: 먹다
+629|Chuyển sang dạng lịch sự thường ngày: 보다
+630|ㅗ + 아 gộp lại.
+631|Không đổi dạng: 춥지 않아요, không bao giờ nói 추워지 않아요.
+632|Phủ định
+633|trời không lạnh
+634|không tốt
+635|tôi không uống
+636|dùng trước 않아요 / 못해요
+637|không (từ bổ trợ)
+638|không (sau -지)
+639|Còn một cách ngắn: đặt 안 trước động từ. 안 추워요, 안 마셔요. Cách này rất phổ biến khi nói.
+640|Với động từ dạng danh từ + 하다, 안 đứng trước 해요: 공부 안 해요.
+641|Hai cách nói 'không'
+642|Dạng ngắn (khi nói)
+643|không lạnh
+644|không ăn
+645|không học
+646|Dạng ngắn của 먹지 않아요 là câu nào?
+647|안 đứng ngay trước động từ.
+648|Với 공부하다, 안 đứng trước 해요.
+649|안 더워요: không nóng.
+650|Hôm nay trời không nóng.
+651|Hôm nay trời nóng.
+652|Nói 'Trời không lạnh.' (dạng dài)
+653|Nói 'Trời không lạnh.' (dạng ngắn)
+654|thế nào?
+655|Mình cũng vậy! Và mùa thu cũng thật sự rất đẹp.
+656|cũng (도 + 요 lịch sự)
+657|저도요! nghĩa là 'tôi cũng vậy!'. 도 + 요 làm cho câu lịch sự.
+658|Có người nói 저는 겨울을 좋아해요. Bạn cũng thích. Bạn nói:
+659|저도요: tôi cũng vậy.
+660|도: cũng. 정말: thật sự.
+661|Mùa thu cũng thật sự rất đẹp.
+662|Tôi thích mùa thu.
+663|Mùa thu rất lạnh.
+664|Hỏi 'Thời tiết hôm nay thế nào?'
+665|Nghe và đọc: các mùa ở Hàn Quốc
+666|Hana viết về các mùa. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+667|Các mùa ở Hàn Quốc
+668|Hàn Quốc có mùa xuân, mùa hè, mùa thu và mùa đông.
+669|Mùa xuân ấm áp. Và hoa thật sự rất đẹp.
+670|Mùa hè rất nóng. Trời cũng mưa nhiều.
+671|Mùa thu mát mẻ. Trời quang đãng.
+672|Mùa đông thật sự rất lạnh. Trời có tuyết.
+673|Tôi thích mùa thu. Tôi không thích mùa hè.
+674|Từ mới: 꽃 là hoa, 예뻐요 nghĩa là đẹp, 많이 nghĩa là nhiều.
+675|Mùa nào rất nóng?
+676|Khi nào có tuyết?
+677|Hana không thích mùa nào?
+678|시원해요: trời mát.
+679|Mùa thu mát mẻ.
+680|Mùa thu ấm áp.
+681|Mùa xuân mát mẻ.
+682|Hana thích mùa nào? Trả lời bằng tiếng Hàn.
+683|Đến lượt bạn: bạn thích mùa nào, và vì sao? Thử nói: 저는 ___을/를 좋아해요. ___.
+684|잘했어요! Hoàn thành bài 5.
+685|Cùng ôn lại bài 1 đến 5. Không có ngữ pháp mới, chỉ luyện tập.
+686|chủ đề
+687|chủ ngữ
+688|tân ngữ
+689|của
+690|동생 kết thúc bằng phụ âm, nên dùng 이.
+691|도 thay cho 를.
+692|Luôn luôn là 지 않아요.
+693|언니: chị gái (nữ nói).
+694|Anh trai tôi là y tá.
+695|Mẹ tôi là bác sĩ.
+696|Bạn tôi uống trà.
+697|Nói 'Tôi không phải là học sinh.'
+698|Chuyển sang dạng lịch sự thường ngày: 배우다
+699|tin nhắn
+700|bánh kem
+701|nhận, được
+702|gọi (điện thoại)
+703|chúc mừng
+704|biết ơn
+705|xin lỗi, áy náy
+706|cái này, dạng thân mật của 이것
+707|ngày mai
+708|bây giờ
+709|nói, kể
+710|khi nào
+711|Và ba câu bạn sẽ dùng suốt.
+712|Cảm ơn nhé. (thân thiện)
+713|감사합니다 trang trọng hơn. 고마워요 dùng với bạn bè và người cùng tuổi.
+714|Xin lỗi nhé.
+715|Nghĩa đen: tôi chúc mừng sinh nhật bạn.
+716|nhận
+717|받다 nghĩa là gì?
+718|받다 là nhận. 주다 là cho.
+719|Cảm ơn bạn.
+720|Chúc mừng.
+721|전화 là điện thoại. 전화하다 là gọi điện.
+722|Gõ 'quà'.
+723|에게 và 한테 nghĩa là 'cho, tới' một người. Chúng không đổi dù đứng sau phụ âm hay nguyên âm.
+724|께 đi với các động từ đặc biệt như 드리다 (biếu, kính ngữ). Bạn sẽ học ở bài 20.
+725|Tới một người
+726|Phong cách
+727|văn viết, hơi trang trọng
+728|lời nói thường ngày
+729|kính ngữ, dùng với người lớn tuổi
+730|cho, tới (một người)
+731|cho, tới (một người), thường ngày
+732|Để nhận thứ gì đó TỪ ai, dùng 한테서 hoặc chỉ cần 한테 với 받다.
+733|Tôi nhận quà từ một người bạn.
+734|Chỉ dùng cho người và động vật. Với nơi chốn, bạn dùng 에 (bài 7): 학교에 보내요.
+735|Từ nào thân mật hơn?
+736|한테 rất phổ biến khi nói.
+737|주다 → lịch sự thường ngày
+738|주 + 어요 gộp thành 줘요.
+739|학교 là nơi chốn, không phải người. Dùng 에.
+740|Bạn gọi điện CHO ai đó: 한테.
+741|동생한테: cho em tôi.
+742|Tôi gửi tin nhắn cho em tôi.
+743|Em tôi gửi tin nhắn cho tôi.
+744|Tôi gọi điện cho em tôi.
+745|Nói 'Tôi gọi điện cho bạn tôi.'
+746|만 nghĩa là 'chỉ'. Nó đứng ngay sau danh từ.
+747|chỉ
+748|Giống 도, 만 thay cho 을/를 và 이/가. Với 은/는 và 에게/한테 thì nó ghép thêm vào: 친구한테만 (chỉ cho bạn).
+749|도 và 만
+750|도 (cũng)
+751|만 (chỉ)
+752|tôi
+753|Tôi chỉ nói với bạn tôi.
+754|말하다 nghĩa là nói, kể.
+755|chỉ cho (한테 + 만)
+756|Một người bạn cũng đến.
+757|Chỉ một người bạn đến.
+758|Một người bạn không đến.
+759|만: chỉ.
+760|Tôi cũng uống trà.
+761|Tôi không uống trà.
+762|Nói 'Tôi chỉ uống nước.'
+763|Wow, cảm ơn! Cái gì vậy?
+764|Hoa và bánh kem. Và còn có một lá thư nữa.
+765|Cảm ơn nhiều lắm. Sinh nhật Minsu là khi nào?
+766|Sinh nhật mình là ngày mai!
+767|이거 là dạng thường ngày của 이것. 언제 nghĩa là 'khi nào'.
+768|Ở Hàn Quốc, khi nhận quà, đón bằng hai tay và cảm ơn mới là lịch sự.
+769|내일: ngày mai.
+770|Sinh nhật tôi là ngày mai.
+771|Sinh nhật tôi là hôm nay.
+772|Sinh nhật bạn là khi nào?
+773|Nói 'Chúc mừng sinh nhật!'
+774|Nghe và đọc: tin nhắn từ Junho
+775|Junho gửi tin nhắn cho Hana. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+776|Tin nhắn từ Junho
+777|Chào Hana! Mình là Junho đây.
+778|Chúc mừng sinh nhật! Mình gửi quà cho bạn.
+779|Mình đưa quà cho Minsu. Ngày mai Minsu sẽ đưa cho bạn.
+780|Quà là một cuốn sách. Bạn thích sách mà.
+781|Xin lỗi nhé. Bây giờ mình không ở Hàn Quốc.
+782|không có / không ở (đâu đó)
+783|Ngày mai mình sẽ gọi cho bạn!
+784|Để ý là tiếng Hàn thường dùng thì hiện tại cho tương lai gần: 내일 전화해요 nghĩa là 'ngày mai tôi sẽ gọi'.
+785|Quà là gì?
+786|hoa
+787|một cuốn sách
+788|một cái bánh kem
+789|Ai đưa quà cho Hana?
+790|=
+791|Chị gái của Hana
+792|Vì sao Junho nói 미안해요?
+793|Anh ấy không ở Hàn Quốc.
+794|Anh ấy quên sinh nhật cô ấy.
+795|Anh ấy đến muộn.
+796|내일: ngày mai. 전화해요: tôi gọi điện.
+797|Gọi cho mình ngay nhé!
+798|Hôm qua tôi đã gọi.
+799|Khi nào Junho sẽ gọi? Trả lời bằng tiếng Hàn.
+800|Đến lượt bạn: bạn muốn gửi quà cho ai? Thử nói: ___한테 선물을 보내요.
+801|잘했어요! Hoàn thành bài 6.
+802|cún con, chó
+803|nhà vệ sinh, phòng tắm
+804|công ty, văn phòng
+805|quán cà phê
+806|dưới, bên dưới
+807|bên ngoài
+808|ở (đâu đó), có
+809|không ở (đâu đó), không có
+810|ở đâu
+811|ở đây
+812|ở đó (gần bạn)
+813|ở đằng kia
+814|phù
+815|nhưng (ở đầu câu)
+816|tivi
+817|Người Hàn gọi hầu hết các con chó là 강아지, không chỉ chó con.
+818|Giờ đến từ chỉ vị trí. Trong tiếng Hàn, chúng đứng SAU đồ vật: 'bàn trên' thay vì 'trên bàn'.
+819|Từ chỉ vị trí
+820|trên, phía trên
+821|phía trước
+822|Và cặp từ hữu ích nhất: 있다 (có, ở) và 없다 (không có, không ở).
+823|Cùng quy luật với 이것, 그것, 저것.
+824|Ở đây và ở đó
+825|ở đây (gần tôi)
+826|화장실 nghĩa là gì?
+827|화장실 là nhà vệ sinh.
+828|phòng ngủ
+829|phòng vệ sinh
+830|văn phòng
+831|강아지 là chó. 고양이 là mèo.
+832|저기: ở đằng kia.
+833|ở đó, gần bạn
+834|Gõ 'ở đâu'.
+835|Để nói thứ gì đó ở đâu: đồ vật + 이/가, nơi chốn + 에, rồi 있어요.
+836|Đồ vật
+837|Nơi chốn + 에
+838|Quán cà phê ở trước văn phòng.
+839|Để hỏi ở đâu, dùng 어디에 있어요? Khi nói thường chỉ là 어디 있어요?
+840|Ở đằng kia.
+841|있어요 còn có nghĩa là 'tôi có'. 없어요 nghĩa là 'tôi không có'.
+842|Tôi có một con mèo.
+843|Tôi không có chó.
+844|Câu nào nghĩa là 'Tôi không có mèo'?
+845|없어요 nghĩa là 'không có'.
+846|Từ chỉ vị trí đứng sau đồ vật: 책상 위에.
+847|Ở một nơi nào đó thì dùng 에, không dùng 에서.
+848|아래: dưới.
+849|Con mèo ở trên giường.
+850|Con chó ở dưới giường.
+851|Hỏi 'Nhà vệ sinh ở đâu?'
+852|에서 đánh dấu nơi diễn ra hành động: ăn, học, làm việc.
+853|Mẹo kiểm tra nhanh: có động từ hành động (ăn, học, làm việc, xem) không? Có thì dùng 에서.
+854|에 hay 에서?
+855|ở hoặc tồn tại ở đâu đó
+856|đi đến một nơi
+857|làm gì đó ở một nơi
+858|Tôi gặp bạn ở quán cà phê.
+859|Tôi đi đến văn phòng.
+860|Đi ĐẾN một nơi thì dùng 에.
+861|있다 đi với 에.
+862|에서: nơi diễn ra cuộc gặp.
+863|Bạn tôi đang ở quán cà phê.
+864|Tôi đi đến quán cà phê.
+865|Nói 'Tôi học ở thư viện.'
+866|Phù, cảm ơn nhé! Ngày mai mình sẽ đến đó.
+867|하나 씨 집 nghĩa là 'nhà của Hana'. 의 bị lược bỏ, như bạn đã học ở bài 4.
+868|에서: hành động diễn ra trong phòng.
+869|Tôi đang xem phim truyền hình trong phòng.
+870|Bộ phim ở trong phòng tôi.
+871|Tôi đi về phòng.
+872|Nói 'Bây giờ tôi đang ở nhà.'
+873|Nghe và đọc: phòng của tôi
+874|Minsu tả căn phòng của mình. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+875|Phòng của tôi
+876|Phòng tôi nhỏ. Nhưng rất ổn.
+877|Trong phòng tôi có giường và bàn học.
+878|Trên bàn có máy tính. Tôi làm việc ở đây.
+879|Cạnh giường có rất nhiều sách.
+880|Con mèo nhà tôi ở trên giường. Nó ngủ ở đó.
+881|Nhà vệ sinh ở ngoài phòng tôi.
+882|Tôi không có tivi. Tôi xem phim truyền hình bằng máy tính.
+883|bằng (công cụ hoặc phương tiện)
+884|Từ mới: 그렇지만 nghĩa là 'nhưng' ở đầu câu, còn 로 nghĩa là 'bằng' một công cụ: 컴퓨터로.
+885|Minsu làm việc ở đâu?
+886|ở bàn học
+887|trên giường
+888|ở quán cà phê
+889|Con mèo ngủ ở đâu?
+890|dưới bàn
+891|trên giường của Minsu
+892|Có tivi không?
+893|=
+894|Không
+895|밖: bên ngoài.
+896|Nhà vệ sinh ở trong phòng tôi.
+897|Nhà vệ sinh ở cạnh giường.
+898|Cạnh giường có gì? Trả lời bằng tiếng Hàn.
+899|Đến lượt bạn: trong phòng bạn có gì? Thử nói: 제 방에 ___이/가 있어요. ___ 위에 ___이/가 있어요.
+900|잘했어요! Hoàn thành bài 7.
+901|một (1); ngày (trong tháng); công việc
+902|hai (2)
+903|ba (3)
+904|bốn (4)
+905|năm (5)
+906|sáu (6)
+907|bảy (7)
+908|tám (8)
+909|chín (9)
+910|mười (10)
+911|tháng (sau con số)
+912|thứ Ba
+913|thứ Tư
+914|thứ Năm
+915|hôm qua
+916|ngày mấy, mấy ngày
+917|gì, nào (loại)
+918|thứ (trong tuần)
+919|nghỉ ngơi
+920|vui, thú vị
+921|gì (dạng ngắn của 무엇)
+922|buổi sáng; bữa sáng
+923|buổi tối; bữa tối
+924|lại, lần nữa
+925|đó (gần bạn)
+926|Tiếng Hàn có hai hệ số đếm. Hệ này có gốc Hán, gần giống số Hán Việt (nhất, nhị, tam), dùng cho ngày tháng, tiền, phút và số điện thoại.
+927|Số 1 đến 10
+928|Số lớn hơn được ghép như máy tính: 십오 là 10 + 5 = 15. 이십 là 2 × 10 = 20.
+929|này / hai (2)
+930|Tháng là số + 월. Ngày trong tháng là số + 일.
+931|tháng 3 (3 + tháng)
+932|ngày 15 (10 + 5 + ngày)
+933|tháng 6
+934|Không phải 육월. 육 bỏ ㄱ khi đứng trước 월.
+935|tháng 6: 육 thành 유 trước 월
+936|tháng 10
+937|Không phải 십월. 십 bỏ ㅂ khi đứng trước 월.
+938|tháng 10: 십 thành 시 trước 월
+939|Các thứ trong tuần đều kết thúc bằng 요일.
+940|Các thứ trong tuần
+941|Tiếng Hàn
+942|시월: tháng 10. 이십일: ngày 20.
+943|ngày 20 tháng 10
+944|ngày 2 tháng 10
+945|ngày 20 tháng 12
+946|ngày 20 (20 + ngày)
+947|Gõ 'tháng 3'.
+948|Thì quá khứ hoạt động giống -아요/어요: cùng quy tắc nguyên âm, nhưng dùng 았어요 hoặc 었어요.
+949|Mẹo: lấy dạng hiện tại, bỏ 요, thêm ㅆ dưới khối cuối cùng, rồi thêm 어요. 가요 → 갔어요.
+950|Thì quá khứ
+951|Nguyên âm cuối
+952|Hiện tại
+953|Quá khứ
+954|quá khứ lịch sự
+955|Tôi đã uống.
+956|Trời đã lạnh.
+957|이에요/예요 cũng có quá khứ: 이었어요 sau phụ âm, 였어요 sau nguyên âm.
+958|Hôm qua là Chủ nhật.
+959|đã là (sau phụ âm)
+960|Người đó từng là bác sĩ.
+961|그 nghĩa là 'đó' (gần bạn), giống 그것.
+962|đã là (sau nguyên âm)
+963|보 + 았어요 gộp thành 봤어요.
+964|춥다 đổi dạng: 추워요 → 추웠어요.
+965|만났어요: đã gặp (quá khứ).
+966|Tôi đã gặp một người bạn.
+967|Tôi sắp gặp một người bạn.
+968|Bạn tôi đã đến.
+969|Chuyển sang quá khứ: 마시다
+970|Chuyển sang quá khứ: 가다
+971|Để nói KHI NÀO việc gì đó xảy ra, đặt 에 sau thời gian.
+972|tháng 3 (3 + tháng); ở, vào, đến (nơi chốn hoặc thời gian)
+973|gì / gì (dạng ngắn của 무엇)
+974|Một số từ chỉ thời gian không bao giờ đi với 에.
+975|Quy tắc dễ nhớ: những từ đã chỉ sẵn một thời điểm cụ thể so với bây giờ (hôm qua, hôm nay, bây giờ) thì không cần 에.
+976|Thời gian + 에?
+977|Có 에
+978|Không có 에
+979|Hôm nay tôi nghỉ.
+980|Để hỏi ngày: 며칠이에요? Để hỏi thứ: 무슨 요일이에요?
+981|Hôm nay là ngày mấy?
+982|Hôm nay là thứ mấy?
+983|내일 không bao giờ đi với 에.
+984|Thời gian đi với 에, không phải 에서.
+985|일요일에: vào Chủ nhật. 쉬었어요: đã nghỉ.
+986|Chủ nhật tôi đã nghỉ ở nhà.
+987|Chủ nhật nào tôi cũng nghỉ ở nhà.
+988|Chủ nhật tôi đã về nhà.
+989|Hỏi 'Hôm nay là thứ mấy?'
+990|đã thế nào?
+991|Vui lắm! Chủ nhật mình đã nghỉ ở nhà.
+992|vào, ở (thời gian hoặc nơi chốn) + chủ đề 는
+993|Thứ Bảy mình đã làm việc. Và Chủ nhật mình đã học bài.
+994|어땠어요? là quá khứ của 어때요?. 일요일에는 thêm 는 để đối chiếu: 'còn Chủ nhật thì...'.
+995|재미있었어요: đã rất vui.
+996|Đã vui lắm!
+997|Vui lắm!
+998|Đã không vui.
+999|Hỏi 'Cuối tuần bạn đã làm gì?'
+1000|Bộ phim đã rất hay.
+1001|Nghe và đọc: nhật ký của Hana
+1002|Hana viết một trang nhật ký. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+1003|Nhật ký của Hana
+1004|Chủ nhật, ngày 25 tháng 10
+1005|ngày 25 (20 + 5 + ngày)
+1006|Hôm nay thời tiết thật sự rất đẹp.
+1007|Buổi sáng tôi uống cà phê ở quán cà phê.
+1008|Rồi tôi học tiếng Hàn ở thư viện.
+1009|Buổi tối tôi ăn tối với Minsu.
+1010|Hôm qua là thứ Bảy. Hôm qua tôi đã làm việc.
+1011|Ngày mai là thứ Hai. Ngày mai tôi lại đi học!
+1012|Từ mới: 아침 là buổi sáng, 저녁 là buổi tối, 다시 nghĩa là lại.
+1013|Nhật ký viết ngày nào?
+1014|ngày 25 tháng 10
+1015|ngày 25 tháng 12
+1016|Hana đã học ở đâu?
+1017|ở thư viện
+1018|ở nhà
+1019|Cô ấy ăn tối với ai?
+1020|chị gái của cô ấy
+1021|một mình
+1022|이었어요: đã là.
+1023|Hôm qua là thứ Bảy.
+1024|Hôm nay là thứ Bảy.
+1025|Ngày mai là thứ Bảy.
+1026|Ngày mai là thứ mấy? Trả lời bằng tiếng Hàn.
+1027|Đến lượt bạn: hôm qua bạn đã làm gì? Thử nói: 어제 ___에서 ___을/를 ___었어요/았어요.
+1028|잘했어요! Hoàn thành bài 8.
+1029|tập thể dục
+1030|bơi
+1031|bóng rổ
+1032|hồ bơi
+1033|giỏi
+1034|không thể (đứng trước động từ)
+1035|hoàn toàn không (đi với phủ định)
+1036|thời gian, giờ
+1037|vẫn, chưa
+1038|giờ (đúng)
+1039|ba (số thuần Hàn, trước từ đếm)
+1040|năm (số thuần Hàn)
+1041|nên, vì vậy
+1042|năm nay
+1043|Cùng học các môn thể thao và những từ nói về mức độ thường xuyên.
+1044|운동하다 là tập thể dục. 운동해요: tôi tập thể dục.
+1045|Bóng chày cực kỳ được yêu thích ở Hàn Quốc. Cổ động viên có bài hát cổ vũ riêng cho từng cầu thủ.
+1046|Hầu hết các môn thể thao đi với 하다: 축구를 해요 (tôi chơi bóng đá). Bơi thì chỉ cần 수영해요.
+1047|Giờ đến các từ chỉ tần suất.
+1048|전혀 luôn đi với phủ định: 전혀 안 해요 (tôi không bao giờ làm).
+1049|Thường xuyên thế nào?
+1050|전혀 + phủ định
+1051|không bao giờ, hoàn toàn không
+1052|잘해요 nghĩa là 'tôi giỏi việc đó'.
+1053|tương lai / định ngữ (như trong ㄹ 수 있어요)
+1054|장 nghĩa là nơi, sân: 수영장 là hồ bơi.
+1055|sân bóng đá
+1056|매일: mỗi ngày.
+1057|Tôi tập thể dục mỗi ngày.
+1058|Thỉnh thoảng tôi tập thể dục.
+1059|Tôi không tập thể dục.
+1060|Gõ 'bóng rổ'.
+1061|부터 nghĩa là 'từ' và 까지 nghĩa là 'đến'. Dùng với giờ giấc và ngày.
+1062|Với nơi chốn, 'từ' là 에서: 집에서 학교까지 (từ nhà đến trường). Đó là bài 16.
+1063|Từ và đến
+1064|từ, bắt đầu từ
+1065|đến, cho đến
+1066|Tôi bơi từ 3 giờ đến 5 giờ.
+1067|세 시 và 다섯 시 là 3 giờ và 5 giờ. Bạn sẽ học cách nói giờ ở bài 10.
+1068|부터 nghĩa là từ, bắt đầu từ.
+1069|부터 thay cho 에: 주말부터.
+1070|내일부터: từ ngày mai.
+1071|Tôi sẽ tập yoga từ ngày mai.
+1072|Tôi đã tập yoga đến hôm qua.
+1073|Tôi tập yoga mỗi ngày.
+1074|Nói 'từ thứ Hai đến thứ Sáu'.
+1075|Với động từ dạng danh từ + 하다, 못 đứng trước 해요: 수영 못해요. Ở đây 못하다 cũng là một từ, nghĩa là 'kém, không giỏi'.
+1076|không thể, kém
+1077|không làm được / kém việc đó
+1078|Tôi không uống được cà phê.
+1079|Dạng dài là gốc từ + 지 못해요. Nghĩa như nhau, hơi trang trọng hoặc mang tính văn viết hơn.
+1080|Cẩn thận: 안 nghĩa là bạn không làm (do lựa chọn). 못 nghĩa là bạn không thể (do khả năng hoặc hoàn cảnh).
+1081|안 và 못
+1082|안 (không làm)
+1083|못 (không thể)
+1084|uống cà phê
+1085|đi
+1086|bơi
+1087|잘해요 nghĩa là bạn giỏi việc đó. Chỉ riêng 못해요 cũng có nghĩa là bạn kém việc đó.
+1088|Tôi chơi bóng rổ giỏi.
+1089|Tôi chơi bóng chày không giỏi lắm.
+1090|잘 못해요 là cách nói nhẹ nhàng, khiêm tốn hơn khi bạn kém việc gì đó.
+1091|가다 → không thể (dạng dài)
+1092|Với 수영하다, 못 đứng trước 해요.
+1093|Để nói 'không giỏi lắm', dùng 잘 못해요.
+1094|못 가요: không đi được.
+1095|Hôm nay tôi không đi.
+1096|Hôm nay tôi đã đi.
+1097|Nói 'Tôi chơi bóng đá giỏi.'
+1098|Wow, mỗi ngày á? Mình chỉ thỉnh thoảng mới tập thể dục.
+1099|요 lịch sự thêm vào một từ
+1100|무슨 nghĩa là 'loại gì, gì'. 매일요? thêm 요 vào một từ đơn để thành câu hỏi lịch sự.
+1101|잘 + 해요: làm giỏi.
+1102|Tôi kém việc đó.
+1103|Tôi giỏi việc đó.
+1104|Tôi không làm việc đó.
+1105|저는 야구를 ___ 해요. (thỉnh thoảng)
+1106|가끔: thỉnh thoảng.
+1107|Tôi thường xuyên tập thể dục.
+1108|Tôi không bao giờ tập thể dục.
+1109|Hỏi 'Bạn thích môn thể thao nào?'
+1110|Nghe và đọc: một tuần của Minsu
+1111|Minsu viết về một tuần của mình. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+1112|Một tuần của Minsu
+1113|Tôi thật sự rất thích tập thể dục.
+1114|Từ thứ Hai đến thứ Tư tôi chơi bóng đá trước văn phòng.
+1115|Thứ Năm tôi chơi bóng rổ với bạn. Bạn tôi chơi giỏi.
+1116|Tôi chơi bóng rổ không giỏi lắm. Nhưng vui.
+1117|Cuối tuần thỉnh thoảng tôi tập yoga.
+1118|Tôi hoàn toàn không biết bơi.
+1119|Vì vậy năm nay tôi đang học bơi!
+1120|Từ mới: 그래서 nghĩa là 'vì vậy', còn 올해 nghĩa là 'năm nay'.
+1121|Minsu chơi bóng đá khi nào?
+1122|từ thứ Hai đến thứ Tư
+1123|vào cuối tuần
+1124|Minsu chơi bóng rổ có giỏi không?
+1125|Có, rất giỏi.
+1126|Không giỏi lắm.
+1127|Anh ấy không chơi.
+1128|Năm nay Minsu đang học gì?
+1129|Cuối tuần nào tôi cũng tập yoga.
+1130|Tôi không bao giờ tập yoga.
+1131|Thứ Năm Minsu làm gì với bạn? Trả lời bằng tiếng Hàn.
+1132|Đến lượt bạn: bạn giỏi môn thể thao nào, và không làm được gì? Thử nói: 저는 ___을/를 잘해요. ___은/는 못해요.
+1133|잘했어요! Hoàn thành bài 9.
+1134|một (số thuần Hàn)
+1135|hai (số thuần Hàn)
+1136|ba (số thuần Hàn)
+1137|bốn (số thuần Hàn)
+1138|sáu (số thuần Hàn)
+1139|bảy (số thuần Hàn)
+1140|tám (số thuần Hàn)
+1141|chín (số thuần Hàn)
+1142|mười (số thuần Hàn)
+1143|một (trước từ đếm)
+1144|hai (trước từ đếm)
+1145|bốn (trước từ đếm)
+1146|mười hai (trước từ đếm)
+1147|phút
+1148|rưỡi (nửa tiếng)
+1149|mấy, bao nhiêu
+1150|bữa trưa; buổi trưa
+1151|rạp chiếu phim
+1152|được đấy, ok
+1153|bài tập về nhà
+1154|mọi người, các bạn
+1155|chơi, đi chơi
+1156|kết thúc, xong
+1157|công viên
+1158|đi dạo
+1159|từ đếm người
+1160|mười một (trước từ đếm)
+1161|Đây là hệ số đếm thứ hai: số thuần Hàn. Dùng để đếm đồ vật, người và giờ.
+1162|Số thuần Hàn 1 đến 10
+1163|Trước từ đếm, các số 1 đến 4 ngắn lại.
+1164|Dạng ngắn trước từ đếm
+1165|Số
+1166|Dạng ngắn
+1167|한 시 (1 giờ)
+1168|두 시 (2 giờ)
+1169|세 시 (3 giờ)
+1170|네 시 (4 giờ)
+1171|열두 시 (12 giờ)
+1172|Giờ giấc dùng cả hai hệ: giờ dùng số thuần Hàn, phút dùng số ở bài 8.
+1173|Cách nói giờ
+1174|Giờ
+1175|Cách nói
+1176|số thuần Hàn + 시
+1177|số thuần Hàn + 시, rồi 삼십 + 분
+1178|반 nghĩa là rưỡi
+1179|số thuần Hàn + 시, rồi 십오 + 분
+1180|định ngữ (như trong ㄴ 후에)
+1181|hai giờ rưỡi
+1182|bữa trưa, buổi trưa
+1183|여덟 là số mấy?
+1184|여덟 là 8.
+1185|Giờ: số thuần Hàn. Phút: 일, 이, 삼.
+1186|열두 시: 12 giờ. 반: rưỡi.
+1187|여섯 là 6.
+1188|6 giờ
+1189|7 giờ
+1190|5 giờ
+1191|Gõ '3 giờ'.
+1192|-을까요? nghĩa là 'mình ... nhé?'. Đây là cách thân thiện nhất để rủ ai làm gì.
+1193|Mình ... nhé?
+1194|ㄹ까요? (ㄹ nằm dưới khối cuối cùng)
+1195|mình ... nhé? / bạn nghĩ ... không?
+1196|Mình đi uống cà phê nhé?
+1197|hãy cùng
+1198|Cẩn thận: -읍시다 có thể nghe như ra lệnh với người lớn tuổi hơn bạn. Với họ, hãy dùng -을까요?
+1199|Để trả lời, nói 좋아요! (được đấy) hoặc 미안해요, 못 가요 (xin lỗi, mình không đi được).
+1200|하 kết thúc bằng nguyên âm, nên dùng ㄹ까요: 할까요.
+1201|-읍시다 có thể nghe như ra lệnh với người lớn tuổi. 갈까요? an toàn hơn.
+1202|만날까요?: mình gặp nhau nhé?
+1203|Ngày mai mình gặp nhau nhé?
+1204|Hôm nay gặp nhau đi.
+1205|Hôm qua mình đã gặp nhau à?
+1206|Hỏi 'Mình xem phim nhé?'
+1207|-고 nối hai hành động hoặc hai miêu tả, giống 'và' hoặc 'rồi'. Gắn vào gốc từ. Không có quy tắc nguyên âm.
+1208|Tôi ăn rồi xem phim.
+1209|và (rồi)
+1210|hẹn gặp (trong 내일 봐요)
+1211|숙제 nghĩa là bài tập về nhà.
+1212|-고 và thì
+1213|hiện tại
+1214|tôi ăn và uống
+1215|quá khứ
+1216|tôi đã ăn và uống
+1217|mình ... nhé?
+1218|mình ăn và uống nhé?
+1219|-고 nối các vế câu. Để nối danh từ, bạn vẫn dùng 하고 hoặc 과/와 (bài 4).
+1220|Quá khứ chỉ gắn vào động từ cuối cùng.
+1221|Nó to nhưng không tốt.
+1222|Nó to và tốt.
+1223|Nó không to.
+1224|-고 dùng cho động từ. Để nối danh từ, dùng 하고.
+1225|먹고: ăn rồi.
+1226|Tôi ăn trưa rồi uống cà phê.
+1227|Tôi uống cà phê thay cho bữa trưa.
+1228|Tôi đã ăn bữa trưa và cà phê.
+1229|Nối bằng -고: 공부하다 + 쉬다 (tôi học rồi nghỉ)
+1230|Mình gặp nhau lúc 12 giờ rưỡi đi.
+1231|Mình ăn rồi xem phim luôn nhé?
+1232|Ừ, được đấy. Gặp nhau trước rạp chiếu phim nhé. Hẹn gặp ngày mai!
+1233|vâng / bốn (trước từ đếm)
+1234|만나요 cũng có thể nghĩa là 'gặp nhau đi', nhẹ nhàng hơn 만납시다.
+1235|몇 시에: lúc mấy giờ.
+1236|Mình gặp nhau lúc mấy giờ?
+1237|Mình gặp nhau ở đâu?
+1238|Mình gặp nhau bây giờ nhé?
+1239|Nói 'Hẹn gặp ngày mai!'
+1240|Nghe và đọc: kế hoạch cuối tuần
+1241|Hana gửi tin nhắn nhóm. Chạm vào từ bất kỳ để tra nghĩa. Chạm vào dòng để nghe, chạm lần nữa để xem bản dịch.
+1242|Kế hoạch cuối tuần
+1243|Mọi người ơi, thứ Bảy có rảnh không?
+1244|Mình đi chơi cùng nhau nhé?
+1245|11 giờ gặp nhau ở quán cà phê rồi ăn trưa.
+1246|Rồi 2 giờ xem phim.
+1247|Xem phim xong, mình đi dạo ở công viên nhé?
+1248|Mình rảnh đến 7 giờ.
+1249|Có mấy người đến? Báo cho mình nhé!
+1250|nói, kể (trước 주세요)
+1251|làm ơn (làm giúp tôi)
+1252|Từ mới: 여러분 (mọi người), 놀다 (đi chơi), 끝나다 (kết thúc), 공원 (công viên), 산책하다 (đi dạo), 명 (từ đếm người), 주세요 (làm ơn, giúp tôi).
+1253|Họ gặp nhau lúc mấy giờ?
+1254|Lúc 2 giờ họ làm gì?
+1255|ăn trưa
+1256|xem phim
+1257|đi dạo ở công viên
+1258|Hana rảnh đến mấy giờ?
+1259|산책할까요?: mình đi dạo nhé?
+1260|Mình đi dạo ở công viên nhé?
+1261|Đi công viên đi.
+1262|Tôi đã đi dạo ở công viên.
+1263|Họ gặp nhau ở đâu trước? Trả lời bằng tiếng Hàn.
+1264|Đến lượt bạn: rủ một người bạn. Thử nói: ___에 같이 ___을/를 ___ㄹ까요/을까요?
+1265|잘했어요! Hoàn thành bài 10.
+1266|ở (làm việc gì)
+1267|từ
+1268|đến
+1269|만 thay cho 를.
+1270|Với 운동하다, 못 đứng trước 해요.
+1271|만나고: gặp rồi. 봤어요: đã xem.
+1272|Thứ Bảy tôi đã gặp bạn và xem phim.
+1273|Thứ Bảy tôi sẽ gặp một người bạn.
+1274|Bạn tôi đã xem phim vào thứ Bảy.
+1275|Mình gặp nhau lúc 7 giờ rưỡi nhé?
+1276|Gặp nhau lúc 7 giờ đi.
+1277|Mình đã gặp nhau lúc 7 giờ rưỡi.
+1278|Nói 'Tôi không biết bơi.'
+1279|Chuyển sang quá khứ: 공부하다
+1280|trang trọng
+1281|저는 테니스를 잘 안해요. (Tôi chơi quần vợt không giỏi)
+1282|(nói với sếp) 갑시다!

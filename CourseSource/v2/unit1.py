@@ -130,12 +130,12 @@ L("u1l3", "Topic marker (은/는)", [
 
 L("u1l4", "Put it together: nice to meet you", [
     say("Hana meets Minsu for the first time. Listen to each line."),
-    ex("안녕하세요? 저는 하나예요.", "Hi, I'm Hana."),
-    ex("안녕하세요? 저는 민수예요. 만나서 반가워요.", "Hi, I'm Minsu. Nice to meet you."),
-    ex("민수 씨는 어느 나라 사람이에요?", "Minsu, where are you from?", "Literally: which country person are you?"),
-    ex("한국 사람이에요. 하나 씨는요?", "I'm Korean. And you, Hana?"),
-    ex("저는 미국 사람이에요. 대학생이에요.", "I'm American. I'm a college student."),
-    ex("아, 그래요? 저는 회사원이에요.", "Oh, really? I'm an office worker."),
+    ex("안녕하세요? 저는 하나예요.", "Hi, I'm Hana.", voice="f"),
+    ex("안녕하세요? 저는 민수예요. 만나서 반가워요.", "Hi, I'm Minsu. Nice to meet you.", voice="m"),
+    ex("민수 씨는 어느 나라 사람이에요?", "Minsu, where are you from?", "Literally: which country person are you?", voice="f"),
+    ex("한국 사람이에요. 하나 씨는요?", "I'm Korean. And you, Hana?", voice="m"),
+    ex("저는 미국 사람이에요. 대학생이에요.", "I'm American. I'm a college student.", voice="f"),
+    ex("아, 그래요? 저는 회사원이에요.", "Oh, really? I'm an office worker.", voice="m"),
     say("Name + 씨는요? means 'and you?'. It's the easiest way to turn a question back."),
     say("Koreans often say 안녕하세요? with a question mark. It's a greeting, so you don't answer it, you just say it back."),
     ch("What does 만나서 반가워요 mean?", ["Goodbye", "Nice to meet you", "Thank you"], 1, "You say it when you meet someone for the first time."),
@@ -149,7 +149,7 @@ L("u1l4", "Put it together: nice to meet you", [
 ]),
 
 L("u1l5", "Listen & read: Sofia", [
-    say("Read Sofia's introduction. Tap a line to hear it, and tap again to see the meaning."),
+    say("Read Sofia's introduction. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Sofia's introduction", [
         ("안녕하세요? 저는 소피아예요.", "Hello, I'm Sofia."),
         ("멕시코 사람이에요.", "I'm Mexican."),
@@ -158,7 +158,7 @@ L("u1l5", "Listen & read: Sofia", [
         ("민지 씨는 한국 사람이에요.", "Minji is Korean."),
         ("민지 씨는 가수예요!", "Minji is a singer!"),
         ("만나서 반가워요.", "Nice to meet you."),
-    ]),
+    ], voice="f"),
     say("New words: 제 means 'my' (polite), and 친구 means friend. Notice Sofia says 저는 only once. After that, Korean drops it."),
     ch("Where is Sofia from?", ["Korea", "Mexico", "USA"], 1, "멕시코 사람이에요."),
     ch("What does Minji do?", ["She's a student.", "She's a doctor.", "She's a singer."], 2, "민지 씨는 가수예요."),

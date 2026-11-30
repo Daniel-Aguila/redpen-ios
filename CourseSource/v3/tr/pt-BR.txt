@@ -1,0 +1,1283 @@
+0|안녕! Eu sou o Gochi. As letras coreanas se chamam Hangul. O rei Sejong criou o Hangul em 1443 para ser fácil de aprender, e você vai ler em seis lições curtas.
+1|As letras se empilham em blocos. Cada bloco é uma sílaba: 한 + 글 = 한글.
+2|Uma vogal não pode ficar sozinha, então ela fica ao lado de ㅇ. No começo de um bloco, ㅇ é mudo.
+3|eu, diga 'u' com os lábios esticados, como num sorriso
+4|As vogais verticais (ㅏ ㅓ ㅣ) ficam à direita de ㅇ. As horizontais (ㅗ ㅜ ㅡ) ficam embaixo.
+5|Vogais de traço longo vão à direita ou embaixo
+6|Forma
+7|Vogal
+8|Som
+9|traço à direita
+10|=
+11|traço à esquerda
+12|=
+13|traço em cima
+14|=
+15|traço embaixo
+16|=
+17|=
+18|어: como o 'ó' aberto de 'avó'.
+19|=
+20|=
+21|=
+22|=
+23|Dica para digitar: adicione o teclado coreano em Ajustes → Geral → Teclado → Teclados → Adicionar Novo Teclado → Coreano (Padrão). Depois toque na tecla do globo para trocar.
+24|Digite 아이 (criança).
+25|ㅇ e depois ㅏ, depois ㅇ e depois ㅣ.
+26|ㄱ ㄷ ㅂ ㅈ soam suaves, a meio caminho entre g e k, d e t, b e p, e entre 'dj' e 'tch'.
+27|Letra
+28|Com ㅏ
+29|=
+30|=
+31|=
+32|=
+33|=
+34|=
+35|=
+36|=
+37|=
+38|=
+39|=
+40|=
+41|=
+42|=
+43|As formas desenham a sua boca: ㄱ é o fundo da língua tocando o céu da boca, ㄴ é a ponta tocando atrás dos dentes e ㅁ são os lábios fechados.
+44|cantor
+45|=
+46|=
+47|=
+48|=
+49|ㅈ é j.
+50|Digite 바다 (mar).
+51|Coloque mais um traço curto numa vogal e ela ganha um som de 'y' na frente.
+52|Vogais com y
+53|Vogal com y
+54|Exemplo
+55|=
+56|=
+57|=
+58|=
+59|=
+60|=
+61|=
+62|=
+63|=
+64|=
+65|=
+66|=
+67|ㅐ e ㅔ soam quase iguais hoje em dia, como o 'é' de 'café'. Os coreanos também confundem os dois na escrita.
+68|Algumas vogais se juntam e viram um som só.
+69|Vogais combinadas
+70|Partes
+71|Combinada
+72|=
+73|과 (em 사과)
+74|=
+75|=
+76|회 (em 회사)
+77|=
+78|의 (em 의사)
+79|empresa
+80|=
+81|=
+82|=
+83|=
+84|우 + 유: leite.
+85|ㅜ + ㅓ = ㅝ: wo.
+86|Digite 우유 (leite).
+87|Algumas consoantes saem com um sopro forte de ar. Coloque a mão na frente da boca e sinta.
+88|As letras com ar ganham um traço a mais que a letra simples. As tensas dobram a letra.
+89|Simples, com ar, tensa
+90|Simples
+91|Com ar
+92|Tensa (sem ar)
+93|As letras duplas são tensas: curtas, firmes e sem ar. Lembram o 'c' de 'casa' ou o 'p' de 'pai', só que ditos com mais força.
+94|=
+95|=
+96|=
+97|=
+98|=
+99|k + ar
+100|k tenso
+101|t + ar
+102|t tenso
+103|ch + ar
+104|ㅋ tem um traço a mais e um sopro de ar.
+105|ㅋ: com ar.
+106|ㅃ: tensa, sem ar.
+107|Digite 커피 (café).
+108|Uma consoante também pode ficar na parte de baixo de um bloco. Isso se chama 받침, que significa 'apoio'.
+109|Embaixo, as letras são cortadas, então só existem 7 sons finais.
+110|Por isso 옷, 옫 e 옺 soam todos iguais: ot.
+111|Os 7 sons finais
+112|Letras
+113|=
+114|책 (livro)
+115|산 (montanha)
+116|=
+117|옷 (roupa)
+118|=
+119|물 (água)
+120|밤 (noite)
+121|=
+122|밥 (arroz)
+123|=
+124|강 (rio)
+125|=
+126|=
+127|=
+128|=
+129|=
+130|ㅇ embaixo: ng.
+131|ㅂ embaixo: p.
+132|Digite 밥 (arroz).
+133|O som desliza
+134|Escrita
+135|Soa como
+136|Significado
+137|língua coreana
+138|música
+139|roupa (sujeito)
+140|obrigado (soa como 감사함니다)
+141|kimchi
+142|bibimbap
+143|=
+144|=
+145|=
+146|Digite 한국 (Coreia).
+147|Digite 안녕하세요 (olá).
+148|Vietnã
+149|país
+150|coreano (língua)
+151|inglês (língua)
+152|japonês (língua)
+153|chinês (língua)
+154|universitário
+155|nome
+156|eu (educado)
+157|meu, minha (educado)
+158|qual
+159|sr./sra. (depois do nome de alguém)
+160|ah
+161|ao conhecer (você)
+162|(fico) feliz
+163|é mesmo? / sério?
+164|안녕! Vamos aprender as palavras que você precisa para dizer quem é. Toque em cada uma para ouvir.
+165|americano (pessoa)
+166|Se colocar 어 no lugar, você tem a língua. 한국어 é coreano e 일본어 é japonês.
+167|inglês
+168|O inglês é a exceção: é 영어, não 미국어.
+169|País, pessoa, língua
+170|País
+171|Pessoa
+172|Língua
+173|Agora, algumas profissões.
+174|Soa como 학쌩: depois de ㄱ, o ㅅ fica tenso.
+175|회사 é empresa e 원 é membro.
+176|중국 + 사람 é uma pessoa chinesa. A língua é 중국어.
+177|chinês (pessoa)
+178|Qual é uma língua?
+179|어 no final significa língua.
+180|Digite 'coreano (língua)'.
+181|Coreia + 어
+182|O coreano coloca o verbo no final. Para dizer 'eu sou ___' ou 'é ___', você junta 이에요 ou 예요 ao substantivo.
+183|Qual usar depende da última letra do substantivo.
+184|Olhe a parte de baixo do último bloco. 생 tem ㅇ embaixo, então 이에요. 사 não tem nada, então 예요.
+185|이에요 ou 예요?
+186|O substantivo termina em
+187|Use
+188|consoante (받침)
+189|vogal
+190|sou / é / são (depois de consoante)
+191|Soa como 선생니미에요: o ㅁ desliza para o 이.
+192|sou / é / são (depois de vogal)
+193|Eu sou cantor.
+194|Repare que não há palavra para 'eu'. Como em português, o coreano omite quando fica claro de quem se fala.
+195|Para perguntar, mantenha as mesmas palavras e suba o tom no final.
+196|Você é universitário?
+197|Sim, eu sou universitário.
+198|가수 termina em vogal, então 예요.
+199|의사 termina em vogal, então 예요. Até os coreanos erram e escrevem 에요, mas o certo é 예요.
+200|학생 termina em ㅇ, uma consoante, então 이에요.
+201|대학생 é universitário.
+202|Eu sou universitário.
+203|Diga 'Eu sou cantor.'
+204|가수 termina em vogal.
+205|Você é japonês?
+206|은/는 marca aquilo de que você está falando, como 'quanto a...'. Vem logo depois da palavra.
+207|은 ou 는?
+208|A palavra termina em
+209|저 é um 'eu' educado. Use com pessoas que você acabou de conhecer.
+210|marcador de tópico (depois de vogal)
+211|Literalmente: quanto ao nome, é Gochi.
+212|marcador de tópico (depois de consoante)
+213|A Hana é americana.
+214|씨 vem depois do nome de alguém para ser educado, como senhor ou senhora. Nunca use com o seu próprio nome.
+215|은/는 também compara: 'eu sou isto, mas ele, por outro lado, é aquilo'.
+216|Eu sou estudante. Já o Minsu é funcionário de escritório.
+217|선생님 termina em ㅁ, então 은.
+218|씨 é para outras pessoas. Para falar de você, diga só 저는 + nome.
+219|민수 씨는: quanto ao Minsu. 의사: médico.
+220|O Minsu é cantor.
+221|Diga 'Meu nome é Minsu.'
+222|이름 + 은, depois o nome + 예요.
+223|A Hana encontra o Minsu pela primeira vez. Ouça cada frase.
+224|Oi, eu sou o Minsu. Prazer em te conhecer.
+225|Minsu, de onde você é?
+226|Literalmente: você é pessoa de qual país?
+227|Eu sou coreano. E você, Hana?
+228|e você? (tópico 는 + 요)
+229|Eu sou americana. Sou universitária.
+230|Ah, é mesmo? Eu sou funcionário de escritório.
+231|Nome + 씨는요? significa 'e você?'. É o jeito mais fácil de devolver uma pergunta.
+232|Os coreanos costumam dizer 안녕하세요? com ponto de interrogação. É um cumprimento, então não se responde: basta dizer de volta.
+233|Como se pergunta 'De onde você é?'
+234|어느 (qual) + 나라 (país) + 사람이에요?
+235|Nome + 씨는요?
+236|씨는요? devolve a pergunta.
+237|E você, Hana?
+238|Você é a Hana?
+239|Eu sou a Hana.
+240|Diga 'Prazer em te conhecer.'
+241|잘했어요! Agora você já sabe se apresentar em coreano.
+242|Ouça e leia: Sofia
+243|Leia a apresentação da Sofia. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+244|A apresentação da Sofia
+245|Olá, eu sou a Sofia.
+246|Minha amiga é a Minji.
+247|A Minji é coreana.
+248|A Minji é cantora!
+249|Palavras novas: 제 significa 'meu' (educado) e 친구 significa amigo. Repare que a Sofia diz 저는 só uma vez. Depois disso, o coreano omite.
+250|De onde é a Sofia?
+251|O que a Minji faz?
+252|Ela é estudante.
+253|Ela é médica.
+254|Ela é cantora.
+255|Quem é coreana?
+256|A Sofia
+257|A Minji
+258|As duas
+259|제 친구: meu amigo.
+260|Meu nome é Minji.
+261|Eu sou a Minji.
+262|O que a Sofia é? Responda em coreano.
+263|Agora você. Como você se apresentaria? Tente dizer em voz alta: 저는 ___예요/이에요. ___ 사람이에요.
+264|잘했어요! Unidade 1 concluída.
+265|irmão mais novo
+266|irmã mais nova
+267|policial
+268|estudante do ensino médio
+269|nós, nosso (também 'meu' para a família)
+270|quem
+271|este, esta
+272|foto
+273|uau
+274|Como 'papai': mais carinhoso e informal que 아버지.
+275|Os irmãos mais velhos são diferentes: a palavra depende de quem fala ser homem ou mulher.
+276|Os coreanos também usam essas palavras com amigos próximos um pouco mais velhos, não só com a família.
+277|Irmãos mais velhos
+278|Dito por um homem
+279|Dito por uma mulher
+280|irmã mais velha
+281|Os irmãos mais novos são fáceis: 동생 para qualquer um. Coloque 남 (homem) ou 여 (mulher) para especificar.
+282|Mais algumas profissões para a sua família.
+283|Uma mulher fala do irmão mais velho. Qual palavra?
+284|Mulheres dizem 오빠. Homens dizem 형.
+285|여 significa mulher: 여동생 é irmã mais nova.
+286|할아버지 é avô. 할머니 é avó.
+287|Digite 'mamãe'.
+288|이/가 marca o sujeito: quem ou o que faz algo, ou é algo. Costuma trazer uma informação nova.
+289|이 ou 가?
+290|marcador de sujeito
+291|marcador de sujeito (depois de vogal)
+292|Quando você pergunta 'quem?', a pergunta e a resposta usam 이/가.
+293|누구 + 가 se encurta para 누가.
+294|quem (누구 + 가 se encurta para 누가)
+295|은/는 ou 이/가? Uma regra simples para começar: use 은/는 para apresentar um assunto e 이/가 para responder 'quem?' ou 'o quê?'.
+296|제가: 저 + 가 se encurta para 제가.
+297|은/는 e 이/가
+298|Uso
+299|Marcador
+300|apresentar um assunto
+301|responder 'quem?'
+302|동생 termina em ㅇ, uma consoante, então 이.
+303|누구 + 가 sempre se encurta para 누가.
+304|경찰관 é policial.
+305|Meu pai é policial.
+306|Meu avô é médico.
+307|Diga 'Meu pai é cozinheiro.'
+308|아버지 termina em vogal, então 가.
+309|Para dizer 'não é', use 이/가 아니에요. A mesma regra: 이 depois de consoante, 가 depois de vogal.
+310|É / não é
+311|Depois de consoante
+312|Depois de vogal
+313|é
+314|não é
+315|não é (이/가 아니에요)
+316|Esta pessoa não é a minha mãe.
+317|Dica: os coreanos costumam dizer o que você É logo depois do que você não é, como no exemplo acima.
+318|가수 termina em vogal, então 가.
+319|학생이 아니에요: não é estudante.
+320|Não, eu não sou estudante.
+321|Sim, eu sou estudante.
+322|Não, eu não sou professor.
+323|Diga 'Eu não sou médico.'
+324|의사 termina em vogal.
+325|Uau, é uma foto da sua família?
+326|Sim, é a minha família.
+327|Este é o seu irmão mais novo?
+328|Sim, meu irmão mais novo está no ensino médio.
+329|Os coreanos dizem 우리 (nosso) para a família, mesmo quando em português se diz 'meu'. 우리 엄마 é 'minha mãe'.
+330|A Hana diz 언니 porque é mulher. Se o Minsu falasse da irmã mais velha dele, diria 누나.
+331|이 사람: esta pessoa. 누구: quem.
+332|Esta é a sua mãe?
+333|Onde é isto?
+334|Diga 'É a minha família.'
+335|Ouça e leia: a família do Minsu
+336|Leia sobre a família do Minsu. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+337|A família do Minsu
+338|Esta foto é a foto da minha família.
+339|Minha mãe é cozinheira.
+340|Eu tenho uma irmã mais velha. Ela é enfermeira.
+341|há / eu tenho
+342|Minha irmã mais nova é estudante do ensino médio.
+343|Eu não sou estudante. Sou funcionário de escritório.
+344|Novo: 있어요 significa 'há' ou 'eu tenho'. Você vai aprender direito na unidade 7.
+345|O que a mãe do Minsu faz?
+346|Ela é enfermeira.
+347|Ela é cozinheira.
+348|Ela é policial.
+349|Quem é enfermeira?
+350|A irmã mais velha dele
+351|A irmã mais nova dele
+352|A mãe dele
+353|O Minsu é estudante?
+354|Sim
+355|Não, ele é funcionário de escritório.
+356|Não, ele é cozinheiro.
+357|O Minsu diz 누나. O que isso mostra?
+358|Só os homens dizem 누나 para a irmã mais velha.
+359|O Minsu é homem.
+360|O Minsu é mulher.
+361|Nada.
+362|여동생: irmã mais nova.
+363|Meu irmãozinho é estudante.
+364|Qual é a profissão do pai do Minsu? Responda em coreano.
+365|Agora você: quem faz parte da sua família? Tente uma frase: 우리 ___는/은 ___예요/이에요.
+366|잘했어요! Unidade 2 concluída.
+367|ouvir
+368|ir
+369|fazer
+370|chá (também: carro)
+371|arroz, uma refeição
+372|e, e depois (entre frases)
+373|um dia
+374|Agora, os verbos. No dicionário, todo verbo coreano termina em 다. Essa forma é como o infinitivo 'comer' em português.
+375|Soa como 익따: do ㄺ só se ouve o ㄱ.
+376|Muitos verbos são um substantivo + 하다 (fazer). 공부 é estudo, então 공부하다 é estudar.
+377|E algumas coisas para comer, beber e curtir.
+378|chá
+379|차 também significa carro. O contexto mostra qual é.
+380|밥 significa arroz cozido, mas também qualquer refeição.
+381|Soa como 으막.
+382|공부 é estudo e 하다 é fazer.
+383|음악 soa como 으막. 영화 é filme.
+384|refeição
+385|좋아 + 하다: gostar.
+386|Digite 'água'.
+387|O coreano muda o final do verbo para mostrar educação. A terminação mais formal é -습니다. Você ouve no jornal, no trabalho e em avisos.
+388|Passo 1: tire o 다. O que sobra é o radical. 먹다 → 먹. 가다 → 가.
+389|-습니다 soa como 슴니다: ㅂ antes de ㄴ é pronunciado ㅁ.
+390|-습니다 ou -ㅂ니다?
+391|O radical termina em
+392|consoante
+393|ㅂ니다 (ㅂ vai embaixo do último bloco)
+394|afirmação formal
+395|Eu ouço.
+396|Para perguntar, troque 다 por 까: -습니까? ou -ㅂ니까?
+397|marcador de objeto (depois de vogal)
+398|pergunta formal
+399|Sim, eu faço.
+400|이에요/예요 também tem uma forma formal: 입니다. Funciona depois de qualquer substantivo.
+401|Dia a dia e formal
+402|Educado do dia a dia
+403|Formal
+404|Eu sou estudante
+405|Você é médico?
+406|sou / é / são (formal)
+407|Qual é uma pergunta?
+408|-니까 forma uma pergunta formal.
+409|자 termina em vogal, então ㅂ vai embaixo: 잡니다.
+410|A forma de pergunta de 입니다 é 입니까?
+411|-ㅂ니까? é uma pergunta formal. 공부: estudo.
+412|Você estuda?
+413|Você trabalha?
+414|Passe para o formal: 가다
+415|Radical em vogal: coloque ㅂ embaixo de 가.
+416|Passe para o formal: 읽다
+417|Radical em consoante: coloque 습니다.
+418|O coreano coloca o verbo por último: 'eu café bebo'. O objeto, aquilo que você come, bebe ou assiste, recebe 을/를.
+419|을 ou 를?
+420|marcador de objeto (depois de consoante)
+421|Eu ouço música.
+422|도 significa 'também'. Substitui 은/는, 이/가 ou 을/를. Nunca use junto com eles.
+423|também
+424|Eu também bebo água.
+425|Na fala do dia a dia, os coreanos costumam omitir 을/를. Você vai ouvir muito 커피 마셔요. Nas lições a gente mantém para você aprender.
+426|책 termina em ㄱ, uma consoante, então 을.
+427|밥 termina em ㅂ, uma consoante, então 을.
+428|도 substitui 는: 저도.
+429|저도: eu também. 음악: música.
+430|Eu também gosto de música.
+431|Diga 'Eu bebo água.' (formal)
+432|물 termina em consoante.
+433|Eu leio um livro.
+434|A Hana e o Minsu falam do que gostam. Ouça.
+435|Eu gosto de séries. E você, Hana?
+436|Eu também gosto de séries. E gosto de filmes também.
+437|무엇 significa 'o quê'. Na fala, costuma ser encurtado para 뭐.
+438|그리고 liga duas frases, como 'e' no começo de uma frase.
+439|Aqui 차 é chá: é de beber.
+440|Eu bebo chá.
+441|Eu vou de carro.
+442|Pergunte 'Do que você gosta?' (formal)
+443|Ouça e leia: o dia do Gochi
+444|O Gochi escreveu sobre um dia normal. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+445|O dia do Gochi
+446|Olá, eu sou o Gochi.
+447|olá (formal)
+448|Eu gosto de pão. E gosto de café também.
+449|A Hana bebe café. O Minsu bebe chá.
+450|Eu bebo água.
+451|Eu ouço música. E leio livros.
+452|E depois eu durmo!
+453|안녕하십니까 é o jeito formal de dizer 안녕하세요.
+454|O que o Gochi bebe?
+455|커피도 좋아합니다 e 물을 마십니다.
+456|café e água
+457|só café
+458|Quem bebe chá?
+459|A Hana
+460|O Minsu
+461|O Gochi
+462|O que o Gochi faz por último?
+463|그리고 잡니다: e depois dorme.
+464|lê
+465|dorme
+466|estuda
+467|듣다: ouvir.
+468|Eu assisto a um filme.
+469|O que a Hana bebe? Responda em coreano.
+470|Agora você: do que você gosta? Tente: 저는 ___을/를 좋아합니다.
+471|잘했어요! Unidade 3 concluída.
+472|restaurante, refeitório
+473|caderno
+474|lápis
+475|computador
+476|ensinar
+477|isto
+478|isso (perto de você)
+479|aquilo (lá longe)
+480|então, nesse caso
+481|Alguns verbos para a aula e duas palavras que descrevem.
+482|Em coreano, palavras que descrevem, como 크다, funcionam como verbos: é como se 'ser grande' fosse uma palavra só. Não precisa de um 'é' separado.
+483|Para apontar coisas, use 이것, 그것 e 저것.
+484|Isto, isso e aquilo
+485|Palavra
+486|Onde está
+487|perto de mim
+488|isso
+489|perto de você
+490|aquilo
+491|longe de nós dois
+492|Seu amigo está segurando uma caneta. Qual palavra?
+493|Perto de quem ouve: 그것.
+494|가르치다 é ensinar. 배우다 é aprender.
+495|책 é livro. 책상 é mesa de estudo.
+496|Digite 'escola'.
+497|하고 nunca muda, então é o mais fácil. É o que você mais vai ouvir nas conversas.
+498|과, 와 ou 하고?
+499|Formal / escrito
+500|Fala do dia a dia
+501|um livro e um caderno
+502|e, com (depois de consoante)
+503|e, com (depois de vogal)
+504|e, com
+505|Essas palavras também significam 'com': 친구하고 significa 'com um amigo'.
+506|Eu vou para a escola com meu irmão mais novo.
+507|같이 significa juntos. 학교에 significa 'para a escola'; você vai aprender 에 na unidade 7.
+508|em, a, para (lugar ou tempo)
+509|Use só para ligar substantivos. Para ligar duas frases, use 그리고.
+510|하고 não muda.
+511|연필 termina em ㄹ, uma consoante, então 과.
+512|하고 liga substantivos. Entre frases, use 그리고.
+513|친구하고: com um amigo.
+514|Meu amigo estuda.
+515|Eu estudo e meu amigo trabalha.
+516|Diga 'um lápis e um caderno' com 과/와.
+517|의 significa 'de', mas a ordem é o contrário do português: primeiro o dono, depois 의 e depois a coisa.
+518|de (posse)
+519|Na fala, este 의 soa como 에. E os coreanos costumam omitir: 민수 씨 가방 também está certo.
+520|'Meu' é 제, forma curta de 저의. 'Nosso' ou 'meu' para a família é 우리, que você já conhece.
+521|De quem?
+522|Longa
+523|Curta (use esta)
+524|meu, minha
+525|do Minsu
+526|Meu amigo é professor.
+527|Este é o caderno da Jisu.
+528|저의 vira 제.
+529|저 가방 significa 'aquela bolsa'. Para 'minha bolsa', use 제 가방.
+530|O dono vem primeiro: 민수 씨의 책.
+531|그것: isso (perto de você). 제: meu.
+532|Esse é o meu computador.
+533|Este é o meu computador.
+534|Esse é o seu computador?
+535|Diga 'É a minha bolsa.' (formal)
+536|Um colega de turma acha um livro e pergunta para a Hana. Ouça.
+537|sou / é / são? (pergunta formal)
+538|não é (formal)
+539|Então de quem é o livro?
+540|É do Minsu. O Minsu está aprendendo coreano.
+541|O que é aquilo ali?
+542|Aquele é o computador da Jisu. O computador é pequeno.
+543|아닙니다 é a forma formal de 아니에요. 그럼 significa 'então' ou 'nesse caso'.
+544|누구의 significa 'de quem'. 무엇입니까 significa 'o que é?'.
+545|아닙니다 significa 'não é'.
+546|Não é o meu livro.
+547|O computador está do outro lado da sala. Como você se refere a ele?
+548|Longe de vocês dois: 저것.
+549|누구의: de quem.
+550|De quem é o livro?
+551|Que livro é?
+552|Pergunte 'O que é isto?' (formal)
+553|Ouça e leia: minha sala de aula
+554|A Jisu escreve sobre a turma dela. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+555|Minha sala de aula
+556|Eu sou a Jisu. Sou universitária.
+557|Eu ensino coreano na escola.
+558|em (onde uma ação acontece)
+559|Nossa sala de aula é pequena.
+560|Na sala de aula há mesas, cadeiras e um computador.
+561|há / eu tenho (formal)
+562|Os alunos escrevem coreano nos cadernos.
+563|plural 들 + tópico 은
+564|Minha bolsa é grande. Na minha bolsa há livros e lápis.
+565|Eu como com os alunos no refeitório.
+566|plural 들 + 'com'
+567|Novo: 들 forma o plural (학생들: alunos). 에서 significa 'em' um lugar onde você faz algo, e 에 significa 'em' onde algo está. Os dois aparecem direito na unidade 7.
+568|O que a Jisu faz?
+569|Ela estuda coreano.
+570|Ela ensina coreano.
+571|Como é a sala de aula?
+572|grande
+573|pequena
+574|nova
+575|O que há na bolsa da Jisu?
+576|um computador
+577|livros e lápis
+578|크다 → 큽니다: é grande.
+579|Minha bolsa é grande.
+580|Minha bolsa é pequena.
+581|Meu livro é grande.
+582|Onde eles comem? Responda em coreano.
+583|Agora você: o que há na sua bolsa? Tente: 제 가방에 ___하고 ___이/가 있습니다.
+584|잘했어요! Unidade 4 concluída.
+585|neve (também: olho)
+586|hoje
+587|vir
+588|estar nublado
+589|ser bom
+590|realmente
+591|muito
+592|não (antes do verbo)
+593|ser bonito
+594|muito, bastante
+595|Os coreanos falam muito do tempo, e a Coreia tem quatro estações bem diferentes. Vamos aprender as palavras.
+596|눈 também significa olho. O contexto deixa claro.
+597|As palavras do tempo são palavras que descrevem, então terminam em 다 como os verbos.
+598|Os coreanos também dizem 시원하다 de uma bebida gelada, ou até de uma sopa quente que cai bem.
+599|O que significa 가을?
+600|가을 é outono. 봄 é primavera.
+601|흐리다 é estar nublado. 맑다 é estar limpo.
+602|estar limpo, claro
+603|눈 é neve. 비 é chuva.
+604|Digite 'hoje'.
+605|-습니다 é formal. Com a maioria das pessoas, quase sempre, os coreanos usam -아요/어요. É educado, mas simpático.
+606|Olhe a última vogal do radical.
+607|-아요 ou -어요?
+608|Última vogal do radical
+609|ㅏ ou ㅗ
+610|qualquer outra
+611|presente educado
+612|Quando o radical termina em vogal, as duas vogais se juntam.
+613|ㅡ desaparece: 쓰다 → 써요, 크다 → 커요.
+614|Vogais que se juntam
+615|Verbo
+616|Assim não
+617|Assim sim
+618|덥다 e 춥다 mudam de forma: ㅂ vira 워. 더워요, 추워요.
+619|O verão é quente de verdade.
+620|A mesma frase serve de pergunta. É só subir o tom: 추워요?
+621|ㅣ + 어 se juntam em ㅕ: 마셔요.
+622|A vogal de 좋 é ㅗ, então 아요.
+623|춥다 muda: ㅂ vira 워. 추워요.
+624|비가 와요: literalmente 'a chuva vem'.
+625|Está chovendo.
+626|Está nevando.
+627|Está nublado.
+628|Passe para o educado do dia a dia: 먹다
+629|Passe para o educado do dia a dia: 보다
+630|ㅗ + 아 se juntam.
+631|Sem mudança de forma: 춥지 않아요, nunca 추워지 않아요.
+632|Negação
+633|não está frio
+634|não é bom
+635|eu não bebo
+636|usado antes de 않아요 / 못해요
+637|não (auxiliar)
+638|não (depois de -지)
+639|Também há um jeito curto: coloque 안 antes do verbo. 안 추워요, 안 마셔요. É muito comum na fala.
+640|Com verbos de substantivo + 하다, 안 vai antes de 해요: 공부 안 해요.
+641|Dois jeitos de dizer 'não'
+642|Curta (fala)
+643|sem frio
+644|não comer
+645|não estudar
+646|Qual é a forma curta de 먹지 않아요?
+647|안 vai logo antes do verbo.
+648|Com 공부하다, 안 vai antes de 해요.
+649|안 더워요: não está quente.
+650|Hoje não está quente.
+651|Hoje está quente.
+652|Diga 'Não está frio.' (forma longa)
+653|Diga 'Não está frio.' (forma curta)
+654|como está?
+655|Eu também! E o outono também é muito bom.
+656|também (도 + 요 educado)
+657|저도요! significa 'eu também!'. 도 + 요 deixa educado.
+658|Alguém diz 저는 겨울을 좋아해요. Você também gosta. Você diz:
+659|저도요: eu também.
+660|도: também. 정말: realmente.
+661|O outono também é muito bom.
+662|Eu gosto do outono.
+663|O outono é muito frio.
+664|Pergunte 'Como está o tempo hoje?'
+665|Ouça e leia: as estações na Coreia
+666|A Hana escreve sobre as estações. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+667|As estações na Coreia
+668|A Coreia tem primavera, verão, outono e inverno.
+669|A primavera é amena. E as flores são muito bonitas.
+670|O verão é muito quente. Também chove muito.
+671|O outono é fresco. O céu fica limpo.
+672|O inverno é frio de verdade. Neva.
+673|Eu gosto do outono. Não gosto do verão.
+674|Novo: 꽃 é flor, 예뻐요 significa bonito e 많이 significa muito.
+675|Qual estação é muito quente?
+676|Quando neva?
+677|De qual estação a Hana não gosta?
+678|시원해요: está fresco.
+679|O outono é fresco.
+680|O outono é ameno.
+681|A primavera é fresca.
+682|De qual estação a Hana gosta? Responda em coreano.
+683|Agora você: de qual estação você gosta, e por quê? Tente: 저는 ___을/를 좋아해요. ___.
+684|잘했어요! Unidade 5 concluída.
+685|Vamos revisar as unidades 1 a 5. Nada de gramática nova, só prática.
+686|tópico
+687|sujeito
+688|objeto
+689|de
+690|동생 termina em consoante, então 이.
+691|도 substitui 를.
+692|É sempre 지 않아요.
+693|언니: irmã mais velha (dito por uma mulher).
+694|Meu irmão mais velho é enfermeiro.
+695|Minha mãe é médica.
+696|Meu amigo bebe chá.
+697|Diga 'Eu não sou estudante.'
+698|Passe para o educado do dia a dia: 배우다
+699|mensagem
+700|bolo
+701|receber, ganhar
+702|ligar (por telefone)
+703|parabenizar
+704|ser grato
+705|sentir muito, lamentar
+706|isto, forma informal de 이것
+707|amanhã
+708|agora
+709|dizer, contar
+710|quando
+711|E três frases que você vai usar o tempo todo.
+712|Obrigado. (amigável)
+713|감사합니다 é mais formal. 고마워요 é para amigos e pessoas da sua idade.
+714|Desculpa.
+715|Literalmente: eu parabenizo o seu aniversário.
+716|receber
+717|O que significa 받다?
+718|받다 é receber. 주다 é dar.
+719|Obrigado.
+720|Parabéns.
+721|전화 é telefone. 전화하다 é ligar.
+722|Digite 'presente'.
+723|에게 e 한테 significam 'para' uma pessoa. Não mudam depois de consoante nem de vogal.
+724|께 vem com verbos especiais como 드리다 (dar, honorífico). Você vai aprender na unidade 20.
+725|Para uma pessoa
+726|Estilo
+727|escrito, um pouco formal
+728|fala do dia a dia
+729|honorífico, para os mais velhos
+730|para (uma pessoa)
+731|para (uma pessoa), dia a dia
+732|Para receber algo DE alguém, use 한테서 ou só 한테 com 받다.
+733|Eu recebo um presente de um amigo.
+734|Só para pessoas e animais. Para lugares você vai usar 에 (unidade 7): 학교에 보내요.
+735|Qual é mais informal?
+736|한테 é comum na fala.
+737|주다 → educado do dia a dia
+738|주 + 어요 se junta em 줘요.
+739|학교 é um lugar, não uma pessoa. Use 에.
+740|A gente liga PARA alguém: 한테.
+741|동생한테: para meu irmão mais novo.
+742|Eu mando uma mensagem para meu irmão mais novo.
+743|Meu irmão me manda uma mensagem.
+744|Eu ligo para meu irmão.
+745|Diga 'Eu ligo para meu amigo.'
+746|만 significa 'só'. Vem logo depois do substantivo.
+747|só
+748|Como 도, 만 substitui 을/를 e 이/가. Com 은/는 e 에게/한테, ele se soma: 친구한테만 (só para um amigo).
+749|도 e 만
+750|도 (também)
+751|만 (só)
+752|eu
+753|Eu só conto para meu amigo.
+754|말하다 significa dizer, contar.
+755|só para (한테 + 만)
+756|Um amigo também vem.
+757|Só um amigo vem.
+758|Um amigo não vem.
+759|만: só.
+760|Eu também bebo chá.
+761|Eu não bebo chá.
+762|Diga 'Eu só bebo água.'
+763|Uau, obrigada! O que é?
+764|Flores e um bolo. E tem uma carta também.
+765|Muito obrigada. Quando é o seu aniversário, Minsu?
+766|Meu aniversário é amanhã!
+767|이거 é a forma do dia a dia de 이것. 언제 significa 'quando'.
+768|Na Coreia, ao receber um presente, é educado segurá-lo com as duas mãos ao agradecer.
+769|내일: amanhã.
+770|Meu aniversário é amanhã.
+771|Meu aniversário é hoje.
+772|Quando é o seu aniversário?
+773|Diga 'Feliz aniversário!'
+774|Ouça e leia: uma mensagem do Junho
+775|O Junho manda uma mensagem para a Hana. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+776|Mensagem do Junho
+777|Oi, Hana! É o Junho.
+778|Feliz aniversário! Estou te mandando um presente.
+779|Vou dar o presente para o Minsu. O Minsu te entrega amanhã.
+780|O presente é um livro. Você gosta de livros.
+781|Desculpa. Agora eu não estou na Coreia.
+782|não há / não estou (em algum lugar)
+783|Eu te ligo amanhã!
+784|Repare que o coreano, como o português, costuma usar o presente para o futuro próximo: 내일 전화해요 significa 'eu ligo amanhã'.
+785|Qual é o presente?
+786|flores
+787|um livro
+788|um bolo
+789|Quem entrega o presente para a Hana?
+790|O Junho
+791|A irmã da Hana
+792|Por que o Junho diz 미안해요?
+793|Ele não está na Coreia.
+794|Ele esqueceu o aniversário dela.
+795|Ele está atrasado.
+796|내일: amanhã. 전화해요: eu ligo.
+797|Me liga agora!
+798|Eu liguei ontem.
+799|Quando o Junho vai ligar? Responda em coreano.
+800|Agora você: para quem você mandaria um presente? Tente: ___한테 선물을 보내요.
+801|잘했어요! Unidade 6 concluída.
+802|filhote, cachorro
+803|banheiro, toalete
+804|empresa, escritório
+805|cafeteria
+806|embaixo, abaixo
+807|fora
+808|estar (em algum lugar), ter
+809|não estar (em algum lugar), não ter
+810|onde
+811|aqui
+812|aí (perto de você)
+813|lá
+814|ufa
+815|mas (no começo de uma frase)
+816|TV
+817|Os coreanos dizem 강아지 para quase todo cachorro, não só para filhotes.
+818|Agora, as palavras de posição. Em coreano elas vêm DEPOIS da coisa: 'mesa em cima' em vez de 'em cima da mesa'.
+819|Palavras de posição
+820|sobre, acima
+821|na frente de
+822|E o par mais útil: 있다 (estar, haver, ter) e 없다 (não estar, não haver, não ter).
+823|O mesmo padrão de 이것, 그것, 저것.
+824|Aqui, aí e lá
+825|aqui (perto de mim)
+826|O que significa 화장실?
+827|화장실 é o banheiro.
+828|quarto de dormir
+829|banheiro
+830|escritório
+831|강아지 é cachorro. 고양이 é gato.
+832|저기: lá.
+833|aí, perto de você
+834|Digite 'onde'.
+835|Para dizer onde algo está: coisa + 이/가, lugar + 에 e depois 있어요.
+836|Coisa
+837|Lugar + 에
+838|A cafeteria fica na frente do escritório.
+839|Para perguntar onde, use 어디에 있어요? Na fala, muitas vezes é só 어디 있어요?
+840|Fica lá.
+841|있어요 também significa 'eu tenho'. 없어요 significa 'eu não tenho'.
+842|Eu tenho um gato.
+843|Eu não tenho cachorro.
+844|Qual significa 'Eu não tenho gato'?
+845|없어요 significa 'não há' ou 'eu não tenho'.
+846|As palavras de posição vêm depois da coisa: 책상 위에.
+847|Estar em algum lugar pede 에, não 에서.
+848|아래: embaixo.
+849|O gato está em cima da cama.
+850|O cachorro está embaixo da cama.
+851|Pergunte 'Onde fica o banheiro?'
+852|에서 marca o lugar onde uma ação acontece: comer, estudar, trabalhar.
+853|Teste rápido: tem um verbo de ação (comer, estudar, trabalhar, assistir)? Então 에서.
+854|에 ou 에서?
+855|estar ou existir em algum lugar
+856|ir a um lugar
+857|fazer algo em um lugar
+858|Eu encontro um amigo numa cafeteria.
+859|Eu vou para o escritório.
+860|Ir PARA um lugar pede 에.
+861|있다 pede 에.
+862|에서: onde o encontro acontece.
+863|Meu amigo está na cafeteria.
+864|Eu vou a uma cafeteria.
+865|Diga 'Eu estudo na biblioteca.'
+866|Ufa, obrigada! Vou lá amanhã.
+867|하나 씨 집 significa 'a casa da Hana'. O 의 é omitido, como você aprendeu na unidade 4.
+868|에서: a ação acontece no quarto.
+869|Estou assistindo a uma série no meu quarto.
+870|A série está no meu quarto.
+871|Eu vou para o meu quarto.
+872|Diga 'Estou em casa agora.'
+873|Ouça e leia: meu quarto
+874|O Minsu descreve o quarto dele. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+875|Meu quarto
+876|Meu quarto é pequeno. Mas é bom.
+877|No meu quarto há uma cama e uma mesa.
+878|Em cima da mesa há um computador. Eu trabalho aqui.
+879|Ao lado da cama há muitos livros.
+880|Nosso gato está em cima da cama. O gato dorme ali.
+881|O banheiro fica fora do meu quarto.
+882|Eu não tenho TV. Assisto a séries no computador.
+883|com, por, em (uma ferramenta ou um meio)
+884|Novo: 그렇지만 significa 'mas' no começo de uma frase, e 로 significa 'com' ou 'em' uma ferramenta: 컴퓨터로.
+885|Onde o Minsu trabalha?
+886|na mesa dele
+887|na cama
+888|numa cafeteria
+889|Onde o gato dorme?
+890|embaixo da mesa
+891|em cima da cama
+892|Tem TV?
+893|=
+894|Não
+895|밖: fora.
+896|O banheiro fica no meu quarto.
+897|O banheiro fica ao lado da cama.
+898|O que há ao lado da cama? Responda em coreano.
+899|Agora você: o que há no seu quarto? Tente: 제 방에 ___이/가 있어요. ___ 위에 ___이/가 있어요.
+900|잘했어요! Unidade 7 concluída.
+901|um (1); dia do mês; trabalho
+902|dois (2)
+903|três (3)
+904|quatro (4)
+905|cinco (5)
+906|seis (6)
+907|sete (7)
+908|oito (8)
+909|nove (9)
+910|dez (10)
+911|mês (depois de um número)
+912|terça-feira
+913|quarta-feira
+914|quinta-feira
+915|ontem
+916|que dia (data), quantos dias
+917|que (tipo de)
+918|dia da semana
+919|descansar
+920|ser divertido, interessante
+921|o quê (forma curta de 무엇)
+922|manhã; café da manhã
+923|noite; jantar
+924|de novo
+925|esse, essa (perto de você)
+926|O coreano tem dois sistemas de números. Este, que veio do chinês, serve para datas, dinheiro, minutos e números de telefone.
+927|Números de 1 a 10
+928|Os números maiores são montados como numa calculadora: 십오 é 10 + 5 = 15. 이십 é 2 × 10 = 20.
+929|este / dois (2)
+930|Os meses são número + 월. Os dias do mês são número + 일.
+931|março (3 + mês)
+932|dia 15 (10 + 5 + dia)
+933|junho
+934|Não é 육월. 육 perde o ㄱ antes de 월.
+935|junho: 육 vira 유 antes de 월
+936|outubro
+937|Não é 십월. 십 perde o ㅂ antes de 월.
+938|outubro: 십 vira 시 antes de 월
+939|Todos os dias da semana terminam em 요일.
+940|Dias da semana
+941|Coreano
+942|시월: outubro. 이십일: dia 20.
+943|20 de outubro
+944|2 de outubro
+945|20 de dezembro
+946|dia 20 (20 + dia)
+947|Digite 'março'.
+948|O passado funciona como -아요/어요: a mesma regra da vogal, mas com 았어요 ou 었어요.
+949|Truque: pegue a forma do presente, tire o 요, coloque ㅆ embaixo do último bloco e depois 어요. 가요 → 갔어요.
+950|O passado
+951|Última vogal
+952|Presente
+953|Passado
+954|passado educado
+955|Eu bebi.
+956|Estava frio.
+957|이에요/예요 também tem passado: 이었어요 depois de consoante, 였어요 depois de vogal.
+958|Ontem foi domingo.
+959|foi / era (depois de consoante)
+960|Essa pessoa era médica.
+961|그 significa 'esse' (perto de você), como 그것.
+962|foi / era (depois de vogal)
+963|보 + 았어요 se junta em 봤어요.
+964|춥다 muda: 추워요 → 추웠어요.
+965|만났어요: encontrei (passado).
+966|Eu encontrei um amigo.
+967|Eu vou encontrar um amigo.
+968|Meu amigo veio.
+969|Passe para o passado: 마시다
+970|Passe para o passado: 가다
+971|Para dizer QUANDO algo acontece, coloque 에 depois do tempo.
+972|março (3 + mês); em, a, para (lugar ou tempo)
+973|o quê / o quê (forma curta de 무엇)
+974|Algumas palavras de tempo nunca levam 에.
+975|Regra prática: palavras que já apontam para um momento específico em relação a agora (ontem, hoje, agora) ficam sem 에.
+976|Tempo + 에?
+977|Leva 에
+978|Sem 에
+979|Hoje eu descanso.
+980|Para perguntar a data: 며칠이에요? Para perguntar o dia da semana: 무슨 요일이에요?
+981|Que dia do mês é hoje?
+982|Que dia da semana é hoje?
+983|내일 nunca leva 에.
+984|Tempo pede 에, não 에서.
+985|일요일에: no domingo. 쉬었어요: descansei.
+986|No domingo eu descansei em casa.
+987|Todo domingo eu descanso em casa.
+988|No domingo eu fui para casa.
+989|Pergunte 'Que dia da semana é hoje?'
+990|como foi?
+991|Foi muito divertido! No domingo eu descansei em casa.
+992|em / a (tempo ou lugar) + tópico 는
+993|No sábado eu trabalhei. E no domingo eu estudei.
+994|어땠어요? é o passado de 어때요?. 일요일에는 ganha 는 para dar contraste: 'já no domingo...'.
+995|재미있었어요: foi divertido.
+996|Foi muito divertido!
+997|É muito divertido!
+998|Não foi divertido.
+999|Pergunte 'O que você fez no fim de semana?'
+1000|O filme foi divertido.
+1001|Ouça e leia: o diário da Hana
+1002|A Hana escreveu no diário. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+1003|O diário da Hana
+1004|Domingo, 25 de outubro
+1005|dia 25 (20 + 5 + dia)
+1006|Hoje o tempo estava muito bom.
+1007|De manhã eu tomei café numa cafeteria.
+1008|Depois estudei coreano na biblioteca.
+1009|À noite eu jantei com o Minsu.
+1010|Ontem foi sábado. Ontem eu trabalhei.
+1011|Amanhã é segunda-feira. Amanhã eu volto para a escola!
+1012|Novo: 아침 é manhã, 저녁 é noite e 다시 significa de novo.
+1013|Qual é a data do diário?
+1014|25 de outubro
+1015|25 de dezembro
+1016|Onde a Hana estudou?
+1017|na biblioteca
+1018|em casa
+1019|Com quem ela jantou?
+1020|com a irmã dela
+1021|sozinha
+1022|이었어요: foi.
+1023|Ontem foi sábado.
+1024|Hoje é sábado.
+1025|Amanhã é sábado.
+1026|Que dia é amanhã? Responda em coreano.
+1027|Agora você: o que você fez ontem? Tente: 어제 ___에서 ___을/를 ___었어요/았어요.
+1028|잘했어요! Unidade 8 concluída.
+1029|fazer exercício
+1030|nadar
+1031|basquete
+1032|piscina
+1033|ser bom em
+1034|não conseguir (antes do verbo)
+1035|nem um pouco (com negação)
+1036|tempo, hora
+1037|ainda, ainda não
+1038|hora (em ponto)
+1039|três (nativo, antes de um contador)
+1040|cinco (nativo)
+1041|então, por isso
+1042|este ano
+1043|Vamos aprender esportes e palavras para dizer com que frequência você faz as coisas.
+1044|운동하다 é fazer exercício. 운동해요: eu faço exercício.
+1045|O beisebol é muito popular na Coreia. A torcida canta uma música para cada jogador.
+1046|A maioria dos esportes vai com 하다: 축구를 해요 (eu jogo futebol). Nadar é só 수영해요.
+1047|Agora, palavras de frequência.
+1048|전혀 sempre vem com uma negação: 전혀 안 해요 (eu nunca faço).
+1049|Com que frequência?
+1050|전혀 + negação
+1051|nunca, nem um pouco
+1052|잘해요 significa 'eu sou bom nisso'.
+1053|futuro / modificador (como em ㄹ 수 있어요)
+1054|장 significa lugar: 수영장 é piscina.
+1055|campo de futebol
+1056|매일: todo dia.
+1057|Eu faço exercício todo dia.
+1058|Eu faço exercício às vezes.
+1059|Eu não faço exercício.
+1060|Digite 'basquete'.
+1061|부터 significa 'de, desde' e 까지 significa 'até'. Use com horas e dias.
+1062|Para lugares, 'de' é 에서: 집에서 학교까지 (de casa até a escola). Isso é da unidade 16.
+1063|De e até
+1064|de, a partir de
+1065|até
+1066|Eu nado das 3 às 5.
+1067|세 시 e 다섯 시 são 3 e 5 horas. Você vai aprender as horas na unidade 10.
+1068|부터 significa de, a partir de.
+1069|부터 substitui 에: 주말부터.
+1070|내일부터: a partir de amanhã.
+1071|Vou fazer ioga a partir de amanhã.
+1072|Eu fiz ioga até ontem.
+1073|Eu faço ioga todo dia.
+1074|Diga 'de segunda a sexta'.
+1075|Com verbos de substantivo + 하다, 못 vai antes de 해요: 수영 못해요. Aqui 못하다 também é uma palavra só, que significa 'ser ruim em'.
+1076|não conseguir, ser ruim em
+1077|não consigo / sou ruim nisso
+1078|Eu não posso beber café.
+1079|A forma longa é radical + 지 못해요. Mesmo sentido, um pouco mais formal ou escrita.
+1080|Cuidado: 안 quer dizer que você não faz (escolha). 못 quer dizer que você não consegue (capacidade ou circunstâncias).
+1081|안 e 못
+1082|안 (não faço)
+1083|못 (não consigo)
+1084|beber café
+1085|ir
+1086|nadar
+1087|잘해요 quer dizer que você é bom nisso. 못해요 sozinho também quer dizer que você é ruim nisso.
+1088|Eu sou bom em basquete.
+1089|Eu não sou muito bom em beisebol.
+1090|잘 못해요 é um jeito mais suave e humilde de dizer que você é ruim em algo.
+1091|가다 → não conseguir (forma longa)
+1092|Com 수영하다, 못 vai antes de 해요.
+1093|Para 'não sou bom em', use 잘 못해요.
+1094|못 가요: não consigo ir.
+1095|Hoje eu não vou.
+1096|Hoje eu fui.
+1097|Diga 'Eu sou bom em futebol.'
+1098|Uau, todo dia? Eu só faço exercício às vezes.
+1099|요 educado acrescentado a uma palavra
+1100|무슨 significa 'que tipo de'. 매일요? acrescenta 요 a uma única palavra para fazer uma pergunta educada.
+1101|잘 + 해요: você faz bem.
+1102|Eu sou ruim nisso.
+1103|Eu sou bom nisso.
+1104|Eu não faço.
+1105|저는 야구를 ___ 해요. (às vezes)
+1106|가끔: às vezes.
+1107|Eu faço exercício com frequência.
+1108|Eu nunca faço exercício.
+1109|Pergunte 'De quais esportes você gosta?'
+1110|Ouça e leia: a semana do Minsu
+1111|O Minsu escreve sobre a semana dele. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+1112|A semana do Minsu
+1113|Eu adoro fazer exercício.
+1114|De segunda a quarta eu jogo futebol na frente do escritório.
+1115|Na quinta eu jogo basquete com um amigo. Meu amigo joga bem.
+1116|Eu não sou muito bom em basquete. Mas é divertido.
+1117|Nos fins de semana, às vezes eu faço ioga.
+1118|Eu não sei nadar nem um pouco.
+1119|Por isso, este ano estou aprendendo a nadar!
+1120|Novo: 그래서 significa 'por isso' e 올해 significa 'este ano'.
+1121|Quando o Minsu joga futebol?
+1122|de segunda a quarta
+1123|nos fins de semana
+1124|O Minsu é bom em basquete?
+1125|Sim, muito.
+1126|Não muito.
+1127|Ele não joga.
+1128|O que o Minsu está aprendendo este ano?
+1129|Eu faço ioga todo fim de semana.
+1130|Eu nunca faço ioga.
+1131|O que o Minsu faz com um amigo na quinta? Responda em coreano.
+1132|Agora você: em que esporte você é bom, e o que você não sabe fazer? Tente: 저는 ___을/를 잘해요. ___은/는 못해요.
+1133|잘했어요! Unidade 9 concluída.
+1134|um (nativo)
+1135|dois (nativo)
+1136|três (nativo)
+1137|quatro (nativo)
+1138|seis (nativo)
+1139|sete (nativo)
+1140|oito (nativo)
+1141|nove (nativo)
+1142|dez (nativo)
+1143|um (antes de um contador)
+1144|dois (antes de um contador)
+1145|quatro (antes de um contador)
+1146|doze (antes de um contador)
+1147|minuto
+1148|meia (e meia)
+1149|quantos, que (número)
+1150|almoço; meio-dia
+1151|cinema
+1152|pode ser, combinado
+1153|lição de casa
+1154|pessoal, vocês
+1155|brincar, passear, se divertir
+1156|terminar, acabar
+1157|parque
+1158|dar uma caminhada
+1159|contador de pessoas
+1160|onze (antes de um contador)
+1161|Este é o segundo sistema de números: os números coreanos nativos. Use para contar coisas, pessoas e horas.
+1162|Números nativos de 1 a 10
+1163|Antes de um contador, os números de 1 a 4 ficam mais curtos.
+1164|Formas curtas antes de um contador
+1165|Número
+1166|Curta
+1167|한 시 (1 hora)
+1168|두 시 (2 horas)
+1169|세 시 (3 horas)
+1170|네 시 (4 horas)
+1171|열두 시 (12 horas)
+1172|As horas misturam os dois sistemas: a hora usa os números nativos e os minutos usam os da unidade 8.
+1173|Dizer as horas
+1174|Hora
+1175|Como
+1176|nativo + 시
+1177|nativo + 시, depois 삼십 + 분
+1178|반 significa meia
+1179|nativo + 시, depois 십오 + 분
+1180|modificador (como em ㄴ 후에)
+1181|duas e meia
+1182|almoço, meio-dia
+1183|Que número é 여덟?
+1184|여덟 é 8.
+1185|Horas: nativos. Minutos: 일, 이, 삼.
+1186|열두 시: 12 horas. 반: e meia.
+1187|여섯 é 6.
+1188|6 horas
+1189|7 horas
+1190|5 horas
+1191|Digite '3 horas'.
+1192|-을까요? significa 'vamos...?'. É o jeito mais simpático de sugerir algo.
+1193|Vamos...?
+1194|ㄹ까요? (ㄹ embaixo do último bloco)
+1195|vamos...? / será que...?
+1196|Vamos tomar um café?
+1197|vamos
+1198|Cuidado: -읍시다 pode soar mandão com pessoas mais velhas que você. Com elas, prefira -을까요?
+1199|Para responder, diga 좋아요! (pode ser) ou 미안해요, 못 가요 (desculpa, não consigo ir).
+1200|하 termina em vogal, então ㄹ까요: 할까요.
+1201|-읍시다 pode soar mandão com pessoas mais velhas. 갈까요? é mais seguro.
+1202|만날까요?: vamos nos encontrar?
+1203|Vamos nos encontrar amanhã?
+1204|Vamos nos encontrar hoje.
+1205|A gente se encontrou ontem?
+1206|Pergunte 'Vamos assistir a um filme?'
+1207|-고 liga duas ações ou descrições, como 'e' ou 'e depois'. Coloque no radical. Sem regra de vogal.
+1208|Eu como e depois assisto a um filme.
+1209|e (depois)
+1210|até (em 내일 봐요)
+1211|숙제 significa lição de casa.
+1212|-고 e o tempo verbal
+1213|presente
+1214|eu como e bebo
+1215|passado
+1216|eu comi e bebi
+1217|vamos...?
+1218|vamos comer e beber?
+1219|-고 liga orações. Para ligar substantivos, você continua usando 하고 ou 과/와 (unidade 4).
+1220|O passado vai só no último verbo.
+1221|É grande, mas é ruim.
+1222|É grande e bom.
+1223|Não é grande.
+1224|-고 é para verbos. Para ligar substantivos, use 하고.
+1225|먹고: comer e depois.
+1226|Eu almoço e depois bebo café.
+1227|Eu bebo café em vez de almoçar.
+1228|Eu comi almoço e café.
+1229|Ligue com -고: 공부하다 + 쉬다 (eu estudo e depois descanso)
+1230|Vamos nos encontrar às 12h30.
+1231|Vamos comer e depois ver um filme também?
+1232|Sim, pode ser. Vamos nos encontrar na frente do cinema. Até amanhã!
+1233|sim / quatro (antes de um contador)
+1234|만나요 também pode significar 'vamos nos encontrar', mais suave que 만납시다.
+1235|몇 시에: a que horas.
+1236|A que horas a gente se encontra?
+1237|Onde a gente se encontra?
+1238|Vamos nos encontrar agora?
+1239|Diga 'Até amanhã!'
+1240|Ouça e leia: planos para o fim de semana
+1241|A Hana manda uma mensagem no grupo. Toque em qualquer palavra para ver o significado. Toque na linha para ouvir e toque de novo para ver a tradução.
+1242|Planos para o fim de semana
+1243|Pessoal, vocês têm tempo no sábado?
+1244|Vamos sair juntos?
+1245|A gente se encontra às 11 na cafeteria e almoça.
+1246|Depois a gente vê um filme às 2.
+1247|Depois que o filme acabar, vamos dar uma caminhada no parque?
+1248|Eu tenho tempo até as 7.
+1249|Quantas pessoas vêm? Me avisem!
+1250|dizer, contar (antes de 주세요)
+1251|por favor (faça para mim)
+1252|Novo: 여러분 (pessoal), 놀다 (se divertir), 끝나다 (terminar), 공원 (parque), 산책하다 (dar uma caminhada), 명 (contador de pessoas), 주세요 (por favor, para mim).
+1253|A que horas eles se encontram?
+1254|O que eles fazem às 2?
+1255|almoçar
+1256|ver um filme
+1257|caminhar no parque
+1258|Até que horas a Hana tem tempo?
+1259|산책할까요?: vamos dar uma caminhada?
+1260|Vamos dar uma caminhada no parque?
+1261|Vamos ao parque.
+1262|Eu caminhei no parque.
+1263|Onde eles se encontram primeiro? Responda em coreano.
+1264|Agora você: convide um amigo. Tente: ___에 같이 ___을/를 ___ㄹ까요/을까요?
+1265|잘했어요! Unidade 10 concluída.
+1266|em (ação)
+1267|de, desde
+1268|até
+1269|만 substitui 를.
+1270|Com 운동하다, 못 vai antes de 해요.
+1271|만나고: encontrei e depois. 봤어요: vi.
+1272|No sábado eu encontrei um amigo e vi um filme.
+1273|No sábado eu vou encontrar um amigo.
+1274|Meu amigo viu um filme no sábado.
+1275|Vamos nos encontrar às 7h30?
+1276|Vamos nos encontrar às 7.
+1277|A gente se encontrou às 7h30.
+1278|Diga 'Eu não sei nadar.'
+1279|Passe para o passado: 공부하다
+1280|formal
+1281|저는 테니스를 잘 안해요. (Eu não sou bom em tênis)
+1282|(para o seu chefe) 갑시다!

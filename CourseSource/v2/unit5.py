@@ -125,12 +125,12 @@ L("u5l3", "Not (-지 않아요)", [
 
 L("u5l4", "Put it together: how's the weather?", [
     say("Minsu calls Hana. Listen."),
-    ex("오늘 날씨가 어때요?", "How's the weather today?"),
-    ex("날씨가 좋지 않아요. 비가 와요.", "The weather isn't good. It's raining."),
-    ex("추워요?", "Is it cold?"),
-    ex("아니요, 안 추워요. 시원해요.", "No, it's not cold. It's cool."),
-    ex("저는 봄을 좋아해요. 봄은 따뜻해요.", "I like spring. Spring is warm."),
-    ex("저도요! 그리고 가을도 정말 좋아요.", "Me too! And autumn is really nice too."),
+    ex("오늘 날씨가 어때요?", "How's the weather today?", voice="m"),
+    ex("날씨가 좋지 않아요. 비가 와요.", "The weather isn't good. It's raining.", voice="f"),
+    ex("추워요?", "Is it cold?", voice="m"),
+    ex("아니요, 안 추워요. 시원해요.", "No, it's not cold. It's cool.", voice="f"),
+    ex("저는 봄을 좋아해요. 봄은 따뜻해요.", "I like spring. Spring is warm.", voice="m"),
+    ex("저도요! 그리고 가을도 정말 좋아요.", "Me too! And autumn is really nice too.", voice="f"),
     say("어때요? means 'how is it?'. Use it for weather, food, anything."),
     say("저도요! means 'me too!'. 도 + 요 makes it polite."),
     ch("How do you say 'It's raining'?", ["비가 와요.", "비를 와요.", "비가 해요."], 0, "비가 와요: rain comes."),
@@ -144,7 +144,7 @@ L("u5l4", "Put it together: how's the weather?", [
 ]),
 
 L("u5l5", "Listen & read: seasons in Korea", [
-    say("Hana writes about the seasons. Tap a line to hear it, and tap again to see the meaning."),
+    say("Hana writes about the seasons. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Seasons in Korea", [
         ("한국은 봄, 여름, 가을, 겨울이 있어요.", "Korea has spring, summer, autumn and winter."),
         ("봄은 따뜻해요. 그리고 꽃이 정말 예뻐요.", "Spring is warm. And the flowers are really pretty."),
@@ -152,7 +152,7 @@ L("u5l5", "Listen & read: seasons in Korea", [
         ("가을은 시원해요. 날씨가 맑아요.", "Autumn is cool. The weather is clear."),
         ("겨울은 정말 추워요. 눈이 와요.", "Winter is really cold. It snows."),
         ("저는 가을을 좋아해요. 여름은 안 좋아해요.", "I like autumn. I don't like summer."),
-    ]),
+    ], voice="f"),
     say("New: 꽃 is flower, 예뻐요 means pretty, 많이 means a lot."),
     ch("Which season is very hot?", ["spring", "summer", "autumn"], 1, "여름은 아주 더워요."),
     ch("When does it snow?", ["autumn", "winter", "spring"], 1, "겨울은 정말 추워요. 눈이 와요."),

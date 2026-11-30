@@ -94,12 +94,12 @@ L("u6l3", "Only (만)", [
 
 L("u6l4", "Put it together: a birthday", [
     say("It's Hana's birthday. Listen."),
-    ex("하나 씨, 생일 축하해요!", "Happy birthday, Hana!"),
-    ex("이거 선물이에요.", "This is a gift for you."),
-    ex("와, 고마워요! 이거 뭐예요?", "Wow, thank you! What is it?"),
-    ex("꽃하고 케이크예요. 그리고 편지도 있어요.", "Flowers and a cake. And there's a letter too."),
-    ex("정말 고마워요. 민수 씨는 생일이 언제예요?", "Thank you so much. When's your birthday, Minsu?"),
-    ex("제 생일은 내일이에요!", "My birthday is tomorrow!"),
+    ex("하나 씨, 생일 축하해요!", "Happy birthday, Hana!", voice="m"),
+    ex("이거 선물이에요.", "This is a gift for you.", voice="m"),
+    ex("와, 고마워요! 이거 뭐예요?", "Wow, thank you! What is it?", voice="f"),
+    ex("꽃하고 케이크예요. 그리고 편지도 있어요.", "Flowers and a cake. And there's a letter too.", voice="m"),
+    ex("정말 고마워요. 민수 씨는 생일이 언제예요?", "Thank you so much. When's your birthday, Minsu?", voice="f"),
+    ex("제 생일은 내일이에요!", "My birthday is tomorrow!", voice="m"),
     say("이거 is the everyday form of 이것. 언제 means 'when'."),
     say("When you get a gift in Korea, it's polite to thank the person with both hands holding it."),
     ch("What does 고마워요 mean?", ["Sorry", "Thank you", "Hello"], 1, "고마워요 is a friendly thank you."),
@@ -112,7 +112,7 @@ L("u6l4", "Put it together: a birthday", [
 ]),
 
 L("u6l5", "Listen & read: a message from Junho", [
-    say("Junho sends Hana a message. Tap a line to hear it, and tap again to see the meaning."),
+    say("Junho sends Hana a message. Tap any word to look it up. Tap the line to hear it, and tap again for the translation."),
     read("Message from Junho", [
         ("하나 씨, 안녕하세요! 준호예요.", "Hi Hana! It's Junho."),
         ("생일 축하해요! 선물을 보내요.", "Happy birthday! I'm sending you a gift."),
@@ -120,7 +120,7 @@ L("u6l5", "Listen & read: a message from Junho", [
         ("선물은 책이에요. 하나 씨는 책을 좋아해요.", "The gift is a book. You like books."),
         ("미안해요. 저는 지금 한국에 없어요.", "Sorry. I'm not in Korea right now."),
         ("내일 전화해요!", "I'll call you tomorrow!"),
-    ]),
+    ], voice="m"),
     say("Notice that Korean often uses the present for the near future: 내일 전화해요 means 'I'll call tomorrow'."),
     ch("What is the gift?", ["flowers", "a book", "a cake"], 1, "선물은 책이에요."),
     ch("Who gives Hana the gift?", ["Junho", "Minsu", "Hana's sister"], 1, "민수 씨가 내일 줘요."),
