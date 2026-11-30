@@ -12,6 +12,7 @@ import StoreKit
 struct PracticeView: View {
     @Query private var corrections: [Correction]
     @Query(sort: \Folder.createdAt) private var folders: [Folder]
+    @Query private var words: [Word]
     @Environment(ProgressStore.self) private var progress
     @Environment(\.requestReview) private var requestReview
     @Environment(ProStore.self) private var store
@@ -36,7 +37,9 @@ struct PracticeView: View {
     @State private var showDiary = false
     @State private var practiceToRun: SavedPractice?
     @State private var redoCandidate: SavedPractice?
-
+    @State private var showWordReview = false
+    @AppStorage("newWordsPerDay") private var newWordsPerDay = 10
+    @AppStorage("maxReviewsPerDay") private var maxReviewsPerDay = 100
     @AppStorage("dailyGoal") private var dailyGoal = 10
     @State private var showGoalBanner = false
     @State private var goalFlips = 0
@@ -59,6 +62,10 @@ struct PracticeView: View {
 
     private var due: [Correction] {
         pool.filter { $0.dueDate <= .now }
+    }
+    
+    private var wordsReady: Int {
+        Scheduler.wordQueue(words, newPerDay: newWordsPerDay, maxReviews: maxReviewsPerDay).count
     }
 
     private var scopeFolder: Folder? {
@@ -158,6 +165,9 @@ struct PracticeView: View {
             .fullScreenCover(isPresented: $showGochiPractice) {
                 GochiPracticeView(mistakes: aiMistakes, saved: practiceToRun)
             }
+            .fullScreenCover(isPresented: $showWordReview) {
+                WordReviewView()
+            }
             .proConsent($pendingPro)
             .confirmationDialog("Your mistakes are mostly the same as last time",
                                 isPresented: Binding(get: { redoCandidate != nil }, set: { if !$0 { redoCandidate = nil } }),
@@ -190,6 +200,39 @@ struct PracticeView: View {
                     CourseView()
                 } label: {
                     LessonsEntryCard()
+                }
+                .buttonStyle(.plain)
+                
+                Button {
+                    showWordReview = true
+                } label: {
+                    HStack(spacing: 12) {
+                        Image(systemName: "rectangle.on.rectangle.angled")
+                            .foregroundStyle(Color.gochiRed)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Words")
+                                .font(.subheadline.weight(.semibold))
+                            if words.isEmpty {
+                                Text("Finish a lesson to collect words")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            } else if wordsReady == 0 {
+                                Text("All caught up")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            } else {
+                                Text("\(wordsReady) words want to say hi again")
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.secondary)
+                    }
+                    .padding()
+                    .softCard()
                 }
                 .buttonStyle(.plain)
 
@@ -465,7 +508,7 @@ struct PracticeView: View {
 
 #Preview {
     let container = try! ModelContainer(
-        for: Correction.self, Folder.self,
+        for: Correction.self, Folder.self, Word.self,
         configurations: ModelConfiguration(isStoredInMemoryOnly: true)
     )
 
