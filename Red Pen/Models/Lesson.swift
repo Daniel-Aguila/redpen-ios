@@ -89,7 +89,7 @@ struct WordGloss: Codable, Hashable {
         case baseForm = "base"
         case meaning = "mean"
         case ending = "end"
-        case endingNote
+        case endingNote = "endNote"
         case nameFlag = "name"
     }
 }
