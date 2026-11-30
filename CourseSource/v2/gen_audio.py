@@ -19,10 +19,10 @@ import base64, hashlib, json, os, sys, time, urllib.request, urllib.error
 
 # App voice id: (Google voice name, gender). The ids match KoreanVoice in the app; only change the Google names.
 VOICES = {
-    "f1": ("ko-KR-Chirp3-HD-Kore", "f"),
-    "f2": ("ko-KR-Chirp3-HD-Aoede", "f"),
-    "m1": ("ko-KR-Chirp3-HD-Charon", "m"),
-    "m2": ("ko-KR-Chirp3-HD-Puck", "m"),
+    "f1": ("ko-KR-Chirp3-HD-Leda", "f"),
+    "f2": ("ko-KR-Chirp3-HD-Vindemiatrix", "f"),
+    "m1": ("ko-KR-Chirp3-HD-Achird", "m"),
+    "m2": ("ko-KR-Chirp3-HD-Enceladus", "m"),
 }
 PARTNER = {"f1": "m1", "m1": "f1", "f2": "m2", "m2": "f2"}
 SPEAKING_RATE = 0.95
@@ -50,7 +50,7 @@ def speaker_for(chosen, tag):
     return chosen if not tag or tag == gender else PARTNER[chosen]
 
 def file_name(voice, text):
-    return f"{voice}_" + hashlib.sha1(f"{voice}|{text}".encode("utf-8")).hexdigest()[:12] + ".mp3"
+    return f"{voice}_" + hashlib.sha1(f"{VOICES[voice][0]}|{text}".encode("utf-8")).hexdigest()[:12] + ".mp3"
 
 def synthesize(text, voice_name, key):
     body = json.dumps({
@@ -102,8 +102,9 @@ def main():
         raise SystemExit("Set GOOGLE_TTS_API_KEY first.")
     for i, f in enumerate(missing, 1):
         v, text = needed[f]
+        audio = synthesize(text, VOICES[v][0], key)
         with open(os.path.join(out, f), "wb") as fh:
-            fh.write(synthesize(text, VOICES[v][0], key))
+            fh.write(audio)
         if i % 50 == 0 or i == len(missing):
             print(f"  {i}/{len(missing)}")
         time.sleep(0.1)
