@@ -29,6 +29,7 @@ struct PracticeView: View {
     @State private var sessionTangerines = 0
     @State private var showingChart = false
     @State private var doneFlips = 0
+    @State private var wordFolder: Folder? = nil
     @State private var paywallReady = false
     @State private var showPaywall = false
     @State private var showProPaywall = false
@@ -64,8 +65,17 @@ struct PracticeView: View {
         pool.filter { $0.dueDate <= .now }
     }
     
+    private var wordFolders: [Folder] {
+        folders.filter(\.hasWords)
+    }
+
+    private var wordPool: [Word] {
+        guard let wordFolder else { return words }
+        return words.filter { $0.folder == wordFolder }
+    }
+
     private var wordsReady: Int {
-        Scheduler.wordQueue(words, newPerDay: newWordsPerDay, maxReviews: maxReviewsPerDay).count
+        Scheduler.wordQueue(wordPool, all: words, newPerDay: newWordsPerDay, maxReviews: maxReviewsPerDay).count
     }
 
     private var scopeFolder: Folder? {
@@ -166,7 +176,7 @@ struct PracticeView: View {
                 GochiPracticeView(mistakes: aiMistakes, saved: practiceToRun)
             }
             .fullScreenCover(isPresented: $showWordReview) {
-                WordReviewView()
+                WordReviewView(folder: wordFolder)
             }
             .proConsent($pendingPro)
             .confirmationDialog("Your mistakes are mostly the same as last time",
@@ -186,6 +196,9 @@ struct PracticeView: View {
                 if case .folder(let f) = scope, !folders.contains(f) {
                     scope = .all
                 }
+                if let current = wordFolder, !folders.contains(current) {
+                    wordFolder = nil
+                }
             }
         }
     }
@@ -203,38 +216,66 @@ struct PracticeView: View {
                 }
                 .buttonStyle(.plain)
                 
-                Button {
-                    showWordReview = true
-                } label: {
-                    HStack(spacing: 12) {
-                        Image(systemName: "rectangle.on.rectangle.angled")
-                            .foregroundStyle(Color.gochiRed)
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("Words")
-                                .font(.subheadline.weight(.semibold))
-                            if words.isEmpty {
-                                Text("Finish a lesson to collect words")
-                                    .font(.caption)
-                                    .foregroundStyle(.secondary)
-                            } else if wordsReady == 0 {
-                                Text("All caught up")
-                                    .font(.caption)
-                                    .foregroundStyle(.secondary)
-                            } else {
-                                Text("\(wordsReady) words want to say hi again")
-                                    .font(.caption)
-                                    .foregroundStyle(.secondary)
+                HStack(spacing: 12) {
+                    Button {
+                        showWordReview = true
+                    } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "rectangle.on.rectangle.angled")
+                                .foregroundStyle(Color.gochiRed)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Words")
+                                    .font(.subheadline.weight(.semibold))
+                                if words.isEmpty {
+                                    Text("Finish a lesson to collect words")
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                } else if wordsReady == 0 {
+                                    Text("All caught up")
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                } else {
+                                    Text("\(wordsReady) words want to say hi again")
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                }
                             }
+                            Spacer()
                         }
-                        Spacer()
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+
+                    if wordFolders.isEmpty {
                         Image(systemName: "chevron.right")
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(.secondary)
+                    } else {
+                        Menu {
+                            Button("All words") { wordFolder = nil }
+                            ForEach(wordFolders) { f in
+                                Button {
+                                    wordFolder = f
+                                } label: {
+                                    Text(verbatim: "\(f.emoji) \(f.name)")
+                                }
+                            }
+                        } label: {
+                            HStack(spacing: 4) {
+                                Text(verbatim: wordFolder.map { "\($0.emoji) \($0.name)" } ?? String(localized: "All"))
+                                    .lineLimit(1)
+                                Image(systemName: "chevron.up.chevron.down")
+                            }
+                            .font(.caption.weight(.semibold))
+                            .foregroundStyle(.primary)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 7)
+                            .background(Color.primary.opacity(0.06), in: Capsule())
+                        }
                     }
-                    .padding()
-                    .softCard()
                 }
-                .buttonStyle(.plain)
+                .padding()
+                .softCard()
 
                 VStack(spacing: 16) {
                     if folders.contains(where: \.showsInMistakes) {
