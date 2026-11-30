@@ -116,9 +116,9 @@ struct WordReviewView: View {
     private var footer: some View {
         if revealed {
             HStack(spacing: 10) {
-                rateButton("Again", .again, tint: Color.gochiRed, prominent: false)
-                rateButton("Good", .good, tint: .green, prominent: true)
-                rateButton("Easy", .easy, tint: .blue, prominent: false)
+                rateButton("Again", .again, tint: Color.gochiRed)
+                rateButton("Good", .good, tint: .green)
+                rateButton("Easy", .easy, tint: .blue)
             }
             .padding()
         } else {
@@ -134,20 +134,13 @@ struct WordReviewView: View {
         }
     }
 
-    @ViewBuilder
-    private func rateButton(_ title: LocalizedStringKey, _ rating: Rating, tint: Color, prominent: Bool) -> some View {
-        let label = Text(title).frame(maxWidth: .infinity)
-        if prominent {
-            Button { rate(rating) } label: { label }
-                .buttonStyle(.borderedProminent)
-                .controlSize(.large)
-                .tint(tint)
-        } else {
-            Button { rate(rating) } label: { label }
-                .buttonStyle(.bordered)
-                .controlSize(.large)
-                .tint(tint)
+    private func rateButton(_ title: LocalizedStringKey, _ rating: Rating, tint: Color) -> some View {
+        Button { rate(rating) } label: {
+            Text(title).frame(maxWidth: .infinity)
         }
+        .buttonStyle(.borderedProminent)
+        .controlSize(.large)
+        .tint(tint)
     }
 
     private var doneView: some View {
