@@ -39,9 +39,9 @@ enum Scheduler {
             item.intervalDays = 0
             item.ease = max(1.3, item.ease - 0.2)
         case .good:
-            item.intervalDays = item.intervalDays == 0 ? 1 : Int(Double(item.intervalDays) * item.ease)
+            item.intervalDays = item.intervalDays == 0 ? 1 : max(item.intervalDays + 1, Int(Double(item.intervalDays) * item.ease))
         case .easy:
-            item.intervalDays = item.intervalDays == 0 ? 3 : Int(Double(item.intervalDays) * item.ease * 1.3)
+            item.intervalDays = item.intervalDays == 0 ? 3 : max(item.intervalDays + 2, Int(Double(item.intervalDays) * item.ease * 1.3))
             item.ease += 0.15
         }
         item.dueDate = Calendar.current.date(byAdding: .day, value: item.intervalDays, to: .now) ?? .now
