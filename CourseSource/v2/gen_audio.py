@@ -33,9 +33,17 @@ def lines_to_speak(course):
         text = (text or "").strip()
         if text:
             out.add((tag or "", text))
+    def add_if_korean(text):
+        text = (text or "").strip()
+        has_syllable = any("가" <= character <= "힣" for character in text)
+        has_latin = any(character.isascii() and character.isalpha() for character in text)
+        if has_syllable and not has_latin:
+            add(text)
     for u in course["units"]:
         for w in u.get("words", []):
             add(w["ko"])
+            for form in (w.get("forms") or {}).values():
+                add_if_korean(form)
         for l in u["lessons"]:
             for s in l["steps"]:
                 if s["kind"] in ("example", "listen"):
@@ -43,6 +51,21 @@ def lines_to_speak(course):
                 elif s["kind"] == "read":
                     for ln in s.get("lines", []):
                         add(ln["ko"], ln.get("voice") or s.get("voice"))
+                for gloss_word in s.get("gloss", []) or []:
+                    add_if_korean(gloss_word.get("w"))
+                    add_if_korean(gloss_word.get("base"))
+                for option in s.get("options", []) or []:
+                    add_if_korean(option)
+                for answer in s.get("answers", []) or []:
+                    add_if_korean(answer)
+                for pair in s.get("pairs", []) or []:
+                    for side in pair:
+                        add_if_korean(side)
+                add_if_korean(s.get("wrong"))
+                if s["kind"] == "build":
+                    for piece in s.get("words", []):
+                        add_if_korean(piece)
+                    add_if_korean(" ".join(s.get("words", [])))
     return sorted(out)
 
 def speaker_for(chosen, tag):
