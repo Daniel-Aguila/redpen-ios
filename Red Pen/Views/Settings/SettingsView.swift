@@ -166,7 +166,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Korean voice")
                 } footer: {
-                    Text("Conversations use a second voice so you can tell the speakers apart.")
+                    Text("Lessons use this voice. In conversations, the other speaker uses a second voice so you can tell them apart. Words you add yourself use your device's voice.")
                 }
 
                 Section {

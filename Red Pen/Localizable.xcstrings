@@ -50941,6 +50941,76 @@
           }
         }
       }
+    },
+    "Lessons use this voice. In conversations, the other speaker uses a second voice so you can tell them apart. Words you add yourself use your device's voice." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lektionen nutzen diese Stimme. In Gesprächen spricht die andere Person mit einer zweiten Stimme, damit du sie auseinanderhalten kannst. Wörter, die du selbst hinzufügst, nutzen die Stimme deines Geräts."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las lecciones usan esta voz. En las conversaciones, la otra persona usa una segunda voz para que distingas a quienes hablan. Las palabras que agregas tú usan la voz de tu dispositivo."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las lecciones usan esta voz. En las conversaciones, la otra persona usa una segunda voz para que distingas a quienes hablan. Las palabras que agregas tú usan la voz de tu dispositivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les leçons utilisent cette voix. Dans les conversations, l'autre personne parle avec une deuxième voix pour que tu les distingues. Les mots que tu ajoutes toi-même utilisent la voix de ton appareil."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pelajaran memakai suara ini. Dalam percakapan, pembicara lainnya memakai suara kedua supaya kamu bisa membedakannya. Kata yang kamu tambahkan sendiri memakai suara perangkatmu."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レッスンではこの声を使います。会話では、相手の話し手に2つ目の声を使うので聞き分けられます。自分で追加した単語は、端末の声で読み上げます。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As lições usam esta voz. Nas conversas, a outra pessoa usa uma segunda voz para você distinguir quem está falando. As palavras que você adiciona usam a voz do seu aparelho."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "บทเรียนใช้เสียงนี้ ในบทสนทนา ผู้พูดอีกคนจะใช้เสียงที่สองเพื่อให้คุณแยกออก คำที่คุณเพิ่มเองจะใช้เสียงของอุปกรณ์"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bài học dùng giọng này. Trong hội thoại, người nói còn lại dùng giọng thứ hai để bạn phân biệt. Từ bạn tự thêm sẽ dùng giọng của thiết bị."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "课程使用这个声音。对话中,另一位说话人会用第二种声音,方便你分清。你自己添加的单词使用设备自带的声音。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "課程使用這個聲音。對話中,另一位說話者會用第二種聲音,方便你分清。你自己新增的單字使用裝置內建的聲音。"
+          }
+        }
+      }
     }
   },
   "version" : "1.3"
