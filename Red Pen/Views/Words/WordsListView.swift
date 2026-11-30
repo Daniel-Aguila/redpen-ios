@@ -312,11 +312,6 @@ struct WordsListView: View {
                     .lineLimit(1)
             }
             Spacer()
-            if w.source == .mine {
-                Text("Mine")
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(.green)
-            }
         }
         .contentShape(Rectangle())
     }

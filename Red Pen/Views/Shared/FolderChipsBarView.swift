@@ -20,25 +20,27 @@ struct FolderChipsBar: View {
     @State private var showingNew = false
     @State private var editing: Folder? = nil
 
+    private let chipBackground = Color(.secondarySystemGroupedBackground)
+
     var body: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
                 chip(String(localized: "All"), count: count(nil), isOn: selected == nil) {
                     onSelect(nil)
                 }
-                ForEach(folders) { f in
-                    chip("\(f.emoji) \(f.name)", count: count(f), isOn: selected == f) {
-                        onSelect(f)
+                ForEach(folders) { folder in
+                    chip("\(folder.emoji) \(folder.name)", count: count(folder), isOn: selected == folder) {
+                        onSelect(folder)
                     }
                     .contextMenu {
                         Button {
-                            editing = f
+                            editing = folder
                         } label: {
                             Label("Edit folder", systemImage: "pencil")
                         }
                         Button(role: .destructive) {
-                            if selected == f { onSelect(nil) }
-                            modelContext.delete(f)
+                            if selected == folder { onSelect(nil) }
+                            modelContext.delete(folder)
                         } label: {
                             Label("Delete folder", systemImage: "trash")
                         }
@@ -53,8 +55,9 @@ struct FolderChipsBar: View {
                             .foregroundStyle(.secondary)
                             .padding(.horizontal, 12)
                             .padding(.vertical, 7)
+                            .background(chipBackground, in: Capsule())
                             .overlay(
-                                Capsule().strokeBorder(Color.secondary.opacity(0.5),
+                                Capsule().strokeBorder(Color(.systemGray3),
                                                        style: StrokeStyle(lineWidth: 1, dash: [3]))
                             )
                     }
@@ -68,8 +71,8 @@ struct FolderChipsBar: View {
         .sheet(isPresented: $showingNew) {
             FolderEditorView { onSelect($0) }
         }
-        .sheet(item: $editing) { f in
-            FolderEditorView(folder: f)
+        .sheet(item: $editing) { folderToEdit in
+            FolderEditorView(folder: folderToEdit)
         }
     }
 
@@ -79,18 +82,17 @@ struct FolderChipsBar: View {
                 Text(verbatim: title)
                 if count > 0 {
                     Text(verbatim: "\(count)")
-                        .foregroundStyle(isOn ? Color.accentColor.opacity(0.7) : Color.secondary)
+                        .fontWeight(.regular)
+                        .foregroundStyle(isOn ? Color.white : Color.secondary)
                 }
             }
             .font(.footnote.weight(.semibold))
-            .foregroundStyle(isOn ? Color.accentColor : Color.primary)
+            .foregroundStyle(isOn ? Color.white : Color.primary)
             .padding(.horizontal, 12)
             .padding(.vertical, 7)
-            .background(isOn ? Color.accentColor.opacity(0.12) : Color(.secondarySystemGroupedBackground),
-                        in: Capsule())
+            .background(isOn ? Color.accentColor : chipBackground, in: Capsule())
             .overlay(
-                Capsule().strokeBorder(isOn ? Color.accentColor.opacity(0.6) : Color.primary.opacity(0.08),
-                                       lineWidth: 1)
+                Capsule().strokeBorder(isOn ? Color.accentColor : Color(.systemGray4), lineWidth: 1)
             )
         }
         .buttonStyle(.plain)
