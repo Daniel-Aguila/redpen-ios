@@ -17,6 +17,7 @@ struct GochiView: View {
     private var form: GochiForm { .forXP(xp) }
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage("gochi.style") private var styleID = ""
+    @State private var arrived = false
 
     private var style: GochiStyle? { styled ? StyleCatalog.style(styleID) : nil }
     private var assetName: String { style?.imageName ?? form.assetName }
@@ -108,16 +109,38 @@ struct GochiView: View {
                     case .happy:
                         Text("🍊")
                             .font(.system(size: 34 * k))
+                            .phaseAnimator([false, true]) { view, up in
+                                view
+                                    .offset(y: reduceMotion ? 0 : (up ? -3 * k : 0))
+                                    .rotationEffect(.degrees(reduceMotion ? 0 : (up ? 6 : -4)))
+                            } animation: { _ in
+                                .easeInOut(duration: 1.1)
+                            }
+                            .geometryGroup()
                             .position(x: x0 + artW * 0.88, y: y0 + artH * 0.86)
                     case .sleepy:
                         Text("z")
                             .font(.system(size: 30 * k, weight: .heavy))
                             .foregroundStyle(.secondary)
+                            .phaseAnimator([false, true]) { view, rising in
+                                view
+                                    .offset(x: reduceMotion ? 0 : (rising ? 5 * k : 0),
+                                            y: reduceMotion ? 0 : (rising ? -12 * k : 0))
+                                    .opacity(reduceMotion ? 1 : (rising ? 0.2 : 1))
+                            } animation: { rising in
+                                rising ? .easeOut(duration: 2.2) : .linear(duration: 0.01)
+                            }
+                            .geometryGroup()
                             .position(x: x0 + artW * 0.80, y: y0 + artH * (center.y - 0.32))
                     case .awake:
                         EmptyView()
                     }
                 }
+                .scaleEffect(arrived || reduceMotion ? 1 : 0.92, anchor: .bottom)
+                .opacity(arrived ? 1 : 0)
+                .animation(.spring(duration: 0.3, bounce: 0.35), value: arrived)
+                .geometryGroup()
+                .onAppear { arrived = true }
         }
     }
 }
