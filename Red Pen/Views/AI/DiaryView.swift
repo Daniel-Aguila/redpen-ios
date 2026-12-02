@@ -14,7 +14,9 @@ struct DiaryView: View {
     @Environment(ProgressStore.self) private var progress
     @AppStorage("hideGochi") private var hideGochi = false
     @AppStorage("diaryDraft") private var text = ""
+    @Query(sort: \DiaryEntry.createdAt, order: .reverse) private var entries: [DiaryEntry]
     @State private var result: GochiAI.DiaryFix?
+    @State private var currentEntry: DiaryEntry?
     @State private var loading = false
     @State private var errorMessage: String?
     @State private var saved: Set<GochiAI.DiaryFix.Note> = []
@@ -30,6 +32,9 @@ struct DiaryView: View {
                         resultView(result)
                     } else {
                         editor
+                        if !entries.isEmpty {
+                            history
+                        }
                     }
                 }
                 .padding()
@@ -110,6 +115,59 @@ struct DiaryView: View {
         }
     }
 
+    private var history: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Past entries")
+                .font(.headline)
+                .padding(.top, 8)
+            ForEach(entries) { entry in
+                NavigationLink {
+                    DiaryEntryView(entry: entry)
+                } label: {
+                    historyRow(entry)
+                }
+                .buttonStyle(.plain)
+                .contextMenu {
+                    Button(role: .destructive) {
+                        modelContext.delete(entry)
+                    } label: {
+                        Label("Delete entry", systemImage: "trash")
+                    }
+                }
+            }
+        }
+    }
+
+    private func historyRow(_ entry: DiaryEntry) -> some View {
+        HStack(alignment: .top, spacing: 12) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(entry.createdAt, format: .dateTime.month(.abbreviated).day().weekday(.abbreviated))
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                Text(verbatim: entry.firstLine)
+                    .font(.subheadline)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+            }
+            Spacer(minLength: 8)
+            let fixCount = entry.notes.count
+            if fixCount == 0 {
+                Image(systemName: "checkmark.seal.fill")
+                    .foregroundStyle(.green)
+            } else {
+                Text("\(fixCount) fixes")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(Color.gochiRed)
+            }
+            Image(systemName: "chevron.right")
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(.tertiary)
+        }
+        .padding()
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .softCard()
+    }
+
     private func resultView(_ r: GochiAI.DiaryFix) -> some View {
         VStack(alignment: .leading, spacing: 16) {
             VStack(alignment: .leading, spacing: 10) {
@@ -144,6 +202,7 @@ struct DiaryView: View {
             Button {
                 text = ""
                 saved = []
+                currentEntry = nil
                 withAnimation(.snappy) { result = nil }
             } label: {
                 Text("Write a new entry").frame(maxWidth: .infinity)
@@ -196,13 +255,28 @@ struct DiaryView: View {
         withAnimation(.snappy) { _ = saved.insert(note) }
     }
 
+    private func keep(_ fix: GochiAI.DiaryFix, written: String) {
+        let notes = fix.notes.map { DiaryNote(original: $0.original, corrected: $0.corrected, why: $0.why) }
+        if let currentEntry {
+            currentEntry.text = written
+            currentEntry.corrected = fix.corrected
+            currentEntry.notes = notes
+        } else {
+            let entry = DiaryEntry(text: written, corrected: fix.corrected, notes: notes)
+            modelContext.insert(entry)
+            currentEntry = entry
+        }
+    }
+
     private func check() async {
         focused = false
         loading = true
         errorMessage = nil
         defer { loading = false }
         do {
-            let r = try await GochiAI.diary(text.trimmed)
+            let written = text.trimmed
+            let r = try await GochiAI.diary(written)
+            keep(r, written: written)
             withAnimation(.snappy) { result = r }
         } catch {
             errorMessage = error.localizedDescription

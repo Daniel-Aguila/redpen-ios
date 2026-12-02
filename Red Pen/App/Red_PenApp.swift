@@ -34,7 +34,7 @@ struct Red_PenApp: App {
     }
 
     static func makeContainer(sync: Bool) -> ModelContainer {
-        let schema = Schema([Correction.self, Folder.self, Word.self])
+        let schema = Schema([Correction.self, Folder.self, Word.self, DiaryEntry.self])
         let config = ModelConfiguration(
             schema: schema,
             isStoredInMemoryOnly: false,
@@ -49,25 +49,35 @@ struct Red_PenApp: App {
 
     var body: some Scene {
         WindowGroup {
-            TabView(selection: $selectedTab) {
-                Tab("Practice", systemImage: "target", value: "practice") {
-                    PracticeView()
-                }
-                Tab("Lessons", systemImage: "graduationcap.fill", value: "lessons") {
-                    NavigationStack {
-                        CourseView()
-                    }
-                }
-                Tab("Notebook", systemImage: "book.closed", value: "notebook") {
-                    NotebookView()
-                }
-                Tab("Home", systemImage: "house.fill", value: "home") {
-                    HabitatView()
-                }
-                Tab("Me", systemImage: "person.crop.circle", value: "stats") {
-                    StatsView()
+            rootView
+        }
+        .modelContainer(container)
+    }
+
+    private var tabs: some View {
+        TabView(selection: $selectedTab) {
+            Tab("Practice", systemImage: "target", value: "practice") {
+                PracticeView()
+            }
+            Tab("Lessons", systemImage: "graduationcap.fill", value: "lessons") {
+                NavigationStack {
+                    CourseView()
                 }
             }
+            Tab("Notebook", systemImage: "book.closed", value: "notebook") {
+                NotebookView()
+            }
+            Tab("Home", systemImage: "house.fill", value: "home") {
+                HabitatView()
+            }
+            Tab("Me", systemImage: "person.crop.circle", value: "stats") {
+                StatsView()
+            }
+        }
+    }
+
+    private var tabsWithScreens: some View {
+        tabs
             .fullScreenCover(isPresented: Binding(
                 get: { !hasSeenOnboarding },
                 set: { if !$0 { hasSeenOnboarding = true } }
@@ -96,6 +106,10 @@ struct Red_PenApp: App {
                     .environment(store)
                     .environment(wallet)
             }
+    }
+
+    private var tabsWithEvents: some View {
+        tabsWithScreens
             .onChange(of: progress.pendingEvolution) { _, form in
                 if hideGochi, form != nil { progress.pendingEvolution = nil }
             }
@@ -115,17 +129,20 @@ struct Red_PenApp: App {
                 }
                 wallet.checkStyle(hasPlus: tier >= .plus, hasPro: tier >= .pro)
             }
+    }
+
+    private var rootView: some View {
+        tabsWithEvents
             .environment(progress)
             .environment(store)
             .environment(wallet)
             .task { await store.start { wallet.addPurchased($0) } }
+            .task { Speaker.shared.warmUp() }
             .task {
                 guard !wordsBackfilled else { return }
                 WordCollector.backfill(context: container.mainContext)
                 wordsBackfilled = true
             }
-        }
-        .modelContainer(container)
     }
 
     private func refreshReminder() {
