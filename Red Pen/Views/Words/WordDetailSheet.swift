@@ -209,6 +209,11 @@ struct WordDetailSheet: View {
         }
         .buttonStyle(.plain)
     }
+    
+    private var dictionaryIsEnglishFallback: Bool {
+        let appLanguage = Bundle.main.preferredLocalizations.first ?? "en"
+        return appLanguage.hasPrefix("pt") || appLanguage.hasPrefix("de")
+    }
 
     private var dictionaryCard: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -237,6 +242,12 @@ struct WordDetailSheet: View {
                     }
                 }
                 Divider()
+                if dictionaryIsEnglishFallback {
+                    Text("Korea's national dictionary doesn't have your language yet, so this entry is in English.")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
                 Text(verbatim: dictionaryResult.source)
                     .font(.caption2)
                     .foregroundStyle(.secondary)

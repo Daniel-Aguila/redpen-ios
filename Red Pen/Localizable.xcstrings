@@ -55380,6 +55380,76 @@
           }
         }
       }
+    },
+    "Korea's national dictionary doesn't have your language yet, so this entry is in English." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koreas nationales Wörterbuch gibt es noch nicht auf Deutsch, daher ist dieser Eintrag auf Englisch."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El diccionario nacional de Corea aún no tiene tu idioma, así que esta entrada está en inglés."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El diccionario nacional de Corea aún no tiene tu idioma, así que esta entrada está en inglés."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le dictionnaire national coréen n'existe pas encore dans ta langue, cette entrée est donc en anglais."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamus nasional Korea belum tersedia dalam bahasamu, jadi entri ini dalam bahasa Inggris."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "韓国の国立辞書はまだあなたの言語に対応していないため、英語で表示しています。"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O dicionário nacional da Coreia ainda não tem português, por isso este verbete está em inglês."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "พจนานุกรมแห่งชาติของเกาหลียังไม่มีภาษาของคุณ จึงแสดงเป็นภาษาอังกฤษ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ điển quốc gia Hàn Quốc chưa có ngôn ngữ của bạn, nên mục này hiển thị bằng tiếng Anh."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "韩国国立词典暂不支持你的语言,因此以英文显示。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "韓國國立辭典暫不支援你的語言,因此以英文顯示。"
+          }
+        }
+      }
     }
   },
   "version" : "1.3"
