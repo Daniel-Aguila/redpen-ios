@@ -96,6 +96,17 @@ def synthesize(text, voice_name, key):
             raise SystemExit(f"Google TTS error {e.code}: {e.read()[:300]!r}")
     raise SystemExit("Google kept rate-limiting; try again in a minute.")
 
+MIN_CLIP_BYTES = 2000
+
+def synthesize_with_sound(text, voice_name, key):
+    """Google sometimes returns near-silent audio for a lone syllable. Retry with
+    punctuation that makes the voice say it fully; give up after the last try."""
+    for spoken in (text, text + ".", text + "!", text + "?"):
+        audio = synthesize(spoken, voice_name, key)
+        if len(audio) >= MIN_CLIP_BYTES:
+            return audio
+    return None
+
 def main():
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
@@ -113,7 +124,11 @@ def main():
             f = file_name(v, text)
             manifest[chosen][f"{tag}|{text}"] = f
             needed[f] = (v, text)
-    missing = [f for f in needed if not os.path.exists(os.path.join(out, f))]
+    def has_real_audio(name):
+        clip_path = os.path.join(out, name)
+        return os.path.exists(clip_path) and os.path.getsize(clip_path) >= MIN_CLIP_BYTES
+
+    missing = [f for f in needed if not has_real_audio(f)]
     chars = sum(len(needed[f][1]) for f in missing)
     print(f"{len(lines)} lines x {len(VOICES)} voices -> {len(needed)} unique clips, "
           f"{len(missing)} to generate ({chars} characters)")
@@ -123,20 +138,34 @@ def main():
     key = os.environ.get("GOOGLE_TTS_API_KEY")
     if not key:
         raise SystemExit("Set GOOGLE_TTS_API_KEY first.")
+    silent = []
     for i, f in enumerate(missing, 1):
         v, text = needed[f]
-        audio = synthesize(text, VOICES[v][0], key)
-        with open(os.path.join(out, f), "wb") as fh:
-            fh.write(audio)
+        audio = synthesize_with_sound(text, VOICES[v][0], key)
+        clip_path = os.path.join(out, f)
+        if audio is None:
+            silent.append(f"{v} {text}")
+            if os.path.exists(clip_path):
+                os.remove(clip_path)
+        else:
+            with open(clip_path, "wb") as fh:
+                fh.write(audio)
         if i % 50 == 0 or i == len(missing):
             print(f"  {i}/{len(missing)}")
         time.sleep(0.1)
+
+    for chosen in manifest:
+        manifest[chosen] = {line_key: name for line_key, name in manifest[chosen].items() if has_real_audio(name)}
+    if silent:
+        print(f"{len(silent)} clips stayed silent; the app uses the device voice for them:")
+        for entry in silent:
+            print("   ", entry)
 
     stale = set(os.listdir(out)) - set(needed) - {"audio.json"}
     for f in stale:
         os.remove(os.path.join(out, f))
     json.dump(manifest, open(os.path.join(out, "audio.json"), "w"), ensure_ascii=False)
-    print(f"Done. {len(needed)} clips, removed {len(stale)} unused.")
+    print(f"Done. {sum(map(len, manifest.values()))} voice entries, removed {len(stale)} unused files.")
 
 if __name__ == "__main__":
     main()
