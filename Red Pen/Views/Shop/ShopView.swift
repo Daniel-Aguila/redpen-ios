@@ -14,12 +14,29 @@ struct ShopView: View {
         case styles = "Styles"
         case outfits = "Hats"
         case tangerines = "Get 🍊"
+
+        var title: LocalizedStringKey {
+            switch self {
+            case .decor: "Decor"
+            case .styles: "Styles"
+            case .outfits: "Hats"
+            case .tangerines: "Get 🍊"
+            }
+        }
     }
 
     enum Show: String, CaseIterable {
         case all = "All"
         case owned = "Owned"
         case forSale = "For sale"
+
+        var title: LocalizedStringKey {
+            switch self {
+            case .all: "All"
+            case .owned: "Owned"
+            case .forSale: "For sale"
+            }
+        }
     }
 
     enum ItemState {
@@ -42,12 +59,16 @@ struct ShopView: View {
 
     private let columns = [GridItem(.adaptive(minimum: 104), spacing: 10)]
 
+    private var showsEnglishNames: Bool {
+        Bundle.main.preferredLocalizations.first?.hasPrefix("en") ?? true
+    }
+
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
                     Picker("Section", selection: $section) {
-                        ForEach(Section.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                        ForEach(Section.allCases, id: \.self) { Text($0.title).tag($0) }
                     }
                     .pickerStyle(.segmented)
                     .onChange(of: section) {
@@ -113,7 +134,7 @@ struct ShopView: View {
                 HStack(spacing: 8) {
                     chip("All", selected: category == nil) { category = nil }
                     ForEach(categoriesInSection) { c in
-                        chip(c.english, selected: category == c) { category = c }
+                        chip(LocalizedStringKey(c.english), selected: category == c) { category = c }
                     }
                 }
             }
@@ -124,7 +145,7 @@ struct ShopView: View {
     private var showMenu: some View {
         Menu {
             Picker("Show", selection: $show) {
-                ForEach(Show.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                ForEach(Show.allCases, id: \.self) { Text($0.title).tag($0) }
             }
         } label: {
             Image(systemName: show == .all
@@ -136,7 +157,7 @@ struct ShopView: View {
         .accessibilityLabel("Filter")
     }
 
-    private func chip(_ title: String, selected: Bool, action: @escaping () -> Void) -> some View {
+    private func chip(_ title: LocalizedStringKey, selected: Bool, action: @escaping () -> Void) -> some View {
         Button {
             withAnimation(.snappy) { action() }
         } label: {
@@ -175,7 +196,7 @@ struct ShopView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     HStack(alignment: .firstTextBaseline, spacing: 6) {
                         Text(verbatim: c.korean).font(.headline)
-                        Text(c.english).font(.subheadline).foregroundStyle(.secondary)
+                        Text(LocalizedStringKey(c.english)).font(.subheadline).foregroundStyle(.secondary)
                     }
                     grid(list)
                 }
@@ -222,10 +243,12 @@ struct ShopView: View {
             Text(verbatim: item.korean)
                 .font(.subheadline.bold())
                 .lineLimit(1)
-            Text(item.english)
-                .font(.caption2)
-                .foregroundStyle(.secondary)
-                .lineLimit(1)
+            if showsEnglishNames {
+                Text(verbatim: item.english)
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+            }
             action(for: item)
         }
         .padding(8)
@@ -309,7 +332,7 @@ struct ShopView: View {
         }
     }
 
-    private func pill(_ text: String, symbol: String?, fg: Color, bg: Color) -> some View {
+    private func pill(_ text: LocalizedStringKey, symbol: String?, fg: Color, bg: Color) -> some View {
         HStack(spacing: 3) {
             if let symbol { Image(systemName: symbol) }
             Text(text)
