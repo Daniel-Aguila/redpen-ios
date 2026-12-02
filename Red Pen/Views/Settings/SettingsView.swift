@@ -187,6 +187,10 @@ struct SettingsView: View {
                     Button("Show What's New again") {
                         UserDefaults.standard.set("", forKey: "whatsNewSeen")
                     }
+                    Button("Screenshot mode") {
+                        progress.applyScreenshotState()
+                        wallet.addPurchased(240)
+                    }
                 }
 
                 Section("Store (debug)") {

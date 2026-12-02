@@ -36,16 +36,30 @@ final class Speaker: @unchecked Sendable {
 
     private let synthesizer = AVSpeechSynthesizer()
     private var player: AVAudioPlayer?
-    private lazy var clips: [String: [String: String]] = Self.loadClips()
+    private var clips: [String: [String: String]]?
     private lazy var bestDeviceVoice: AVSpeechSynthesisVoice? = Self.findBestDeviceVoice()
     private let audioQueue = DispatchQueue(label: "gochimi.speaker.audio", qos: .userInitiated)
+    private var sessionIsActive = false
+    private var pendingRequest = 0
 
     private init() {
         audioQueue.async {
             try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .spokenAudio)
         }
+        DispatchQueue.global(qos: .utility).async { [self] in
+            let loadedClips = Self.loadClips()
+            DispatchQueue.main.async { [self] in
+                if clips == nil { clips = loadedClips }
+            }
+        }
+        NotificationCenter.default.addObserver(forName: AVAudioSession.interruptionNotification,
+                                               object: nil, queue: .main) { [weak self] _ in
+            self?.sessionIsActive = false
+        }
     }
-    
+
+    func warmUp() {}
+
     func speak(_ text: String, voiceTag: String? = nil, language: String = "ko-KR") {
         stop()
         whenSessionIsActive { [self] in
@@ -57,32 +71,37 @@ final class Speaker: @unchecked Sendable {
         }
     }
 
-    private var pendingRequest = 0
-
-    private func whenSessionIsActive(_ action: @escaping () -> Void) {
-        pendingRequest += 1
-        let thisRequest = pendingRequest
-        audioQueue.async { [self] in
-            try? AVAudioSession.sharedInstance().setActive(true)
-            DispatchQueue.main.async { [self] in
-                guard thisRequest == pendingRequest else { return }
-                action()
-            }
-        }
-    }
-
     func stop() {
         pendingRequest += 1
         player?.stop()
         if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
     }
 
+    private func whenSessionIsActive(_ action: @escaping () -> Void) {
+        if sessionIsActive {
+            action()
+            return
+        }
+        pendingRequest += 1
+        let thisRequest = pendingRequest
+        audioQueue.async { [self] in
+            try? AVAudioSession.sharedInstance().setActive(true)
+            DispatchQueue.main.async { [self] in
+                sessionIsActive = true
+                guard thisRequest == pendingRequest else { return }
+                action()
+            }
+        }
+    }
+
     private func playClip(for text: String, voiceTag: String?) -> Bool {
+        if clips == nil { clips = Self.loadClips() }
         let key = "\(voiceTag ?? "")|\(text.trimmingCharacters(in: .whitespaces))"
-        guard let fileName = clips[KoreanVoice.current.rawValue]?[key],
+        guard let fileName = clips?[KoreanVoice.current.rawValue]?[key],
               let url = Self.audioURL(fileName),
               let newPlayer = try? AVAudioPlayer(contentsOf: url) else { return false }
         player = newPlayer
+        newPlayer.prepareToPlay()
         newPlayer.play()
         return true
     }

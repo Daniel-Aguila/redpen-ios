@@ -98,3 +98,15 @@ final class ProgressStore {
         return "\(parts.year ?? 0)-\(parts.month ?? 0)"
     }
 }
+
+#if DEBUG
+extension ProgressStore {
+    func applyScreenshotState() {
+        let today = Calendar.current.startOfDay(for: .now).timeIntervalSince1970
+        streak = 12
+        lastPracticeDay = today
+        todayCount = 12
+        todayCountDay = today
+    }
+}
+#endif

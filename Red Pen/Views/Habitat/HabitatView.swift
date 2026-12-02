@@ -386,9 +386,9 @@ struct HabitatView: View {
 
     private var bubble: (title: String, subtitle: String) {
         switch mood {
-        case .soaking: ("따뜻해요~", "You practiced today. Gochi is relaxing.")
-        case .waiting: ("같이 공부해요!", dueCount > 0 ? "\(dueCount) mistakes are ready" : "Add a mistake to practice")
-        case .sleeping: ("쿨쿨…", "Practice to wake Gochi up")
+        case .soaking: ("따뜻해요~", String(localized: "You practiced today. Gochi is relaxing."))
+        case .waiting: ("같이 공부해요!", dueCount > 0 ? String(localized: "\(dueCount) mistakes are ready") : String(localized: "Add a mistake to practice"))
+        case .sleeping: ("쿨쿨…", String(localized: "Practice to wake Gochi up"))
         }
     }
 

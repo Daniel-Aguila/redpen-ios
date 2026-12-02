@@ -53,7 +53,7 @@ struct WhatsNewView: View {
             Spacer()
 
             Button {
-                selectedTab = "practice"
+                selectedTab = "lessons"
                 dismiss()
             } label: {
                 Text("Try a lesson").frame(maxWidth: .infinity)
